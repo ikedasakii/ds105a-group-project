@@ -1,4 +1,4 @@
-<h1 style="color: #0366d6;">Exploring how major crises impacted the June 2024 European Parliamentary Election outcomes</h1>
+<h1 style="color: #003d82; font-weight: bold;">Exploring how major crises impacted the June 2024 European Parliamentary Election outcomes</h1>
 
 <img src="./Coding%20Cats%20Project%20Presentation/1.png" alt="Slide 1" width="800">
 <img src="./Coding%20Cats%20Project%20Presentation/2.png" alt="Slide 2" width="800">
