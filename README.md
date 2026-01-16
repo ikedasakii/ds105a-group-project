@@ -5,3 +5,6 @@
 - Saki Ikeda
 - Raquel Berry
 - Riccardo Crocetta
+
+We're cool cats
+Hello this is great.
