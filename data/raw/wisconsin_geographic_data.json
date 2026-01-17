@@ -1,0 +1,578 @@
+[
+  {
+    "NAME": "Adams County, Wisconsin",
+    "AREALAND": "1672216223",
+    "state": "55",
+    "county": "001",
+    "land_area_sqm": 1672216223,
+    "land_area_sqmi": 645.6462933337559
+  },
+  {
+    "NAME": "Ashland County, Wisconsin",
+    "AREALAND": "2706458787",
+    "state": "55",
+    "county": "003",
+    "land_area_sqm": 2706458787,
+    "land_area_sqmi": 1044.969579802434
+  },
+  {
+    "NAME": "Barron County, Wisconsin",
+    "AREALAND": "2235297630",
+    "state": "55",
+    "county": "005",
+    "land_area_sqm": 2235297630,
+    "land_area_sqmi": 863.0532400397777
+  },
+  {
+    "NAME": "Bayfield County, Wisconsin",
+    "AREALAND": "3827694378",
+    "state": "55",
+    "county": "007",
+    "land_area_sqm": 3827694378,
+    "land_area_sqmi": 1477.8810617783108
+  },
+  {
+    "NAME": "Brown County, Wisconsin",
+    "AREALAND": "1372931372",
+    "state": "55",
+    "county": "009",
+    "land_area_sqm": 1372931372,
+    "land_area_sqmi": 530.0917663286107
+  },
+  {
+    "NAME": "Buffalo County, Wisconsin",
+    "AREALAND": "1750290756",
+    "state": "55",
+    "county": "011",
+    "land_area_sqm": 1750290756,
+    "land_area_sqmi": 675.79103905616
+  },
+  {
+    "NAME": "Burnett County, Wisconsin",
+    "AREALAND": "2127924577",
+    "state": "55",
+    "county": "013",
+    "land_area_sqm": 2127924577,
+    "land_area_sqmi": 821.596272501807
+  },
+  {
+    "NAME": "Calumet County, Wisconsin",
+    "AREALAND": "824263569",
+    "state": "55",
+    "county": "015",
+    "land_area_sqm": 824263569,
+    "land_area_sqmi": 318.24994324008696
+  },
+  {
+    "NAME": "Chippewa County, Wisconsin",
+    "AREALAND": "2611628499",
+    "state": "55",
+    "county": "017",
+    "land_area_sqm": 2611628499,
+    "land_area_sqmi": 1008.3554009056822
+  },
+  {
+    "NAME": "Clark County, Wisconsin",
+    "AREALAND": "3133102389",
+    "state": "55",
+    "county": "019",
+    "land_area_sqm": 3133102389,
+    "land_area_sqmi": 1209.6975954843283
+  },
+  {
+    "NAME": "Columbia County, Wisconsin",
+    "AREALAND": "1982894214",
+    "state": "55",
+    "county": "021",
+    "land_area_sqm": 1982894214,
+    "land_area_sqmi": 765.5997362860481
+  },
+  {
+    "NAME": "Crawford County, Wisconsin",
+    "AREALAND": "1478377503",
+    "state": "55",
+    "county": "023",
+    "land_area_sqm": 1478377503,
+    "land_area_sqmi": 570.8047451229419
+  },
+  {
+    "NAME": "Dane County, Wisconsin",
+    "AREALAND": "3098910671",
+    "state": "55",
+    "county": "025",
+    "land_area_sqm": 3098910671,
+    "land_area_sqmi": 1196.4960993585412
+  },
+  {
+    "NAME": "Dodge County, Wisconsin",
+    "AREALAND": "2268049874",
+    "state": "55",
+    "county": "027",
+    "land_area_sqm": 2268049874,
+    "land_area_sqmi": 875.6989521469271
+  },
+  {
+    "NAME": "Door County, Wisconsin",
+    "AREALAND": "1248209716",
+    "state": "55",
+    "county": "029",
+    "land_area_sqm": 1248209716,
+    "land_area_sqmi": 481.9364657237751
+  },
+  {
+    "NAME": "Douglas County, Wisconsin",
+    "AREALAND": "3378048824",
+    "state": "55",
+    "county": "031",
+    "land_area_sqm": 3378048824,
+    "land_area_sqmi": 1304.2719427773745
+  },
+  {
+    "NAME": "Dunn County, Wisconsin",
+    "AREALAND": "2201902877",
+    "state": "55",
+    "county": "033",
+    "land_area_sqm": 2201902877,
+    "land_area_sqmi": 850.1594538208132
+  },
+  {
+    "NAME": "Eau Claire County, Wisconsin",
+    "AREALAND": "1652211243",
+    "state": "55",
+    "county": "035",
+    "land_area_sqm": 1652211243,
+    "land_area_sqmi": 637.9223273731554
+  },
+  {
+    "NAME": "Florence County, Wisconsin",
+    "AREALAND": "1263976516",
+    "state": "55",
+    "county": "037",
+    "land_area_sqm": 1263976516,
+    "land_area_sqmi": 488.0240612378719
+  },
+  {
+    "NAME": "Fond du Lac County, Wisconsin",
+    "AREALAND": "1863667256",
+    "state": "55",
+    "county": "039",
+    "land_area_sqm": 1863667256,
+    "land_area_sqmi": 719.5659504398266
+  },
+  {
+    "NAME": "Forest County, Wisconsin",
+    "AREALAND": "2626936100",
+    "state": "55",
+    "county": "041",
+    "land_area_sqm": 2626936100,
+    "land_area_sqmi": 1014.2656986946555
+  },
+  {
+    "NAME": "Grant County, Wisconsin",
+    "AREALAND": "2970397063",
+    "state": "55",
+    "county": "043",
+    "land_area_sqm": 2970397063,
+    "land_area_sqmi": 1146.8767179012264
+  },
+  {
+    "NAME": "Green County, Wisconsin",
+    "AREALAND": "1512667179",
+    "state": "55",
+    "county": "045",
+    "land_area_sqm": 1512667179,
+    "land_area_sqmi": 584.0440630439806
+  },
+  {
+    "NAME": "Green Lake County, Wisconsin",
+    "AREALAND": "905314776",
+    "state": "55",
+    "county": "047",
+    "land_area_sqm": 905314776,
+    "land_area_sqmi": 349.5439892193173
+  },
+  {
+    "NAME": "Iowa County, Wisconsin",
+    "AREALAND": "1975379654",
+    "state": "55",
+    "county": "049",
+    "land_area_sqm": 1975379654,
+    "land_area_sqmi": 762.698348449175
+  },
+  {
+    "NAME": "Iron County, Wisconsin",
+    "AREALAND": "1963751253",
+    "state": "55",
+    "county": "051",
+    "land_area_sqm": 1963751253,
+    "land_area_sqmi": 758.2085977220954
+  },
+  {
+    "NAME": "Jackson County, Wisconsin",
+    "AREALAND": "2558687749",
+    "state": "55",
+    "county": "053",
+    "land_area_sqm": 2558687749,
+    "land_area_sqmi": 987.9148630531745
+  },
+  {
+    "NAME": "Jefferson County, Wisconsin",
+    "AREALAND": "1441308425",
+    "state": "55",
+    "county": "055",
+    "land_area_sqm": 1441308425,
+    "land_area_sqmi": 556.4922940901068
+  },
+  {
+    "NAME": "Juneau County, Wisconsin",
+    "AREALAND": "1986729542",
+    "state": "55",
+    "county": "057",
+    "land_area_sqm": 1986729542,
+    "land_area_sqmi": 767.0805647057584
+  },
+  {
+    "NAME": "Kenosha County, Wisconsin",
+    "AREALAND": "704044388",
+    "state": "55",
+    "county": "059",
+    "land_area_sqm": 704044388,
+    "land_area_sqmi": 271.8330579517603
+  },
+  {
+    "NAME": "Kewaunee County, Wisconsin",
+    "AREALAND": "886951790",
+    "state": "55",
+    "county": "061",
+    "land_area_sqm": 886951790,
+    "land_area_sqmi": 342.4540006865128
+  },
+  {
+    "NAME": "La Crosse County, Wisconsin",
+    "AREALAND": "1170175855",
+    "state": "55",
+    "county": "063",
+    "land_area_sqm": 1170175855,
+    "land_area_sqmi": 451.80742354836525
+  },
+  {
+    "NAME": "Lafayette County, Wisconsin",
+    "AREALAND": "1640985415",
+    "state": "55",
+    "county": "065",
+    "land_area_sqm": 1640985415,
+    "land_area_sqmi": 633.5880109503669
+  },
+  {
+    "NAME": "Langlade County, Wisconsin",
+    "AREALAND": "2255076113",
+    "state": "55",
+    "county": "067",
+    "land_area_sqm": 2255076113,
+    "land_area_sqmi": 870.6897550197634
+  },
+  {
+    "NAME": "Lincoln County, Wisconsin",
+    "AREALAND": "2275832535",
+    "state": "55",
+    "county": "069",
+    "land_area_sqm": 2275832535,
+    "land_area_sqmi": 878.703854358621
+  },
+  {
+    "NAME": "Manitowoc County, Wisconsin",
+    "AREALAND": "1526285247",
+    "state": "55",
+    "county": "071",
+    "land_area_sqm": 1526285247,
+    "land_area_sqmi": 589.3020284946405
+  },
+  {
+    "NAME": "Marathon County, Wisconsin",
+    "AREALAND": "4002033765",
+    "state": "55",
+    "county": "073",
+    "land_area_sqm": 4002033765,
+    "land_area_sqmi": 1545.19387542671
+  },
+  {
+    "NAME": "Marinette County, Wisconsin",
+    "AREALAND": "3624605714",
+    "state": "55",
+    "county": "075",
+    "land_area_sqm": 3624605714,
+    "land_area_sqmi": 1399.4680902222367
+  },
+  {
+    "NAME": "Marquette County, Wisconsin",
+    "AREALAND": "1180290395",
+    "state": "55",
+    "county": "077",
+    "land_area_sqm": 1180290395,
+    "land_area_sqmi": 455.7126692755358
+  },
+  {
+    "NAME": "Menominee County, Wisconsin",
+    "AREALAND": "926217566",
+    "state": "55",
+    "county": "078",
+    "land_area_sqm": 926217566,
+    "land_area_sqmi": 357.61460155892377
+  },
+  {
+    "NAME": "Milwaukee County, Wisconsin",
+    "AREALAND": "625371985",
+    "state": "55",
+    "county": "079",
+    "land_area_sqm": 625371985,
+    "land_area_sqmi": 241.45747333179844
+  },
+  {
+    "NAME": "Monroe County, Wisconsin",
+    "AREALAND": "2333329774",
+    "state": "55",
+    "county": "081",
+    "land_area_sqm": 2333329774,
+    "land_area_sqmi": 900.903662449632
+  },
+  {
+    "NAME": "Oconto County, Wisconsin",
+    "AREALAND": "2583453775",
+    "state": "55",
+    "county": "083",
+    "land_area_sqm": 2583453775,
+    "land_area_sqmi": 997.4770791515333
+  },
+  {
+    "NAME": "Oneida County, Wisconsin",
+    "AREALAND": "2885102824",
+    "state": "55",
+    "county": "085",
+    "land_area_sqm": 2885102824,
+    "land_area_sqmi": 1113.9444281078186
+  },
+  {
+    "NAME": "Outagamie County, Wisconsin",
+    "AREALAND": "1651266086",
+    "state": "55",
+    "county": "087",
+    "land_area_sqm": 1651266086,
+    "land_area_sqmi": 637.5574002152466
+  },
+  {
+    "NAME": "Ozaukee County, Wisconsin",
+    "AREALAND": "603495166",
+    "state": "55",
+    "county": "089",
+    "land_area_sqm": 603495166,
+    "land_area_sqmi": 233.01078629276026
+  },
+  {
+    "NAME": "Pepin County, Wisconsin",
+    "AREALAND": "600897314",
+    "state": "55",
+    "county": "091",
+    "land_area_sqm": 600897314,
+    "land_area_sqmi": 232.0077500278563
+  },
+  {
+    "NAME": "Pierce County, Wisconsin",
+    "AREALAND": "1486700541",
+    "state": "55",
+    "county": "093",
+    "land_area_sqm": 1486700541,
+    "land_area_sqmi": 574.0182880607896
+  },
+  {
+    "NAME": "Polk County, Wisconsin",
+    "AREALAND": "2368076577",
+    "state": "55",
+    "county": "095",
+    "land_area_sqm": 2368076577,
+    "land_area_sqmi": 914.3194780921215
+  },
+  {
+    "NAME": "Portage County, Wisconsin",
+    "AREALAND": "2074252976",
+    "state": "55",
+    "county": "097",
+    "land_area_sqm": 2074252976,
+    "land_area_sqmi": 800.8735515005898
+  },
+  {
+    "NAME": "Price County, Wisconsin",
+    "AREALAND": "3247992725",
+    "state": "55",
+    "county": "099",
+    "land_area_sqm": 3247992725,
+    "land_area_sqmi": 1254.05700221535
+  },
+  {
+    "NAME": "Racine County, Wisconsin",
+    "AREALAND": "861457778",
+    "state": "55",
+    "county": "101",
+    "land_area_sqm": 861457778,
+    "land_area_sqmi": 332.6107076221288
+  },
+  {
+    "NAME": "Richland County, Wisconsin",
+    "AREALAND": "1518120286",
+    "state": "55",
+    "county": "103",
+    "land_area_sqm": 1518120286,
+    "land_area_sqmi": 586.1495194277167
+  },
+  {
+    "NAME": "Rock County, Wisconsin",
+    "AREALAND": "1860044982",
+    "state": "55",
+    "county": "105",
+    "land_area_sqm": 1860044982,
+    "land_area_sqmi": 718.1673826294129
+  },
+  {
+    "NAME": "Rusk County, Wisconsin",
+    "AREALAND": "2366092264",
+    "state": "55",
+    "county": "107",
+    "land_area_sqm": 2366092264,
+    "land_area_sqmi": 913.5533305594982
+  },
+  {
+    "NAME": "St. Croix County, Wisconsin",
+    "AREALAND": "1870380086",
+    "state": "55",
+    "county": "109",
+    "land_area_sqm": 1870380086,
+    "land_area_sqmi": 722.1577885930913
+  },
+  {
+    "NAME": "Sauk County, Wisconsin",
+    "AREALAND": "2153800047",
+    "state": "55",
+    "county": "111",
+    "land_area_sqm": 2153800047,
+    "land_area_sqmi": 831.5868473234034
+  },
+  {
+    "NAME": "Sawyer County, Wisconsin",
+    "AREALAND": "3257170151",
+    "state": "55",
+    "county": "113",
+    "land_area_sqm": 3257170151,
+    "land_area_sqmi": 1257.6004262042732
+  },
+  {
+    "NAME": "Shawano County, Wisconsin",
+    "AREALAND": "2313441748",
+    "state": "55",
+    "county": "115",
+    "land_area_sqm": 2313441748,
+    "land_area_sqmi": 893.2248526808875
+  },
+  {
+    "NAME": "Sheboygan County, Wisconsin",
+    "AREALAND": "1324828370",
+    "state": "55",
+    "county": "117",
+    "land_area_sqm": 1324828370,
+    "land_area_sqmi": 511.5190934216297
+  },
+  {
+    "NAME": "Taylor County, Wisconsin",
+    "AREALAND": "2525374175",
+    "state": "55",
+    "county": "119",
+    "land_area_sqm": 2525374175,
+    "land_area_sqmi": 975.0524202213423
+  },
+  {
+    "NAME": "Trempealeau County, Wisconsin",
+    "AREALAND": "1898373580",
+    "state": "55",
+    "county": "121",
+    "land_area_sqm": 1898373580,
+    "land_area_sqmi": 732.9661370530384
+  },
+  {
+    "NAME": "Vernon County, Wisconsin",
+    "AREALAND": "2050138652",
+    "state": "55",
+    "county": "123",
+    "land_area_sqm": 2050138652,
+    "land_area_sqmi": 791.56295895119
+  },
+  {
+    "NAME": "Vilas County, Wisconsin",
+    "AREALAND": "2221459139",
+    "state": "55",
+    "county": "125",
+    "land_area_sqm": 2221459139,
+    "land_area_sqmi": 857.7101687930143
+  },
+  {
+    "NAME": "Walworth County, Wisconsin",
+    "AREALAND": "1438566003",
+    "state": "55",
+    "county": "127",
+    "land_area_sqm": 1438566003,
+    "land_area_sqmi": 555.4334390361353
+  },
+  {
+    "NAME": "Washburn County, Wisconsin",
+    "AREALAND": "2064515987",
+    "state": "55",
+    "county": "129",
+    "land_area_sqm": 2064515987,
+    "land_area_sqmi": 797.1140790294979
+  },
+  {
+    "NAME": "Washington County, Wisconsin",
+    "AREALAND": "1115362170",
+    "state": "55",
+    "county": "131",
+    "land_area_sqm": 1115362170,
+    "land_area_sqmi": 430.643741449454
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "AREALAND": "1423780683",
+    "state": "55",
+    "county": "133",
+    "land_area_sqm": 1423780683,
+    "land_area_sqmi": 549.7247950686539
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "AREALAND": "1936538046",
+    "state": "55",
+    "county": "135",
+    "land_area_sqm": 1936538046,
+    "land_area_sqmi": 747.7015197571699
+  },
+  {
+    "NAME": "Waushara County, Wisconsin",
+    "AREALAND": "1621749748",
+    "state": "55",
+    "county": "137",
+    "land_area_sqm": 1621749748,
+    "land_area_sqmi": 626.1610783996997
+  },
+  {
+    "NAME": "Winnebago County, Wisconsin",
+    "AREALAND": "1125861145",
+    "state": "55",
+    "county": "139",
+    "land_area_sqm": 1125861145,
+    "land_area_sqmi": 434.6974183599631
+  },
+  {
+    "NAME": "Wood County, Wisconsin",
+    "AREALAND": "2053905279",
+    "state": "55",
+    "county": "141",
+    "land_area_sqm": 2053905279,
+    "land_area_sqmi": 793.0172617665029
+  }
+]
