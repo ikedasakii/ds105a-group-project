@@ -10593,14 +10593,6 @@
   },
   {
     "NAME": "Brown County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "3",
-    "NAICS2017": "42446",
-    "state": "55",
-    "county": "009"
-  },
-  {
-    "NAME": "Brown County, Wisconsin",
     "EMP": "358",
     "ESTAB": "5",
     "NAICS2017": "424430",
@@ -10620,6 +10612,14 @@
     "EMP": "322",
     "ESTAB": "4",
     "NAICS2017": "424450",
+    "state": "55",
+    "county": "009"
+  },
+  {
+    "NAME": "Brown County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "3",
+    "NAICS2017": "42446",
     "state": "55",
     "county": "009"
   },
@@ -21689,14 +21689,6 @@
   },
   {
     "NAME": "Chippewa County, Wisconsin",
-    "EMP": "8",
-    "ESTAB": "3",
-    "NAICS2017": "238330",
-    "state": "55",
-    "county": "017"
-  },
-  {
-    "NAME": "Chippewa County, Wisconsin",
     "EMP": "28",
     "ESTAB": "4",
     "NAICS2017": "23831",
@@ -21716,6 +21708,14 @@
     "EMP": "8",
     "ESTAB": "3",
     "NAICS2017": "23833",
+    "state": "55",
+    "county": "017"
+  },
+  {
+    "NAME": "Chippewa County, Wisconsin",
+    "EMP": "8",
+    "ESTAB": "3",
+    "NAICS2017": "238330",
     "state": "55",
     "county": "017"
   },
@@ -31985,14 +31985,6 @@
   },
   {
     "NAME": "Crawford County, Wisconsin",
-    "EMP": "41",
-    "ESTAB": "6",
-    "NAICS2017": "484121",
-    "state": "55",
-    "county": "023"
-  },
-  {
-    "NAME": "Crawford County, Wisconsin",
     "EMP": "63",
     "ESTAB": "14",
     "NAICS2017": "484",
@@ -32012,6 +32004,14 @@
     "EMP": "41",
     "ESTAB": "6",
     "NAICS2017": "48412",
+    "state": "55",
+    "county": "023"
+  },
+  {
+    "NAME": "Crawford County, Wisconsin",
+    "EMP": "41",
+    "ESTAB": "6",
+    "NAICS2017": "484121",
     "state": "55",
     "county": "023"
   },
@@ -37881,6 +37881,22 @@
   },
   {
     "NAME": "Dane County, Wisconsin",
+    "EMP": "10",
+    "ESTAB": "4",
+    "NAICS2017": "517911",
+    "state": "55",
+    "county": "025"
+  },
+  {
+    "NAME": "Dane County, Wisconsin",
+    "EMP": "1509",
+    "ESTAB": "34",
+    "NAICS2017": "518",
+    "state": "55",
+    "county": "025"
+  },
+  {
+    "NAME": "Dane County, Wisconsin",
     "EMP": "1509",
     "ESTAB": "34",
     "NAICS2017": "5182",
@@ -38793,33 +38809,17 @@
   },
   {
     "NAME": "Dane County, Wisconsin",
-    "EMP": "206",
-    "ESTAB": "22",
-    "NAICS2017": "54119",
-    "state": "55",
-    "county": "025"
-  },
-  {
-    "NAME": "Dane County, Wisconsin",
-    "EMP": "10",
-    "ESTAB": "4",
-    "NAICS2017": "517911",
-    "state": "55",
-    "county": "025"
-  },
-  {
-    "NAME": "Dane County, Wisconsin",
-    "EMP": "1509",
-    "ESTAB": "34",
-    "NAICS2017": "518",
-    "state": "55",
-    "county": "025"
-  },
-  {
-    "NAME": "Dane County, Wisconsin",
     "EMP": "1733",
     "ESTAB": "220",
     "NAICS2017": "541110",
+    "state": "55",
+    "county": "025"
+  },
+  {
+    "NAME": "Dane County, Wisconsin",
+    "EMP": "206",
+    "ESTAB": "22",
+    "NAICS2017": "54119",
     "state": "55",
     "county": "025"
   },
@@ -43017,14 +43017,6 @@
   },
   {
     "NAME": "Dodge County, Wisconsin",
-    "EMP": "837",
-    "ESTAB": "5",
-    "NAICS2017": "3321",
-    "state": "55",
-    "county": "027"
-  },
-  {
-    "NAME": "Dodge County, Wisconsin",
     "EMP": "34",
     "ESTAB": "3",
     "NAICS2017": "32732",
@@ -43044,6 +43036,14 @@
     "EMP": "2202",
     "ESTAB": "41",
     "NAICS2017": "332",
+    "state": "55",
+    "county": "027"
+  },
+  {
+    "NAME": "Dodge County, Wisconsin",
+    "EMP": "837",
+    "ESTAB": "5",
+    "NAICS2017": "3321",
     "state": "55",
     "county": "027"
   },
@@ -51161,14 +51161,6 @@
   },
   {
     "NAME": "Douglas County, Wisconsin",
-    "EMP": "8",
-    "ESTAB": "3",
-    "NAICS2017": "541191",
-    "state": "55",
-    "county": "031"
-  },
-  {
-    "NAME": "Douglas County, Wisconsin",
     "EMP": "44",
     "ESTAB": "10",
     "NAICS2017": "54111",
@@ -51188,6 +51180,14 @@
     "EMP": "8",
     "ESTAB": "4",
     "NAICS2017": "54119",
+    "state": "55",
+    "county": "031"
+  },
+  {
+    "NAME": "Douglas County, Wisconsin",
+    "EMP": "8",
+    "ESTAB": "3",
+    "NAICS2017": "541191",
     "state": "55",
     "county": "031"
   },
@@ -58387,14 +58387,6 @@
     "NAME": "Eau Claire County, Wisconsin",
     "EMP": "1845",
     "ESTAB": "18",
-    "NAICS2017": "55111",
-    "state": "55",
-    "county": "035"
-  },
-  {
-    "NAME": "Eau Claire County, Wisconsin",
-    "EMP": "1845",
-    "ESTAB": "18",
     "NAICS2017": "55",
     "state": "55",
     "county": "035"
@@ -58412,6 +58404,14 @@
     "EMP": "1845",
     "ESTAB": "18",
     "NAICS2017": "5511",
+    "state": "55",
+    "county": "035"
+  },
+  {
+    "NAME": "Eau Claire County, Wisconsin",
+    "EMP": "1845",
+    "ESTAB": "18",
+    "NAICS2017": "55111",
     "state": "55",
     "county": "035"
   },
@@ -67849,14 +67849,6 @@
   },
   {
     "NAME": "Grant County, Wisconsin",
-    "EMP": "425",
-    "ESTAB": "48",
-    "NAICS2017": "522",
-    "state": "55",
-    "county": "043"
-  },
-  {
-    "NAME": "Grant County, Wisconsin",
     "EMP": "83",
     "ESTAB": "29",
     "NAICS2017": "51731",
@@ -67876,6 +67868,14 @@
     "EMP": "636",
     "ESTAB": "83",
     "NAICS2017": "52",
+    "state": "55",
+    "county": "043"
+  },
+  {
+    "NAME": "Grant County, Wisconsin",
+    "EMP": "425",
+    "ESTAB": "48",
+    "NAICS2017": "522",
     "state": "55",
     "county": "043"
   },
@@ -79961,6 +79961,14 @@
   },
   {
     "NAME": "Jefferson County, Wisconsin",
+    "EMP": "91",
+    "ESTAB": "26",
+    "NAICS2017": "4842",
+    "state": "55",
+    "county": "055"
+  },
+  {
+    "NAME": "Jefferson County, Wisconsin",
     "EMP": "12",
     "ESTAB": "3",
     "NAICS2017": "48421",
@@ -81473,22 +81481,6 @@
   },
   {
     "NAME": "Jefferson County, Wisconsin",
-    "EMP": "38",
-    "ESTAB": "11",
-    "NAICS2017": "624190",
-    "state": "55",
-    "county": "055"
-  },
-  {
-    "NAME": "Jefferson County, Wisconsin",
-    "EMP": "91",
-    "ESTAB": "26",
-    "NAICS2017": "4842",
-    "state": "55",
-    "county": "055"
-  },
-  {
-    "NAME": "Jefferson County, Wisconsin",
     "EMP": "123",
     "ESTAB": "9",
     "NAICS2017": "624120",
@@ -81500,6 +81492,14 @@
     "EMP": "38",
     "ESTAB": "11",
     "NAICS2017": "62419",
+    "state": "55",
+    "county": "055"
+  },
+  {
+    "NAME": "Jefferson County, Wisconsin",
+    "EMP": "38",
+    "ESTAB": "11",
+    "NAICS2017": "624190",
     "state": "55",
     "county": "055"
   },
@@ -84073,14 +84073,6 @@
   },
   {
     "NAME": "Kenosha County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "3",
-    "NAICS2017": "11521",
-    "state": "55",
-    "county": "059"
-  },
-  {
-    "NAME": "Kenosha County, Wisconsin",
     "EMP": "22",
     "ESTAB": "5",
     "NAICS2017": "11",
@@ -84100,6 +84092,14 @@
     "EMP": "14",
     "ESTAB": "3",
     "NAICS2017": "1152",
+    "state": "55",
+    "county": "059"
+  },
+  {
+    "NAME": "Kenosha County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "3",
+    "NAICS2017": "11521",
     "state": "55",
     "county": "059"
   },
@@ -105753,14 +105753,6 @@
   },
   {
     "NAME": "Manitowoc County, Wisconsin",
-    "EMP": "52",
-    "ESTAB": "6",
-    "NAICS2017": "561110",
-    "state": "55",
-    "county": "071"
-  },
-  {
-    "NAME": "Manitowoc County, Wisconsin",
     "EMP": "1212",
     "ESTAB": "69",
     "NAICS2017": "561",
@@ -105780,6 +105772,14 @@
     "EMP": "52",
     "ESTAB": "6",
     "NAICS2017": "56111",
+    "state": "55",
+    "county": "071"
+  },
+  {
+    "NAME": "Manitowoc County, Wisconsin",
+    "EMP": "52",
+    "ESTAB": "6",
+    "NAICS2017": "561110",
     "state": "55",
     "county": "071"
   },
@@ -112721,14 +112721,6 @@
   },
   {
     "NAME": "Marathon County, Wisconsin",
-    "EMP": "44",
-    "ESTAB": "6",
-    "NAICS2017": "72232",
-    "state": "55",
-    "county": "073"
-  },
-  {
-    "NAME": "Marathon County, Wisconsin",
     "EMP": "113",
     "ESTAB": "13",
     "NAICS2017": "7223",
@@ -112748,6 +112740,14 @@
     "EMP": "69",
     "ESTAB": "7",
     "NAICS2017": "722310",
+    "state": "55",
+    "county": "073"
+  },
+  {
+    "NAME": "Marathon County, Wisconsin",
+    "EMP": "44",
+    "ESTAB": "6",
+    "NAICS2017": "72232",
     "state": "55",
     "county": "073"
   },
@@ -118569,14 +118569,6 @@
   },
   {
     "NAME": "Milwaukee County, Wisconsin",
-    "EMP": "446",
-    "ESTAB": "5",
-    "NAICS2017": "322291",
-    "state": "55",
-    "county": "079"
-  },
-  {
-    "NAME": "Milwaukee County, Wisconsin",
     "EMP": "469",
     "ESTAB": "9",
     "NAICS2017": "32221",
@@ -118596,6 +118588,14 @@
     "EMP": "504",
     "ESTAB": "7",
     "NAICS2017": "32229",
+    "state": "55",
+    "county": "079"
+  },
+  {
+    "NAME": "Milwaukee County, Wisconsin",
+    "EMP": "446",
+    "ESTAB": "5",
+    "NAICS2017": "322291",
     "state": "55",
     "county": "079"
   },
@@ -123601,6 +123601,14 @@
   },
   {
     "NAME": "Milwaukee County, Wisconsin",
+    "EMP": "22833",
+    "ESTAB": "68",
+    "NAICS2017": "5241",
+    "state": "55",
+    "county": "079"
+  },
+  {
+    "NAME": "Milwaukee County, Wisconsin",
     "EMP": "21387",
     "ESTAB": "38",
     "NAICS2017": "52411",
@@ -124497,22 +124505,6 @@
   },
   {
     "NAME": "Milwaukee County, Wisconsin",
-    "EMP": "296",
-    "ESTAB": "21",
-    "NAICS2017": "541715",
-    "state": "55",
-    "county": "079"
-  },
-  {
-    "NAME": "Milwaukee County, Wisconsin",
-    "EMP": "22833",
-    "ESTAB": "68",
-    "NAICS2017": "5241",
-    "state": "55",
-    "county": "079"
-  },
-  {
-    "NAME": "Milwaukee County, Wisconsin",
     "EMP": "351",
     "ESTAB": "26",
     "NAICS2017": "54171",
@@ -124524,6 +124516,14 @@
     "EMP": "54",
     "ESTAB": "4",
     "NAICS2017": "541713",
+    "state": "55",
+    "county": "079"
+  },
+  {
+    "NAME": "Milwaukee County, Wisconsin",
+    "EMP": "296",
+    "ESTAB": "21",
+    "NAICS2017": "541715",
     "state": "55",
     "county": "079"
   },
@@ -130361,14 +130361,6 @@
   },
   {
     "NAME": "Monroe County, Wisconsin",
-    "EMP": "40",
-    "ESTAB": "9",
-    "NAICS2017": "8122",
-    "state": "55",
-    "county": "081"
-  },
-  {
-    "NAME": "Monroe County, Wisconsin",
     "EMP": "50",
     "ESTAB": "14",
     "NAICS2017": "81211",
@@ -130388,6 +130380,14 @@
     "EMP": "4",
     "ESTAB": "3",
     "NAICS2017": "812113",
+    "state": "55",
+    "county": "081"
+  },
+  {
+    "NAME": "Monroe County, Wisconsin",
+    "EMP": "40",
+    "ESTAB": "9",
+    "NAICS2017": "8122",
     "state": "55",
     "county": "081"
   },
@@ -139905,6 +139905,30 @@
   },
   {
     "NAME": "Outagamie County, Wisconsin",
+    "EMP": "205",
+    "ESTAB": "13",
+    "NAICS2017": "48411",
+    "state": "55",
+    "county": "087"
+  },
+  {
+    "NAME": "Outagamie County, Wisconsin",
+    "EMP": "205",
+    "ESTAB": "13",
+    "NAICS2017": "484110",
+    "state": "55",
+    "county": "087"
+  },
+  {
+    "NAME": "Outagamie County, Wisconsin",
+    "EMP": "628",
+    "ESTAB": "37",
+    "NAICS2017": "48412",
+    "state": "55",
+    "county": "087"
+  },
+  {
+    "NAME": "Outagamie County, Wisconsin",
     "EMP": "379",
     "ESTAB": "26",
     "NAICS2017": "484121",
@@ -141260,30 +141284,6 @@
     "EMP": "402",
     "ESTAB": "30",
     "NAICS2017": "541512",
-    "state": "55",
-    "county": "087"
-  },
-  {
-    "NAME": "Outagamie County, Wisconsin",
-    "EMP": "205",
-    "ESTAB": "13",
-    "NAICS2017": "48411",
-    "state": "55",
-    "county": "087"
-  },
-  {
-    "NAME": "Outagamie County, Wisconsin",
-    "EMP": "205",
-    "ESTAB": "13",
-    "NAICS2017": "484110",
-    "state": "55",
-    "county": "087"
-  },
-  {
-    "NAME": "Outagamie County, Wisconsin",
-    "EMP": "628",
-    "ESTAB": "37",
-    "NAICS2017": "48412",
     "state": "55",
     "county": "087"
   },
@@ -149009,14 +149009,6 @@
   },
   {
     "NAME": "Ozaukee County, Wisconsin",
-    "EMP": "13",
-    "ESTAB": "12",
-    "NAICS2017": "8132",
-    "state": "55",
-    "county": "089"
-  },
-  {
-    "NAME": "Ozaukee County, Wisconsin",
     "EMP": "778",
     "ESTAB": "61",
     "NAICS2017": "8131",
@@ -149036,6 +149028,14 @@
     "EMP": "778",
     "ESTAB": "61",
     "NAICS2017": "813110",
+    "state": "55",
+    "county": "089"
+  },
+  {
+    "NAME": "Ozaukee County, Wisconsin",
+    "EMP": "13",
+    "ESTAB": "12",
+    "NAICS2017": "8132",
     "state": "55",
     "county": "089"
   },
@@ -152513,14 +152513,6 @@
   },
   {
     "NAME": "Polk County, Wisconsin",
-    "EMP": "66",
-    "ESTAB": "4",
-    "NAICS2017": "22112",
-    "state": "55",
-    "county": "095"
-  },
-  {
-    "NAME": "Polk County, Wisconsin",
     "EMP": "106",
     "ESTAB": "11",
     "NAICS2017": "221",
@@ -152540,6 +152532,14 @@
     "EMP": "24",
     "ESTAB": "3",
     "NAICS2017": "22111",
+    "state": "55",
+    "county": "095"
+  },
+  {
+    "NAME": "Polk County, Wisconsin",
+    "EMP": "66",
+    "ESTAB": "4",
+    "NAICS2017": "22112",
     "state": "55",
     "county": "095"
   },
@@ -163497,14 +163497,6 @@
   },
   {
     "NAME": "Racine County, Wisconsin",
-    "EMP": "1010",
-    "ESTAB": "40",
-    "NAICS2017": "444",
-    "state": "55",
-    "county": "101"
-  },
-  {
-    "NAME": "Racine County, Wisconsin",
     "EMP": "254",
     "ESTAB": "13",
     "NAICS2017": "44314",
@@ -163524,6 +163516,14 @@
     "EMP": "77",
     "ESTAB": "9",
     "NAICS2017": "443142",
+    "state": "55",
+    "county": "101"
+  },
+  {
+    "NAME": "Racine County, Wisconsin",
+    "EMP": "1010",
+    "ESTAB": "40",
+    "NAICS2017": "444",
     "state": "55",
     "county": "101"
   },
@@ -179641,14 +179641,6 @@
   },
   {
     "NAME": "St. Croix County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "4",
-    "NAICS2017": "562991",
-    "state": "55",
-    "county": "109"
-  },
-  {
-    "NAME": "St. Croix County, Wisconsin",
     "EMP": "36",
     "ESTAB": "5",
     "NAICS2017": "562111",
@@ -179668,6 +179660,14 @@
     "EMP": "14",
     "ESTAB": "6",
     "NAICS2017": "56299",
+    "state": "55",
+    "county": "109"
+  },
+  {
+    "NAME": "St. Croix County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "4",
+    "NAICS2017": "562991",
     "state": "55",
     "county": "109"
   },
@@ -184145,14 +184145,6 @@
   },
   {
     "NAME": "Sauk County, Wisconsin",
-    "EMP": "493",
-    "ESTAB": "13",
-    "NAICS2017": "623312",
-    "state": "55",
-    "county": "111"
-  },
-  {
-    "NAME": "Sauk County, Wisconsin",
     "EMP": "53",
     "ESTAB": "9",
     "NAICS2017": "623210",
@@ -184172,6 +184164,14 @@
     "EMP": "493",
     "ESTAB": "13",
     "NAICS2017": "62331",
+    "state": "55",
+    "county": "111"
+  },
+  {
+    "NAME": "Sauk County, Wisconsin",
+    "EMP": "493",
+    "ESTAB": "13",
+    "NAICS2017": "623312",
     "state": "55",
     "county": "111"
   },
@@ -192577,14 +192577,6 @@
   },
   {
     "NAME": "Sheboygan County, Wisconsin",
-    "EMP": "276",
-    "ESTAB": "64",
-    "NAICS2017": "5242",
-    "state": "55",
-    "county": "117"
-  },
-  {
-    "NAME": "Sheboygan County, Wisconsin",
     "EMP": "1568",
     "ESTAB": "67",
     "NAICS2017": "524",
@@ -192604,6 +192596,14 @@
     "EMP": "1292",
     "ESTAB": "3",
     "NAICS2017": "52412",
+    "state": "55",
+    "county": "117"
+  },
+  {
+    "NAME": "Sheboygan County, Wisconsin",
+    "EMP": "276",
+    "ESTAB": "64",
+    "NAICS2017": "5242",
     "state": "55",
     "county": "117"
   },
@@ -201353,14 +201353,6 @@
   },
   {
     "NAME": "Vilas County, Wisconsin",
-    "EMP": "248",
-    "ESTAB": "24",
-    "NAICS2017": "4471",
-    "state": "55",
-    "county": "125"
-  },
-  {
-    "NAME": "Vilas County, Wisconsin",
     "EMP": "49",
     "ESTAB": "4",
     "NAICS2017": "44611",
@@ -201380,6 +201372,14 @@
     "EMP": "248",
     "ESTAB": "24",
     "NAICS2017": "447",
+    "state": "55",
+    "county": "125"
+  },
+  {
+    "NAME": "Vilas County, Wisconsin",
+    "EMP": "248",
+    "ESTAB": "24",
+    "NAICS2017": "4471",
     "state": "55",
     "county": "125"
   },
@@ -212481,14 +212481,6 @@
   },
   {
     "NAME": "Washington County, Wisconsin",
-    "EMP": "75",
-    "ESTAB": "4",
-    "NAICS2017": "44422",
-    "state": "55",
-    "county": "131"
-  },
-  {
-    "NAME": "Washington County, Wisconsin",
     "EMP": "160",
     "ESTAB": "7",
     "NAICS2017": "44419",
@@ -212508,6 +212500,14 @@
     "EMP": "102",
     "ESTAB": "6",
     "NAICS2017": "4442",
+    "state": "55",
+    "county": "131"
+  },
+  {
+    "NAME": "Washington County, Wisconsin",
+    "EMP": "75",
+    "ESTAB": "4",
+    "NAICS2017": "44422",
     "state": "55",
     "county": "131"
   },
@@ -221123,6 +221123,22 @@
     "NAME": "Waukesha County, Wisconsin",
     "EMP": "2848",
     "ESTAB": "16",
+    "NAICS2017": "4921",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "2848",
+    "ESTAB": "16",
+    "NAICS2017": "49211",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "2848",
+    "ESTAB": "16",
     "NAICS2017": "492110",
     "state": "55",
     "county": "133"
@@ -221529,30 +221545,6 @@
   },
   {
     "NAME": "Waukesha County, Wisconsin",
-    "EMP": "257",
-    "ESTAB": "12",
-    "NAICS2017": "52222",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "2848",
-    "ESTAB": "16",
-    "NAICS2017": "4921",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "2848",
-    "ESTAB": "16",
-    "NAICS2017": "49211",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
     "EMP": "679",
     "ESTAB": "29",
     "NAICS2017": "52213",
@@ -221572,6 +221564,14 @@
     "EMP": "1624",
     "ESTAB": "46",
     "NAICS2017": "5222",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "257",
+    "ESTAB": "12",
+    "NAICS2017": "52222",
     "state": "55",
     "county": "133"
   },
@@ -225224,6 +225224,3406 @@
     "county": "133"
   },
   {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "31",
+    "ESTAB": "5",
+    "NAICS2017": "81222",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "31",
+    "ESTAB": "5",
+    "NAICS2017": "812220",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "567",
+    "ESTAB": "31",
+    "NAICS2017": "8123",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "56",
+    "ESTAB": "9",
+    "NAICS2017": "81231",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "56",
+    "ESTAB": "9",
+    "NAICS2017": "812310",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "143",
+    "ESTAB": "17",
+    "NAICS2017": "81232",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "143",
+    "ESTAB": "17",
+    "NAICS2017": "812320",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "368",
+    "ESTAB": "5",
+    "NAICS2017": "81233",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "368",
+    "ESTAB": "5",
+    "NAICS2017": "812332",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "374",
+    "ESTAB": "61",
+    "NAICS2017": "8129",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "317",
+    "ESTAB": "42",
+    "NAICS2017": "81291",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "317",
+    "ESTAB": "42",
+    "NAICS2017": "812910",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "54",
+    "ESTAB": "18",
+    "NAICS2017": "81299",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "54",
+    "ESTAB": "18",
+    "NAICS2017": "812990",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "4335",
+    "ESTAB": "379",
+    "NAICS2017": "813",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "2879",
+    "ESTAB": "225",
+    "NAICS2017": "8131",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "2879",
+    "ESTAB": "225",
+    "NAICS2017": "81311",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "2879",
+    "ESTAB": "225",
+    "NAICS2017": "813110",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "151",
+    "ESTAB": "38",
+    "NAICS2017": "8132",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "151",
+    "ESTAB": "38",
+    "NAICS2017": "81321",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "65",
+    "ESTAB": "20",
+    "NAICS2017": "813211",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "42",
+    "ESTAB": "10",
+    "NAICS2017": "813212",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "44",
+    "ESTAB": "8",
+    "NAICS2017": "813219",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "139",
+    "ESTAB": "15",
+    "NAICS2017": "8133",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "139",
+    "ESTAB": "15",
+    "NAICS2017": "81331",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "118",
+    "ESTAB": "11",
+    "NAICS2017": "813312",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "12",
+    "ESTAB": "3",
+    "NAICS2017": "813319",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "219",
+    "ESTAB": "22",
+    "NAICS2017": "8134",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "219",
+    "ESTAB": "22",
+    "NAICS2017": "81341",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "219",
+    "ESTAB": "22",
+    "NAICS2017": "813410",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "947",
+    "ESTAB": "79",
+    "NAICS2017": "8139",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "234",
+    "ESTAB": "23",
+    "NAICS2017": "81391",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "234",
+    "ESTAB": "23",
+    "NAICS2017": "813910",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "169",
+    "ESTAB": "6",
+    "NAICS2017": "81392",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "169",
+    "ESTAB": "6",
+    "NAICS2017": "813920",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "515",
+    "ESTAB": "34",
+    "NAICS2017": "81393",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "515",
+    "ESTAB": "34",
+    "NAICS2017": "813930",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "27",
+    "ESTAB": "15",
+    "NAICS2017": "81399",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "27",
+    "ESTAB": "15",
+    "NAICS2017": "813990",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waukesha County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "13",
+    "NAICS2017": "99",
+    "state": "55",
+    "county": "133"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "15410",
+    "ESTAB": "1171",
+    "NAICS2017": "00",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "20",
+    "ESTAB": "6",
+    "NAICS2017": "11",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "4",
+    "NAICS2017": "113",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "4",
+    "NAICS2017": "1133",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "4",
+    "NAICS2017": "11331",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "4",
+    "NAICS2017": "113310",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "591",
+    "ESTAB": "122",
+    "NAICS2017": "23",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "113",
+    "ESTAB": "36",
+    "NAICS2017": "236",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "102",
+    "ESTAB": "33",
+    "NAICS2017": "2361",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "102",
+    "ESTAB": "33",
+    "NAICS2017": "23611",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "49",
+    "ESTAB": "14",
+    "NAICS2017": "236115",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "51",
+    "ESTAB": "17",
+    "NAICS2017": "236118",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "3",
+    "NAICS2017": "2362",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "3",
+    "NAICS2017": "23622",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "3",
+    "NAICS2017": "236220",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "5",
+    "NAICS2017": "237",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "5",
+    "NAICS2017": "2371",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "16",
+    "ESTAB": "3",
+    "NAICS2017": "23713",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "16",
+    "ESTAB": "3",
+    "NAICS2017": "237130",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "449",
+    "ESTAB": "81",
+    "NAICS2017": "238",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "51",
+    "ESTAB": "19",
+    "NAICS2017": "2381",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "3",
+    "NAICS2017": "23811",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "3",
+    "NAICS2017": "238110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "10",
+    "ESTAB": "4",
+    "NAICS2017": "23814",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "10",
+    "ESTAB": "4",
+    "NAICS2017": "238140",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "17",
+    "ESTAB": "4",
+    "NAICS2017": "23816",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "17",
+    "ESTAB": "4",
+    "NAICS2017": "238160",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "4",
+    "ESTAB": "3",
+    "NAICS2017": "23817",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "4",
+    "ESTAB": "3",
+    "NAICS2017": "238170",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "253",
+    "ESTAB": "33",
+    "NAICS2017": "2382",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "177",
+    "ESTAB": "16",
+    "NAICS2017": "23821",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "177",
+    "ESTAB": "16",
+    "NAICS2017": "238210",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "74",
+    "ESTAB": "16",
+    "NAICS2017": "23822",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "74",
+    "ESTAB": "16",
+    "NAICS2017": "238220",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "112",
+    "ESTAB": "21",
+    "NAICS2017": "2383",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "54",
+    "ESTAB": "5",
+    "NAICS2017": "23831",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "54",
+    "ESTAB": "5",
+    "NAICS2017": "238310",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "36",
+    "ESTAB": "7",
+    "NAICS2017": "23833",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "36",
+    "ESTAB": "7",
+    "NAICS2017": "238330",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "16",
+    "ESTAB": "5",
+    "NAICS2017": "23835",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "16",
+    "ESTAB": "5",
+    "NAICS2017": "238350",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "33",
+    "ESTAB": "8",
+    "NAICS2017": "2389",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "6",
+    "NAICS2017": "23891",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "6",
+    "NAICS2017": "238910",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "6011",
+    "ESTAB": "77",
+    "NAICS2017": "31-33",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "1311",
+    "ESTAB": "11",
+    "NAICS2017": "311",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "452",
+    "ESTAB": "5",
+    "NAICS2017": "3115",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "452",
+    "ESTAB": "5",
+    "NAICS2017": "31151",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "452",
+    "ESTAB": "5",
+    "NAICS2017": "311513",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "338",
+    "ESTAB": "9",
+    "NAICS2017": "321",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "15",
+    "ESTAB": "3",
+    "NAICS2017": "3211",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "15",
+    "ESTAB": "3",
+    "NAICS2017": "32111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "15",
+    "ESTAB": "3",
+    "NAICS2017": "321113",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "236",
+    "ESTAB": "3",
+    "NAICS2017": "3212",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "236",
+    "ESTAB": "3",
+    "NAICS2017": "32121",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "87",
+    "ESTAB": "3",
+    "NAICS2017": "3219",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "433",
+    "ESTAB": "6",
+    "NAICS2017": "326",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "433",
+    "ESTAB": "6",
+    "NAICS2017": "3261",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "430",
+    "ESTAB": "5",
+    "NAICS2017": "32619",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "430",
+    "ESTAB": "5",
+    "NAICS2017": "326199",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "1430",
+    "ESTAB": "3",
+    "NAICS2017": "331",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "1430",
+    "ESTAB": "3",
+    "NAICS2017": "3315",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "1430",
+    "ESTAB": "3",
+    "NAICS2017": "33151",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "642",
+    "ESTAB": "17",
+    "NAICS2017": "332",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "118",
+    "ESTAB": "5",
+    "NAICS2017": "3323",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "101",
+    "ESTAB": "4",
+    "NAICS2017": "33231",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "101",
+    "ESTAB": "4",
+    "NAICS2017": "332312",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "165",
+    "ESTAB": "9",
+    "NAICS2017": "3327",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "43",
+    "ESTAB": "5",
+    "NAICS2017": "33271",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "43",
+    "ESTAB": "5",
+    "NAICS2017": "332710",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "122",
+    "ESTAB": "4",
+    "NAICS2017": "33272",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "112",
+    "ESTAB": "3",
+    "NAICS2017": "332721",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "616",
+    "ESTAB": "8",
+    "NAICS2017": "333",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "139",
+    "ESTAB": "3",
+    "NAICS2017": "3331",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "53",
+    "ESTAB": "3",
+    "NAICS2017": "334",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "865",
+    "ESTAB": "8",
+    "NAICS2017": "336",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "845",
+    "ESTAB": "6",
+    "NAICS2017": "3362",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "845",
+    "ESTAB": "6",
+    "NAICS2017": "33621",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "695",
+    "ESTAB": "3",
+    "NAICS2017": "336211",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "7",
+    "ESTAB": "3",
+    "NAICS2017": "339",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "7",
+    "ESTAB": "3",
+    "NAICS2017": "3399",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "236",
+    "ESTAB": "36",
+    "NAICS2017": "42",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "163",
+    "ESTAB": "23",
+    "NAICS2017": "423",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "9",
+    "ESTAB": "3",
+    "NAICS2017": "4234",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "102",
+    "ESTAB": "14",
+    "NAICS2017": "4238",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "39",
+    "ESTAB": "4",
+    "NAICS2017": "42382",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "39",
+    "ESTAB": "4",
+    "NAICS2017": "423820",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "31",
+    "ESTAB": "8",
+    "NAICS2017": "42383",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "31",
+    "ESTAB": "8",
+    "NAICS2017": "423830",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "34",
+    "ESTAB": "3",
+    "NAICS2017": "4239",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "34",
+    "ESTAB": "3",
+    "NAICS2017": "42393",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "34",
+    "ESTAB": "3",
+    "NAICS2017": "423930",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "69",
+    "ESTAB": "10",
+    "NAICS2017": "424",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "3",
+    "NAICS2017": "4244",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "3",
+    "NAICS2017": "42449",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "3",
+    "NAICS2017": "424490",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "4",
+    "ESTAB": "3",
+    "NAICS2017": "425",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "4",
+    "ESTAB": "3",
+    "NAICS2017": "4251",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "4",
+    "ESTAB": "3",
+    "NAICS2017": "42512",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "4",
+    "ESTAB": "3",
+    "NAICS2017": "425120",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "2254",
+    "ESTAB": "173",
+    "NAICS2017": "44-45",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "307",
+    "ESTAB": "30",
+    "NAICS2017": "441",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "214",
+    "ESTAB": "15",
+    "NAICS2017": "4411",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "202",
+    "ESTAB": "10",
+    "NAICS2017": "44111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "202",
+    "ESTAB": "10",
+    "NAICS2017": "441110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "12",
+    "ESTAB": "5",
+    "NAICS2017": "44112",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "12",
+    "ESTAB": "5",
+    "NAICS2017": "441120",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "3",
+    "NAICS2017": "4412",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "3",
+    "NAICS2017": "44122",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "88",
+    "ESTAB": "12",
+    "NAICS2017": "4413",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "75",
+    "ESTAB": "9",
+    "NAICS2017": "44131",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "75",
+    "ESTAB": "9",
+    "NAICS2017": "441310",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "13",
+    "ESTAB": "3",
+    "NAICS2017": "44132",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "13",
+    "ESTAB": "3",
+    "NAICS2017": "441320",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "69",
+    "ESTAB": "12",
+    "NAICS2017": "442",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "55",
+    "ESTAB": "8",
+    "NAICS2017": "4421",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "55",
+    "ESTAB": "8",
+    "NAICS2017": "44211",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "55",
+    "ESTAB": "8",
+    "NAICS2017": "442110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "4",
+    "NAICS2017": "4422",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "9",
+    "ESTAB": "3",
+    "NAICS2017": "44221",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "9",
+    "ESTAB": "3",
+    "NAICS2017": "442210",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "24",
+    "ESTAB": "8",
+    "NAICS2017": "443",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "24",
+    "ESTAB": "8",
+    "NAICS2017": "4431",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "24",
+    "ESTAB": "8",
+    "NAICS2017": "44314",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "16",
+    "ESTAB": "6",
+    "NAICS2017": "443142",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "151",
+    "ESTAB": "16",
+    "NAICS2017": "444",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "116",
+    "ESTAB": "11",
+    "NAICS2017": "4441",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "4",
+    "ESTAB": "3",
+    "NAICS2017": "44413",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "4",
+    "ESTAB": "3",
+    "NAICS2017": "444130",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "99",
+    "ESTAB": "6",
+    "NAICS2017": "44419",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "99",
+    "ESTAB": "6",
+    "NAICS2017": "444190",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "35",
+    "ESTAB": "5",
+    "NAICS2017": "4442",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "3",
+    "NAICS2017": "44422",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "3",
+    "NAICS2017": "444220",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "573",
+    "ESTAB": "11",
+    "NAICS2017": "445",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "556",
+    "ESTAB": "8",
+    "NAICS2017": "4451",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "556",
+    "ESTAB": "8",
+    "NAICS2017": "44511",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "556",
+    "ESTAB": "8",
+    "NAICS2017": "445110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "17",
+    "ESTAB": "3",
+    "NAICS2017": "4452",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "158",
+    "ESTAB": "12",
+    "NAICS2017": "446",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "158",
+    "ESTAB": "12",
+    "NAICS2017": "4461",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "125",
+    "ESTAB": "7",
+    "NAICS2017": "44611",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "125",
+    "ESTAB": "7",
+    "NAICS2017": "446110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "33",
+    "ESTAB": "5",
+    "NAICS2017": "44619",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "21",
+    "ESTAB": "4",
+    "NAICS2017": "446191",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "364",
+    "ESTAB": "29",
+    "NAICS2017": "447",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "364",
+    "ESTAB": "29",
+    "NAICS2017": "4471",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "277",
+    "ESTAB": "25",
+    "NAICS2017": "44711",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "277",
+    "ESTAB": "25",
+    "NAICS2017": "447110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "87",
+    "ESTAB": "4",
+    "NAICS2017": "44719",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "87",
+    "ESTAB": "4",
+    "NAICS2017": "447190",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "24",
+    "ESTAB": "5",
+    "NAICS2017": "448",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "13",
+    "ESTAB": "3",
+    "NAICS2017": "4481",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "16",
+    "ESTAB": "5",
+    "NAICS2017": "451",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "16",
+    "ESTAB": "5",
+    "NAICS2017": "4511",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "4",
+    "NAICS2017": "45111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "4",
+    "NAICS2017": "451110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "434",
+    "ESTAB": "16",
+    "NAICS2017": "452",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "434",
+    "ESTAB": "16",
+    "NAICS2017": "4523",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "434",
+    "ESTAB": "16",
+    "NAICS2017": "45231",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "321",
+    "ESTAB": "15",
+    "NAICS2017": "452319",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "78",
+    "ESTAB": "15",
+    "NAICS2017": "453",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "31",
+    "ESTAB": "6",
+    "NAICS2017": "4532",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "18",
+    "ESTAB": "5",
+    "NAICS2017": "45322",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "18",
+    "ESTAB": "5",
+    "NAICS2017": "453220",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "40",
+    "ESTAB": "6",
+    "NAICS2017": "4533",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "40",
+    "ESTAB": "6",
+    "NAICS2017": "45331",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "40",
+    "ESTAB": "6",
+    "NAICS2017": "453310",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "56",
+    "ESTAB": "14",
+    "NAICS2017": "454",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "19",
+    "ESTAB": "5",
+    "NAICS2017": "4541",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "19",
+    "ESTAB": "5",
+    "NAICS2017": "45411",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "19",
+    "ESTAB": "5",
+    "NAICS2017": "454110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "37",
+    "ESTAB": "9",
+    "NAICS2017": "4543",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "6",
+    "ESTAB": "7",
+    "NAICS2017": "45439",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "6",
+    "ESTAB": "7",
+    "NAICS2017": "454390",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "404",
+    "ESTAB": "41",
+    "NAICS2017": "48-49",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "277",
+    "ESTAB": "31",
+    "NAICS2017": "484",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "200",
+    "ESTAB": "19",
+    "NAICS2017": "4841",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "144",
+    "ESTAB": "6",
+    "NAICS2017": "48411",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "144",
+    "ESTAB": "6",
+    "NAICS2017": "484110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "56",
+    "ESTAB": "13",
+    "NAICS2017": "48412",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "33",
+    "ESTAB": "9",
+    "NAICS2017": "484121",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "23",
+    "ESTAB": "4",
+    "NAICS2017": "484122",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "77",
+    "ESTAB": "12",
+    "NAICS2017": "4842",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "64",
+    "ESTAB": "10",
+    "NAICS2017": "48422",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "64",
+    "ESTAB": "10",
+    "NAICS2017": "484220",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "113",
+    "ESTAB": "6",
+    "NAICS2017": "485",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "73",
+    "ESTAB": "3",
+    "NAICS2017": "4854",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "73",
+    "ESTAB": "3",
+    "NAICS2017": "48541",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "73",
+    "ESTAB": "3",
+    "NAICS2017": "485410",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "108",
+    "ESTAB": "25",
+    "NAICS2017": "51",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "51",
+    "ESTAB": "9",
+    "NAICS2017": "511",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "51",
+    "ESTAB": "9",
+    "NAICS2017": "5111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "4",
+    "NAICS2017": "51111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "4",
+    "NAICS2017": "511110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "40",
+    "ESTAB": "5",
+    "NAICS2017": "51112",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "40",
+    "ESTAB": "5",
+    "NAICS2017": "511120",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "51",
+    "ESTAB": "14",
+    "NAICS2017": "517",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "42",
+    "ESTAB": "12",
+    "NAICS2017": "5173",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "42",
+    "ESTAB": "12",
+    "NAICS2017": "51731",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "36",
+    "ESTAB": "8",
+    "NAICS2017": "517311",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "6",
+    "ESTAB": "4",
+    "NAICS2017": "517312",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "415",
+    "ESTAB": "81",
+    "NAICS2017": "52",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "266",
+    "ESTAB": "33",
+    "NAICS2017": "522",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "241",
+    "ESTAB": "25",
+    "NAICS2017": "5221",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "196",
+    "ESTAB": "21",
+    "NAICS2017": "52211",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "196",
+    "ESTAB": "21",
+    "NAICS2017": "522110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "45",
+    "ESTAB": "4",
+    "NAICS2017": "52213",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "45",
+    "ESTAB": "4",
+    "NAICS2017": "522130",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "23",
+    "ESTAB": "6",
+    "NAICS2017": "5222",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "23",
+    "ESTAB": "6",
+    "NAICS2017": "52229",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "24",
+    "ESTAB": "11",
+    "NAICS2017": "523",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "3",
+    "ESTAB": "3",
+    "NAICS2017": "5231",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "21",
+    "ESTAB": "8",
+    "NAICS2017": "5239",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "7",
+    "NAICS2017": "52392",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "7",
+    "NAICS2017": "523920",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "125",
+    "ESTAB": "37",
+    "NAICS2017": "524",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "35",
+    "ESTAB": "4",
+    "NAICS2017": "5241",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "35",
+    "ESTAB": "4",
+    "NAICS2017": "52412",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "90",
+    "ESTAB": "33",
+    "NAICS2017": "5242",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "89",
+    "ESTAB": "32",
+    "NAICS2017": "52421",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "89",
+    "ESTAB": "32",
+    "NAICS2017": "524210",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "112",
+    "ESTAB": "39",
+    "NAICS2017": "53",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "98",
+    "ESTAB": "32",
+    "NAICS2017": "531",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "22",
+    "ESTAB": "6",
+    "NAICS2017": "5311",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "6",
+    "ESTAB": "3",
+    "NAICS2017": "53111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "6",
+    "ESTAB": "3",
+    "NAICS2017": "531110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "30",
+    "ESTAB": "13",
+    "NAICS2017": "5312",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "30",
+    "ESTAB": "13",
+    "NAICS2017": "53121",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "30",
+    "ESTAB": "13",
+    "NAICS2017": "531210",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "46",
+    "ESTAB": "13",
+    "NAICS2017": "5313",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "4",
+    "NAICS2017": "53131",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "4",
+    "NAICS2017": "531311",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "7",
+    "NAICS2017": "53132",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "7",
+    "NAICS2017": "531320",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "7",
+    "NAICS2017": "532",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "8",
+    "ESTAB": "5",
+    "NAICS2017": "5322",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "6",
+    "ESTAB": "4",
+    "NAICS2017": "53228",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "6",
+    "ESTAB": "3",
+    "NAICS2017": "532282",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "213",
+    "ESTAB": "57",
+    "NAICS2017": "54",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "213",
+    "ESTAB": "57",
+    "NAICS2017": "541",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "12",
+    "NAICS2017": "5411",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "25",
+    "ESTAB": "11",
+    "NAICS2017": "54111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "25",
+    "ESTAB": "11",
+    "NAICS2017": "541110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "66",
+    "ESTAB": "16",
+    "NAICS2017": "5412",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "66",
+    "ESTAB": "16",
+    "NAICS2017": "54121",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "19",
+    "ESTAB": "4",
+    "NAICS2017": "541211",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "41",
+    "ESTAB": "10",
+    "NAICS2017": "541219",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "14",
+    "ESTAB": "7",
+    "NAICS2017": "5413",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "5",
+    "NAICS2017": "54133",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "11",
+    "ESTAB": "5",
+    "NAICS2017": "541330",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "10",
+    "ESTAB": "8",
+    "NAICS2017": "5416",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "6",
+    "ESTAB": "6",
+    "NAICS2017": "54161",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "5",
+    "NAICS2017": "541611",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "8",
+    "ESTAB": "4",
+    "NAICS2017": "5418",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "81",
+    "ESTAB": "8",
+    "NAICS2017": "5419",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "80",
+    "ESTAB": "6",
+    "NAICS2017": "54194",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "80",
+    "ESTAB": "6",
+    "NAICS2017": "541940",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "26",
+    "ESTAB": "4",
+    "NAICS2017": "55",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "26",
+    "ESTAB": "4",
+    "NAICS2017": "551",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "26",
+    "ESTAB": "4",
+    "NAICS2017": "5511",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "26",
+    "ESTAB": "4",
+    "NAICS2017": "55111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "239",
+    "ESTAB": "54",
+    "NAICS2017": "56",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "210",
+    "ESTAB": "52",
+    "NAICS2017": "561",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "3",
+    "ESTAB": "3",
+    "NAICS2017": "5611",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "3",
+    "ESTAB": "3",
+    "NAICS2017": "56111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "3",
+    "ESTAB": "3",
+    "NAICS2017": "561110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "63",
+    "ESTAB": "22",
+    "NAICS2017": "5612",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "63",
+    "ESTAB": "22",
+    "NAICS2017": "56121",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "63",
+    "ESTAB": "22",
+    "NAICS2017": "561210",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "9",
+    "ESTAB": "4",
+    "NAICS2017": "5616",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "67",
+    "ESTAB": "17",
+    "NAICS2017": "5617",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "13",
+    "ESTAB": "6",
+    "NAICS2017": "56172",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "13",
+    "ESTAB": "6",
+    "NAICS2017": "561720",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "54",
+    "ESTAB": "10",
+    "NAICS2017": "56173",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "54",
+    "ESTAB": "10",
+    "NAICS2017": "561730",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "19",
+    "ESTAB": "4",
+    "NAICS2017": "5619",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "150",
+    "ESTAB": "9",
+    "NAICS2017": "61",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "150",
+    "ESTAB": "9",
+    "NAICS2017": "611",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "131",
+    "ESTAB": "4",
+    "NAICS2017": "6111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "131",
+    "ESTAB": "4",
+    "NAICS2017": "61111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "131",
+    "ESTAB": "4",
+    "NAICS2017": "611110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "8",
+    "ESTAB": "3",
+    "NAICS2017": "6116",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "8",
+    "ESTAB": "3",
+    "NAICS2017": "61169",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "2291",
+    "ESTAB": "130",
+    "NAICS2017": "62",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "544",
+    "ESTAB": "73",
+    "NAICS2017": "621",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "10",
+    "NAICS2017": "6211",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "10",
+    "NAICS2017": "62111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "10",
+    "NAICS2017": "621111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "126",
+    "ESTAB": "15",
+    "NAICS2017": "6212",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "126",
+    "ESTAB": "15",
+    "NAICS2017": "62121",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "126",
+    "ESTAB": "15",
+    "NAICS2017": "621210",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "143",
+    "ESTAB": "34",
+    "NAICS2017": "6213",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "37",
+    "ESTAB": "12",
+    "NAICS2017": "62131",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "37",
+    "ESTAB": "12",
+    "NAICS2017": "621310",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "60",
+    "ESTAB": "10",
+    "NAICS2017": "62132",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "60",
+    "ESTAB": "10",
+    "NAICS2017": "621320",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "42",
+    "ESTAB": "9",
+    "NAICS2017": "62134",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "42",
+    "ESTAB": "9",
+    "NAICS2017": "621340",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "144",
+    "ESTAB": "11",
+    "NAICS2017": "6214",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "141",
+    "ESTAB": "9",
+    "NAICS2017": "62149",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "133",
+    "ESTAB": "7",
+    "NAICS2017": "621498",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "1125",
+    "ESTAB": "27",
+    "NAICS2017": "623",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "741",
+    "ESTAB": "8",
+    "NAICS2017": "6231",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "741",
+    "ESTAB": "8",
+    "NAICS2017": "62311",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "741",
+    "ESTAB": "8",
+    "NAICS2017": "623110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "74",
+    "ESTAB": "8",
+    "NAICS2017": "6232",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "28",
+    "ESTAB": "7",
+    "NAICS2017": "62321",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "28",
+    "ESTAB": "7",
+    "NAICS2017": "623210",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "145",
+    "ESTAB": "10",
+    "NAICS2017": "6233",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "145",
+    "ESTAB": "10",
+    "NAICS2017": "62331",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "119",
+    "ESTAB": "8",
+    "NAICS2017": "623312",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "376",
+    "ESTAB": "29",
+    "NAICS2017": "624",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "208",
+    "ESTAB": "11",
+    "NAICS2017": "6241",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "198",
+    "ESTAB": "5",
+    "NAICS2017": "62412",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "198",
+    "ESTAB": "5",
+    "NAICS2017": "624120",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "7",
+    "ESTAB": "4",
+    "NAICS2017": "62419",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "7",
+    "ESTAB": "4",
+    "NAICS2017": "624190",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "155",
+    "ESTAB": "15",
+    "NAICS2017": "6244",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "155",
+    "ESTAB": "15",
+    "NAICS2017": "62441",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "155",
+    "ESTAB": "15",
+    "NAICS2017": "624410",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "177",
+    "ESTAB": "28",
+    "NAICS2017": "71",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "175",
+    "ESTAB": "25",
+    "NAICS2017": "713",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "175",
+    "ESTAB": "25",
+    "NAICS2017": "7139",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "32",
+    "ESTAB": "7",
+    "NAICS2017": "71391",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "32",
+    "ESTAB": "7",
+    "NAICS2017": "713910",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "20",
+    "ESTAB": "4",
+    "NAICS2017": "71394",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "20",
+    "ESTAB": "4",
+    "NAICS2017": "713940",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "88",
+    "ESTAB": "7",
+    "NAICS2017": "71395",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "88",
+    "ESTAB": "7",
+    "NAICS2017": "713950",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "6",
+    "NAICS2017": "71399",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "29",
+    "ESTAB": "6",
+    "NAICS2017": "713990",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "1388",
+    "ESTAB": "140",
+    "NAICS2017": "72",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "139",
+    "ESTAB": "15",
+    "NAICS2017": "721",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "98",
+    "ESTAB": "9",
+    "NAICS2017": "7211",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "97",
+    "ESTAB": "8",
+    "NAICS2017": "72111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "97",
+    "ESTAB": "8",
+    "NAICS2017": "721110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "41",
+    "ESTAB": "6",
+    "NAICS2017": "7212",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "41",
+    "ESTAB": "6",
+    "NAICS2017": "72121",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "33",
+    "ESTAB": "4",
+    "NAICS2017": "721211",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "1249",
+    "ESTAB": "125",
+    "NAICS2017": "722",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "85",
+    "ESTAB": "6",
+    "NAICS2017": "7223",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "72",
+    "ESTAB": "5",
+    "NAICS2017": "72231",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "72",
+    "ESTAB": "5",
+    "NAICS2017": "722310",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "139",
+    "ESTAB": "34",
+    "NAICS2017": "7224",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "139",
+    "ESTAB": "34",
+    "NAICS2017": "72241",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "139",
+    "ESTAB": "34",
+    "NAICS2017": "722410",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "1025",
+    "ESTAB": "85",
+    "NAICS2017": "7225",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "1025",
+    "ESTAB": "85",
+    "NAICS2017": "72251",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "463",
+    "ESTAB": "45",
+    "NAICS2017": "722511",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "506",
+    "ESTAB": "27",
+    "NAICS2017": "722513",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "53",
+    "ESTAB": "12",
+    "NAICS2017": "722515",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "747",
+    "ESTAB": "145",
+    "NAICS2017": "81",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "263",
+    "ESTAB": "48",
+    "NAICS2017": "811",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "154",
+    "ESTAB": "34",
+    "NAICS2017": "8111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "82",
+    "ESTAB": "20",
+    "NAICS2017": "81111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "81",
+    "ESTAB": "19",
+    "NAICS2017": "811111",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "65",
+    "ESTAB": "12",
+    "NAICS2017": "81112",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "65",
+    "ESTAB": "12",
+    "NAICS2017": "811121",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "95",
+    "ESTAB": "8",
+    "NAICS2017": "8113",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "95",
+    "ESTAB": "8",
+    "NAICS2017": "81131",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "95",
+    "ESTAB": "8",
+    "NAICS2017": "811310",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "13",
+    "ESTAB": "5",
+    "NAICS2017": "8114",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "4",
+    "ESTAB": "3",
+    "NAICS2017": "81141",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "91",
+    "ESTAB": "29",
+    "NAICS2017": "812",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "48",
+    "ESTAB": "13",
+    "NAICS2017": "8121",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "48",
+    "ESTAB": "13",
+    "NAICS2017": "81211",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "47",
+    "ESTAB": "12",
+    "NAICS2017": "812112",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "38",
+    "ESTAB": "12",
+    "NAICS2017": "8122",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "37",
+    "ESTAB": "10",
+    "NAICS2017": "81221",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "37",
+    "ESTAB": "10",
+    "NAICS2017": "812210",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "4",
+    "NAICS2017": "8129",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "3",
+    "NAICS2017": "81291",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "5",
+    "ESTAB": "3",
+    "NAICS2017": "812910",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "393",
+    "ESTAB": "68",
+    "NAICS2017": "813",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "276",
+    "ESTAB": "53",
+    "NAICS2017": "8131",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "276",
+    "ESTAB": "53",
+    "NAICS2017": "81311",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "276",
+    "ESTAB": "53",
+    "NAICS2017": "813110",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "22",
+    "ESTAB": "3",
+    "NAICS2017": "8133",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "22",
+    "ESTAB": "3",
+    "NAICS2017": "81331",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "93",
+    "ESTAB": "10",
+    "NAICS2017": "8139",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "9",
+    "ESTAB": "3",
+    "NAICS2017": "81391",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "9",
+    "ESTAB": "3",
+    "NAICS2017": "813910",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "83",
+    "ESTAB": "6",
+    "NAICS2017": "81393",
+    "state": "55",
+    "county": "135"
+  },
+  {
+    "NAME": "Waupaca County, Wisconsin",
+    "EMP": "83",
+    "ESTAB": "6",
+    "NAICS2017": "813930",
+    "state": "55",
+    "county": "135"
+  },
+  {
     "NAME": "Waushara County, Wisconsin",
     "EMP": "4679",
     "ESTAB": "456",
@@ -225788,6 +229188,22 @@
     "EMP": "201",
     "ESTAB": "15",
     "NAICS2017": "4471",
+    "state": "55",
+    "county": "137"
+  },
+  {
+    "NAME": "Waushara County, Wisconsin",
+    "EMP": "169",
+    "ESTAB": "13",
+    "NAICS2017": "44711",
+    "state": "55",
+    "county": "137"
+  },
+  {
+    "NAME": "Waushara County, Wisconsin",
+    "EMP": "169",
+    "ESTAB": "13",
+    "NAICS2017": "447110",
     "state": "55",
     "county": "137"
   },
@@ -227465,33 +230881,17 @@
   },
   {
     "NAME": "Winnebago County, Wisconsin",
-    "EMP": "61",
-    "ESTAB": "6",
-    "NAICS2017": "3118",
+    "EMP": "268",
+    "ESTAB": "4",
+    "NAICS2017": "31151",
     "state": "55",
     "county": "139"
   },
   {
-    "NAME": "Waushara County, Wisconsin",
-    "EMP": "169",
-    "ESTAB": "13",
-    "NAICS2017": "44711",
-    "state": "55",
-    "county": "137"
-  },
-  {
-    "NAME": "Waushara County, Wisconsin",
-    "EMP": "169",
-    "ESTAB": "13",
-    "NAICS2017": "447110",
-    "state": "55",
-    "county": "137"
-  },
-  {
     "NAME": "Winnebago County, Wisconsin",
-    "EMP": "268",
-    "ESTAB": "4",
-    "NAICS2017": "31151",
+    "EMP": "61",
+    "ESTAB": "6",
+    "NAICS2017": "3118",
     "state": "55",
     "county": "139"
   },
@@ -233200,3406 +236600,6 @@
     "county": "139"
   },
   {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "31",
-    "ESTAB": "5",
-    "NAICS2017": "81222",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "31",
-    "ESTAB": "5",
-    "NAICS2017": "812220",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "567",
-    "ESTAB": "31",
-    "NAICS2017": "8123",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "56",
-    "ESTAB": "9",
-    "NAICS2017": "81231",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "56",
-    "ESTAB": "9",
-    "NAICS2017": "812310",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "143",
-    "ESTAB": "17",
-    "NAICS2017": "81232",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "143",
-    "ESTAB": "17",
-    "NAICS2017": "812320",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "368",
-    "ESTAB": "5",
-    "NAICS2017": "81233",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "368",
-    "ESTAB": "5",
-    "NAICS2017": "812332",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "374",
-    "ESTAB": "61",
-    "NAICS2017": "8129",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "317",
-    "ESTAB": "42",
-    "NAICS2017": "81291",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "317",
-    "ESTAB": "42",
-    "NAICS2017": "812910",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "54",
-    "ESTAB": "18",
-    "NAICS2017": "81299",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "54",
-    "ESTAB": "18",
-    "NAICS2017": "812990",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "4335",
-    "ESTAB": "379",
-    "NAICS2017": "813",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "2879",
-    "ESTAB": "225",
-    "NAICS2017": "8131",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "2879",
-    "ESTAB": "225",
-    "NAICS2017": "81311",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "2879",
-    "ESTAB": "225",
-    "NAICS2017": "813110",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "151",
-    "ESTAB": "38",
-    "NAICS2017": "8132",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "151",
-    "ESTAB": "38",
-    "NAICS2017": "81321",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "65",
-    "ESTAB": "20",
-    "NAICS2017": "813211",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "42",
-    "ESTAB": "10",
-    "NAICS2017": "813212",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "44",
-    "ESTAB": "8",
-    "NAICS2017": "813219",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "139",
-    "ESTAB": "15",
-    "NAICS2017": "8133",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "139",
-    "ESTAB": "15",
-    "NAICS2017": "81331",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "118",
-    "ESTAB": "11",
-    "NAICS2017": "813312",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "12",
-    "ESTAB": "3",
-    "NAICS2017": "813319",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "219",
-    "ESTAB": "22",
-    "NAICS2017": "8134",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "219",
-    "ESTAB": "22",
-    "NAICS2017": "81341",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "219",
-    "ESTAB": "22",
-    "NAICS2017": "813410",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "947",
-    "ESTAB": "79",
-    "NAICS2017": "8139",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "234",
-    "ESTAB": "23",
-    "NAICS2017": "81391",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "234",
-    "ESTAB": "23",
-    "NAICS2017": "813910",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "169",
-    "ESTAB": "6",
-    "NAICS2017": "81392",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "169",
-    "ESTAB": "6",
-    "NAICS2017": "813920",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "515",
-    "ESTAB": "34",
-    "NAICS2017": "81393",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "515",
-    "ESTAB": "34",
-    "NAICS2017": "813930",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "27",
-    "ESTAB": "15",
-    "NAICS2017": "81399",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "27",
-    "ESTAB": "15",
-    "NAICS2017": "813990",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waukesha County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "13",
-    "NAICS2017": "99",
-    "state": "55",
-    "county": "133"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "15410",
-    "ESTAB": "1171",
-    "NAICS2017": "00",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "20",
-    "ESTAB": "6",
-    "NAICS2017": "11",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "4",
-    "NAICS2017": "113",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "4",
-    "NAICS2017": "1133",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "4",
-    "NAICS2017": "11331",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "4",
-    "NAICS2017": "113310",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "591",
-    "ESTAB": "122",
-    "NAICS2017": "23",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "113",
-    "ESTAB": "36",
-    "NAICS2017": "236",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "102",
-    "ESTAB": "33",
-    "NAICS2017": "2361",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "102",
-    "ESTAB": "33",
-    "NAICS2017": "23611",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "49",
-    "ESTAB": "14",
-    "NAICS2017": "236115",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "51",
-    "ESTAB": "17",
-    "NAICS2017": "236118",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "3",
-    "NAICS2017": "2362",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "3",
-    "NAICS2017": "23622",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "3",
-    "NAICS2017": "236220",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "5",
-    "NAICS2017": "237",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "5",
-    "NAICS2017": "2371",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "16",
-    "ESTAB": "3",
-    "NAICS2017": "23713",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "16",
-    "ESTAB": "3",
-    "NAICS2017": "237130",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "449",
-    "ESTAB": "81",
-    "NAICS2017": "238",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "51",
-    "ESTAB": "19",
-    "NAICS2017": "2381",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "3",
-    "NAICS2017": "23811",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "3",
-    "NAICS2017": "238110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "10",
-    "ESTAB": "4",
-    "NAICS2017": "23814",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "10",
-    "ESTAB": "4",
-    "NAICS2017": "238140",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "17",
-    "ESTAB": "4",
-    "NAICS2017": "23816",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "17",
-    "ESTAB": "4",
-    "NAICS2017": "238160",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "4",
-    "ESTAB": "3",
-    "NAICS2017": "23817",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "4",
-    "ESTAB": "3",
-    "NAICS2017": "238170",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "253",
-    "ESTAB": "33",
-    "NAICS2017": "2382",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "177",
-    "ESTAB": "16",
-    "NAICS2017": "23821",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "177",
-    "ESTAB": "16",
-    "NAICS2017": "238210",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "74",
-    "ESTAB": "16",
-    "NAICS2017": "23822",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "74",
-    "ESTAB": "16",
-    "NAICS2017": "238220",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "112",
-    "ESTAB": "21",
-    "NAICS2017": "2383",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "54",
-    "ESTAB": "5",
-    "NAICS2017": "23831",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "54",
-    "ESTAB": "5",
-    "NAICS2017": "238310",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "36",
-    "ESTAB": "7",
-    "NAICS2017": "23833",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "36",
-    "ESTAB": "7",
-    "NAICS2017": "238330",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "16",
-    "ESTAB": "5",
-    "NAICS2017": "23835",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "16",
-    "ESTAB": "5",
-    "NAICS2017": "238350",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "33",
-    "ESTAB": "8",
-    "NAICS2017": "2389",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "6",
-    "NAICS2017": "23891",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "6",
-    "NAICS2017": "238910",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "6011",
-    "ESTAB": "77",
-    "NAICS2017": "31-33",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "1311",
-    "ESTAB": "11",
-    "NAICS2017": "311",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "452",
-    "ESTAB": "5",
-    "NAICS2017": "3115",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "452",
-    "ESTAB": "5",
-    "NAICS2017": "31151",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "452",
-    "ESTAB": "5",
-    "NAICS2017": "311513",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "338",
-    "ESTAB": "9",
-    "NAICS2017": "321",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "15",
-    "ESTAB": "3",
-    "NAICS2017": "3211",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "15",
-    "ESTAB": "3",
-    "NAICS2017": "32111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "15",
-    "ESTAB": "3",
-    "NAICS2017": "321113",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "236",
-    "ESTAB": "3",
-    "NAICS2017": "3212",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "236",
-    "ESTAB": "3",
-    "NAICS2017": "32121",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "87",
-    "ESTAB": "3",
-    "NAICS2017": "3219",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "433",
-    "ESTAB": "6",
-    "NAICS2017": "326",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "433",
-    "ESTAB": "6",
-    "NAICS2017": "3261",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "430",
-    "ESTAB": "5",
-    "NAICS2017": "32619",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "430",
-    "ESTAB": "5",
-    "NAICS2017": "326199",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "1430",
-    "ESTAB": "3",
-    "NAICS2017": "331",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "1430",
-    "ESTAB": "3",
-    "NAICS2017": "3315",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "1430",
-    "ESTAB": "3",
-    "NAICS2017": "33151",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "642",
-    "ESTAB": "17",
-    "NAICS2017": "332",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "118",
-    "ESTAB": "5",
-    "NAICS2017": "3323",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "101",
-    "ESTAB": "4",
-    "NAICS2017": "33231",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "101",
-    "ESTAB": "4",
-    "NAICS2017": "332312",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "165",
-    "ESTAB": "9",
-    "NAICS2017": "3327",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "43",
-    "ESTAB": "5",
-    "NAICS2017": "33271",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "43",
-    "ESTAB": "5",
-    "NAICS2017": "332710",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "122",
-    "ESTAB": "4",
-    "NAICS2017": "33272",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "112",
-    "ESTAB": "3",
-    "NAICS2017": "332721",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "616",
-    "ESTAB": "8",
-    "NAICS2017": "333",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "139",
-    "ESTAB": "3",
-    "NAICS2017": "3331",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "53",
-    "ESTAB": "3",
-    "NAICS2017": "334",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "865",
-    "ESTAB": "8",
-    "NAICS2017": "336",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "845",
-    "ESTAB": "6",
-    "NAICS2017": "3362",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "845",
-    "ESTAB": "6",
-    "NAICS2017": "33621",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "695",
-    "ESTAB": "3",
-    "NAICS2017": "336211",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "7",
-    "ESTAB": "3",
-    "NAICS2017": "339",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "7",
-    "ESTAB": "3",
-    "NAICS2017": "3399",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "236",
-    "ESTAB": "36",
-    "NAICS2017": "42",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "163",
-    "ESTAB": "23",
-    "NAICS2017": "423",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "9",
-    "ESTAB": "3",
-    "NAICS2017": "4234",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "102",
-    "ESTAB": "14",
-    "NAICS2017": "4238",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "39",
-    "ESTAB": "4",
-    "NAICS2017": "42382",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "39",
-    "ESTAB": "4",
-    "NAICS2017": "423820",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "31",
-    "ESTAB": "8",
-    "NAICS2017": "42383",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "31",
-    "ESTAB": "8",
-    "NAICS2017": "423830",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "34",
-    "ESTAB": "3",
-    "NAICS2017": "4239",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "34",
-    "ESTAB": "3",
-    "NAICS2017": "42393",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "34",
-    "ESTAB": "3",
-    "NAICS2017": "423930",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "69",
-    "ESTAB": "10",
-    "NAICS2017": "424",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "3",
-    "NAICS2017": "4244",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "3",
-    "NAICS2017": "42449",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "3",
-    "NAICS2017": "424490",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "4",
-    "ESTAB": "3",
-    "NAICS2017": "425",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "4",
-    "ESTAB": "3",
-    "NAICS2017": "4251",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "4",
-    "ESTAB": "3",
-    "NAICS2017": "42512",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "4",
-    "ESTAB": "3",
-    "NAICS2017": "425120",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "2254",
-    "ESTAB": "173",
-    "NAICS2017": "44-45",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "307",
-    "ESTAB": "30",
-    "NAICS2017": "441",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "214",
-    "ESTAB": "15",
-    "NAICS2017": "4411",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "202",
-    "ESTAB": "10",
-    "NAICS2017": "44111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "202",
-    "ESTAB": "10",
-    "NAICS2017": "441110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "12",
-    "ESTAB": "5",
-    "NAICS2017": "44112",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "12",
-    "ESTAB": "5",
-    "NAICS2017": "441120",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "3",
-    "NAICS2017": "4412",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "3",
-    "NAICS2017": "44122",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "88",
-    "ESTAB": "12",
-    "NAICS2017": "4413",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "75",
-    "ESTAB": "9",
-    "NAICS2017": "44131",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "75",
-    "ESTAB": "9",
-    "NAICS2017": "441310",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "13",
-    "ESTAB": "3",
-    "NAICS2017": "44132",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "13",
-    "ESTAB": "3",
-    "NAICS2017": "441320",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "69",
-    "ESTAB": "12",
-    "NAICS2017": "442",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "55",
-    "ESTAB": "8",
-    "NAICS2017": "4421",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "55",
-    "ESTAB": "8",
-    "NAICS2017": "44211",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "55",
-    "ESTAB": "8",
-    "NAICS2017": "442110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "4",
-    "NAICS2017": "4422",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "9",
-    "ESTAB": "3",
-    "NAICS2017": "44221",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "9",
-    "ESTAB": "3",
-    "NAICS2017": "442210",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "24",
-    "ESTAB": "8",
-    "NAICS2017": "443",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "24",
-    "ESTAB": "8",
-    "NAICS2017": "4431",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "24",
-    "ESTAB": "8",
-    "NAICS2017": "44314",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "16",
-    "ESTAB": "6",
-    "NAICS2017": "443142",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "151",
-    "ESTAB": "16",
-    "NAICS2017": "444",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "116",
-    "ESTAB": "11",
-    "NAICS2017": "4441",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "4",
-    "ESTAB": "3",
-    "NAICS2017": "44413",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "4",
-    "ESTAB": "3",
-    "NAICS2017": "444130",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "99",
-    "ESTAB": "6",
-    "NAICS2017": "44419",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "99",
-    "ESTAB": "6",
-    "NAICS2017": "444190",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "35",
-    "ESTAB": "5",
-    "NAICS2017": "4442",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "3",
-    "NAICS2017": "44422",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "3",
-    "NAICS2017": "444220",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "573",
-    "ESTAB": "11",
-    "NAICS2017": "445",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "556",
-    "ESTAB": "8",
-    "NAICS2017": "4451",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "556",
-    "ESTAB": "8",
-    "NAICS2017": "44511",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "556",
-    "ESTAB": "8",
-    "NAICS2017": "445110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "17",
-    "ESTAB": "3",
-    "NAICS2017": "4452",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "158",
-    "ESTAB": "12",
-    "NAICS2017": "446",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "158",
-    "ESTAB": "12",
-    "NAICS2017": "4461",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "125",
-    "ESTAB": "7",
-    "NAICS2017": "44611",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "125",
-    "ESTAB": "7",
-    "NAICS2017": "446110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "33",
-    "ESTAB": "5",
-    "NAICS2017": "44619",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "21",
-    "ESTAB": "4",
-    "NAICS2017": "446191",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "364",
-    "ESTAB": "29",
-    "NAICS2017": "447",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "364",
-    "ESTAB": "29",
-    "NAICS2017": "4471",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "277",
-    "ESTAB": "25",
-    "NAICS2017": "44711",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "277",
-    "ESTAB": "25",
-    "NAICS2017": "447110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "87",
-    "ESTAB": "4",
-    "NAICS2017": "44719",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "87",
-    "ESTAB": "4",
-    "NAICS2017": "447190",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "24",
-    "ESTAB": "5",
-    "NAICS2017": "448",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "13",
-    "ESTAB": "3",
-    "NAICS2017": "4481",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "16",
-    "ESTAB": "5",
-    "NAICS2017": "451",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "16",
-    "ESTAB": "5",
-    "NAICS2017": "4511",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "4",
-    "NAICS2017": "45111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "4",
-    "NAICS2017": "451110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "434",
-    "ESTAB": "16",
-    "NAICS2017": "452",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "434",
-    "ESTAB": "16",
-    "NAICS2017": "4523",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "434",
-    "ESTAB": "16",
-    "NAICS2017": "45231",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "321",
-    "ESTAB": "15",
-    "NAICS2017": "452319",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "78",
-    "ESTAB": "15",
-    "NAICS2017": "453",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "31",
-    "ESTAB": "6",
-    "NAICS2017": "4532",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "18",
-    "ESTAB": "5",
-    "NAICS2017": "45322",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "18",
-    "ESTAB": "5",
-    "NAICS2017": "453220",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "40",
-    "ESTAB": "6",
-    "NAICS2017": "4533",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "40",
-    "ESTAB": "6",
-    "NAICS2017": "45331",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "40",
-    "ESTAB": "6",
-    "NAICS2017": "453310",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "56",
-    "ESTAB": "14",
-    "NAICS2017": "454",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "19",
-    "ESTAB": "5",
-    "NAICS2017": "4541",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "19",
-    "ESTAB": "5",
-    "NAICS2017": "45411",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "19",
-    "ESTAB": "5",
-    "NAICS2017": "454110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "37",
-    "ESTAB": "9",
-    "NAICS2017": "4543",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "6",
-    "ESTAB": "7",
-    "NAICS2017": "45439",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "6",
-    "ESTAB": "7",
-    "NAICS2017": "454390",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "404",
-    "ESTAB": "41",
-    "NAICS2017": "48-49",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "277",
-    "ESTAB": "31",
-    "NAICS2017": "484",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "200",
-    "ESTAB": "19",
-    "NAICS2017": "4841",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "144",
-    "ESTAB": "6",
-    "NAICS2017": "48411",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "144",
-    "ESTAB": "6",
-    "NAICS2017": "484110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "56",
-    "ESTAB": "13",
-    "NAICS2017": "48412",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "33",
-    "ESTAB": "9",
-    "NAICS2017": "484121",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "23",
-    "ESTAB": "4",
-    "NAICS2017": "484122",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "77",
-    "ESTAB": "12",
-    "NAICS2017": "4842",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "64",
-    "ESTAB": "10",
-    "NAICS2017": "48422",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "64",
-    "ESTAB": "10",
-    "NAICS2017": "484220",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "113",
-    "ESTAB": "6",
-    "NAICS2017": "485",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "73",
-    "ESTAB": "3",
-    "NAICS2017": "4854",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "73",
-    "ESTAB": "3",
-    "NAICS2017": "48541",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "73",
-    "ESTAB": "3",
-    "NAICS2017": "485410",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "108",
-    "ESTAB": "25",
-    "NAICS2017": "51",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "51",
-    "ESTAB": "9",
-    "NAICS2017": "511",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "51",
-    "ESTAB": "9",
-    "NAICS2017": "5111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "4",
-    "NAICS2017": "51111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "4",
-    "NAICS2017": "511110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "40",
-    "ESTAB": "5",
-    "NAICS2017": "51112",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "40",
-    "ESTAB": "5",
-    "NAICS2017": "511120",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "51",
-    "ESTAB": "14",
-    "NAICS2017": "517",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "42",
-    "ESTAB": "12",
-    "NAICS2017": "5173",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "42",
-    "ESTAB": "12",
-    "NAICS2017": "51731",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "36",
-    "ESTAB": "8",
-    "NAICS2017": "517311",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "6",
-    "ESTAB": "4",
-    "NAICS2017": "517312",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "415",
-    "ESTAB": "81",
-    "NAICS2017": "52",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "266",
-    "ESTAB": "33",
-    "NAICS2017": "522",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "241",
-    "ESTAB": "25",
-    "NAICS2017": "5221",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "196",
-    "ESTAB": "21",
-    "NAICS2017": "52211",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "196",
-    "ESTAB": "21",
-    "NAICS2017": "522110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "45",
-    "ESTAB": "4",
-    "NAICS2017": "52213",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "45",
-    "ESTAB": "4",
-    "NAICS2017": "522130",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "23",
-    "ESTAB": "6",
-    "NAICS2017": "5222",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "23",
-    "ESTAB": "6",
-    "NAICS2017": "52229",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "24",
-    "ESTAB": "11",
-    "NAICS2017": "523",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "3",
-    "ESTAB": "3",
-    "NAICS2017": "5231",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "21",
-    "ESTAB": "8",
-    "NAICS2017": "5239",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "7",
-    "NAICS2017": "52392",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "7",
-    "NAICS2017": "523920",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "125",
-    "ESTAB": "37",
-    "NAICS2017": "524",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "35",
-    "ESTAB": "4",
-    "NAICS2017": "5241",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "35",
-    "ESTAB": "4",
-    "NAICS2017": "52412",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "90",
-    "ESTAB": "33",
-    "NAICS2017": "5242",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "89",
-    "ESTAB": "32",
-    "NAICS2017": "52421",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "89",
-    "ESTAB": "32",
-    "NAICS2017": "524210",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "112",
-    "ESTAB": "39",
-    "NAICS2017": "53",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "98",
-    "ESTAB": "32",
-    "NAICS2017": "531",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "22",
-    "ESTAB": "6",
-    "NAICS2017": "5311",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "6",
-    "ESTAB": "3",
-    "NAICS2017": "53111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "6",
-    "ESTAB": "3",
-    "NAICS2017": "531110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "30",
-    "ESTAB": "13",
-    "NAICS2017": "5312",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "30",
-    "ESTAB": "13",
-    "NAICS2017": "53121",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "30",
-    "ESTAB": "13",
-    "NAICS2017": "531210",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "46",
-    "ESTAB": "13",
-    "NAICS2017": "5313",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "4",
-    "NAICS2017": "53131",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "4",
-    "NAICS2017": "531311",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "7",
-    "NAICS2017": "53132",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "7",
-    "NAICS2017": "531320",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "7",
-    "NAICS2017": "532",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "8",
-    "ESTAB": "5",
-    "NAICS2017": "5322",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "6",
-    "ESTAB": "4",
-    "NAICS2017": "53228",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "6",
-    "ESTAB": "3",
-    "NAICS2017": "532282",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "213",
-    "ESTAB": "57",
-    "NAICS2017": "54",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "213",
-    "ESTAB": "57",
-    "NAICS2017": "541",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "12",
-    "NAICS2017": "5411",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "25",
-    "ESTAB": "11",
-    "NAICS2017": "54111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "25",
-    "ESTAB": "11",
-    "NAICS2017": "541110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "66",
-    "ESTAB": "16",
-    "NAICS2017": "5412",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "66",
-    "ESTAB": "16",
-    "NAICS2017": "54121",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "19",
-    "ESTAB": "4",
-    "NAICS2017": "541211",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "41",
-    "ESTAB": "10",
-    "NAICS2017": "541219",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "14",
-    "ESTAB": "7",
-    "NAICS2017": "5413",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "5",
-    "NAICS2017": "54133",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "11",
-    "ESTAB": "5",
-    "NAICS2017": "541330",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "10",
-    "ESTAB": "8",
-    "NAICS2017": "5416",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "6",
-    "ESTAB": "6",
-    "NAICS2017": "54161",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "5",
-    "NAICS2017": "541611",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "8",
-    "ESTAB": "4",
-    "NAICS2017": "5418",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "81",
-    "ESTAB": "8",
-    "NAICS2017": "5419",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "80",
-    "ESTAB": "6",
-    "NAICS2017": "54194",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "80",
-    "ESTAB": "6",
-    "NAICS2017": "541940",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "26",
-    "ESTAB": "4",
-    "NAICS2017": "55",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "26",
-    "ESTAB": "4",
-    "NAICS2017": "551",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "26",
-    "ESTAB": "4",
-    "NAICS2017": "5511",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "26",
-    "ESTAB": "4",
-    "NAICS2017": "55111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "239",
-    "ESTAB": "54",
-    "NAICS2017": "56",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "210",
-    "ESTAB": "52",
-    "NAICS2017": "561",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "3",
-    "ESTAB": "3",
-    "NAICS2017": "5611",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "3",
-    "ESTAB": "3",
-    "NAICS2017": "56111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "3",
-    "ESTAB": "3",
-    "NAICS2017": "561110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "63",
-    "ESTAB": "22",
-    "NAICS2017": "5612",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "63",
-    "ESTAB": "22",
-    "NAICS2017": "56121",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "63",
-    "ESTAB": "22",
-    "NAICS2017": "561210",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "9",
-    "ESTAB": "4",
-    "NAICS2017": "5616",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "67",
-    "ESTAB": "17",
-    "NAICS2017": "5617",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "13",
-    "ESTAB": "6",
-    "NAICS2017": "56172",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "13",
-    "ESTAB": "6",
-    "NAICS2017": "561720",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "54",
-    "ESTAB": "10",
-    "NAICS2017": "56173",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "54",
-    "ESTAB": "10",
-    "NAICS2017": "561730",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "19",
-    "ESTAB": "4",
-    "NAICS2017": "5619",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "150",
-    "ESTAB": "9",
-    "NAICS2017": "61",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "150",
-    "ESTAB": "9",
-    "NAICS2017": "611",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "131",
-    "ESTAB": "4",
-    "NAICS2017": "6111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "131",
-    "ESTAB": "4",
-    "NAICS2017": "61111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "131",
-    "ESTAB": "4",
-    "NAICS2017": "611110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "8",
-    "ESTAB": "3",
-    "NAICS2017": "6116",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "8",
-    "ESTAB": "3",
-    "NAICS2017": "61169",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "2291",
-    "ESTAB": "130",
-    "NAICS2017": "62",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "544",
-    "ESTAB": "73",
-    "NAICS2017": "621",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "10",
-    "NAICS2017": "6211",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "10",
-    "NAICS2017": "62111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "10",
-    "NAICS2017": "621111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "126",
-    "ESTAB": "15",
-    "NAICS2017": "6212",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "126",
-    "ESTAB": "15",
-    "NAICS2017": "62121",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "126",
-    "ESTAB": "15",
-    "NAICS2017": "621210",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "143",
-    "ESTAB": "34",
-    "NAICS2017": "6213",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "37",
-    "ESTAB": "12",
-    "NAICS2017": "62131",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "37",
-    "ESTAB": "12",
-    "NAICS2017": "621310",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "60",
-    "ESTAB": "10",
-    "NAICS2017": "62132",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "60",
-    "ESTAB": "10",
-    "NAICS2017": "621320",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "42",
-    "ESTAB": "9",
-    "NAICS2017": "62134",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "42",
-    "ESTAB": "9",
-    "NAICS2017": "621340",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "144",
-    "ESTAB": "11",
-    "NAICS2017": "6214",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "141",
-    "ESTAB": "9",
-    "NAICS2017": "62149",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "133",
-    "ESTAB": "7",
-    "NAICS2017": "621498",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "1125",
-    "ESTAB": "27",
-    "NAICS2017": "623",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "741",
-    "ESTAB": "8",
-    "NAICS2017": "6231",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "741",
-    "ESTAB": "8",
-    "NAICS2017": "62311",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "741",
-    "ESTAB": "8",
-    "NAICS2017": "623110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "74",
-    "ESTAB": "8",
-    "NAICS2017": "6232",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "28",
-    "ESTAB": "7",
-    "NAICS2017": "62321",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "28",
-    "ESTAB": "7",
-    "NAICS2017": "623210",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "145",
-    "ESTAB": "10",
-    "NAICS2017": "6233",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "145",
-    "ESTAB": "10",
-    "NAICS2017": "62331",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "119",
-    "ESTAB": "8",
-    "NAICS2017": "623312",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "376",
-    "ESTAB": "29",
-    "NAICS2017": "624",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "208",
-    "ESTAB": "11",
-    "NAICS2017": "6241",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "198",
-    "ESTAB": "5",
-    "NAICS2017": "62412",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "198",
-    "ESTAB": "5",
-    "NAICS2017": "624120",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "7",
-    "ESTAB": "4",
-    "NAICS2017": "62419",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "7",
-    "ESTAB": "4",
-    "NAICS2017": "624190",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "155",
-    "ESTAB": "15",
-    "NAICS2017": "6244",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "155",
-    "ESTAB": "15",
-    "NAICS2017": "62441",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "155",
-    "ESTAB": "15",
-    "NAICS2017": "624410",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "177",
-    "ESTAB": "28",
-    "NAICS2017": "71",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "175",
-    "ESTAB": "25",
-    "NAICS2017": "713",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "175",
-    "ESTAB": "25",
-    "NAICS2017": "7139",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "32",
-    "ESTAB": "7",
-    "NAICS2017": "71391",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "32",
-    "ESTAB": "7",
-    "NAICS2017": "713910",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "20",
-    "ESTAB": "4",
-    "NAICS2017": "71394",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "20",
-    "ESTAB": "4",
-    "NAICS2017": "713940",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "88",
-    "ESTAB": "7",
-    "NAICS2017": "71395",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "88",
-    "ESTAB": "7",
-    "NAICS2017": "713950",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "6",
-    "NAICS2017": "71399",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "29",
-    "ESTAB": "6",
-    "NAICS2017": "713990",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "1388",
-    "ESTAB": "140",
-    "NAICS2017": "72",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "139",
-    "ESTAB": "15",
-    "NAICS2017": "721",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "98",
-    "ESTAB": "9",
-    "NAICS2017": "7211",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "97",
-    "ESTAB": "8",
-    "NAICS2017": "72111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "97",
-    "ESTAB": "8",
-    "NAICS2017": "721110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "41",
-    "ESTAB": "6",
-    "NAICS2017": "7212",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "41",
-    "ESTAB": "6",
-    "NAICS2017": "72121",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "33",
-    "ESTAB": "4",
-    "NAICS2017": "721211",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "1249",
-    "ESTAB": "125",
-    "NAICS2017": "722",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "85",
-    "ESTAB": "6",
-    "NAICS2017": "7223",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "72",
-    "ESTAB": "5",
-    "NAICS2017": "72231",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "72",
-    "ESTAB": "5",
-    "NAICS2017": "722310",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "139",
-    "ESTAB": "34",
-    "NAICS2017": "7224",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "139",
-    "ESTAB": "34",
-    "NAICS2017": "72241",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "139",
-    "ESTAB": "34",
-    "NAICS2017": "722410",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "1025",
-    "ESTAB": "85",
-    "NAICS2017": "7225",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "1025",
-    "ESTAB": "85",
-    "NAICS2017": "72251",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "463",
-    "ESTAB": "45",
-    "NAICS2017": "722511",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "506",
-    "ESTAB": "27",
-    "NAICS2017": "722513",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "53",
-    "ESTAB": "12",
-    "NAICS2017": "722515",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "747",
-    "ESTAB": "145",
-    "NAICS2017": "81",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "263",
-    "ESTAB": "48",
-    "NAICS2017": "811",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "154",
-    "ESTAB": "34",
-    "NAICS2017": "8111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "82",
-    "ESTAB": "20",
-    "NAICS2017": "81111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "81",
-    "ESTAB": "19",
-    "NAICS2017": "811111",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "65",
-    "ESTAB": "12",
-    "NAICS2017": "81112",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "65",
-    "ESTAB": "12",
-    "NAICS2017": "811121",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "95",
-    "ESTAB": "8",
-    "NAICS2017": "8113",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "95",
-    "ESTAB": "8",
-    "NAICS2017": "81131",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "95",
-    "ESTAB": "8",
-    "NAICS2017": "811310",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "13",
-    "ESTAB": "5",
-    "NAICS2017": "8114",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "4",
-    "ESTAB": "3",
-    "NAICS2017": "81141",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "91",
-    "ESTAB": "29",
-    "NAICS2017": "812",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "48",
-    "ESTAB": "13",
-    "NAICS2017": "8121",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "48",
-    "ESTAB": "13",
-    "NAICS2017": "81211",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "47",
-    "ESTAB": "12",
-    "NAICS2017": "812112",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "38",
-    "ESTAB": "12",
-    "NAICS2017": "8122",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "37",
-    "ESTAB": "10",
-    "NAICS2017": "81221",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "37",
-    "ESTAB": "10",
-    "NAICS2017": "812210",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "4",
-    "NAICS2017": "8129",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "3",
-    "NAICS2017": "81291",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "5",
-    "ESTAB": "3",
-    "NAICS2017": "812910",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "393",
-    "ESTAB": "68",
-    "NAICS2017": "813",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "276",
-    "ESTAB": "53",
-    "NAICS2017": "8131",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "276",
-    "ESTAB": "53",
-    "NAICS2017": "81311",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "276",
-    "ESTAB": "53",
-    "NAICS2017": "813110",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "22",
-    "ESTAB": "3",
-    "NAICS2017": "8133",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "22",
-    "ESTAB": "3",
-    "NAICS2017": "81331",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "93",
-    "ESTAB": "10",
-    "NAICS2017": "8139",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "9",
-    "ESTAB": "3",
-    "NAICS2017": "81391",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "9",
-    "ESTAB": "3",
-    "NAICS2017": "813910",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "83",
-    "ESTAB": "6",
-    "NAICS2017": "81393",
-    "state": "55",
-    "county": "135"
-  },
-  {
-    "NAME": "Waupaca County, Wisconsin",
-    "EMP": "83",
-    "ESTAB": "6",
-    "NAICS2017": "813930",
-    "state": "55",
-    "county": "135"
-  },
-  {
     "NAME": "Wood County, Wisconsin",
     "EMP": "35524",
     "ESTAB": "1741",
@@ -239585,14 +239585,6 @@
   },
   {
     "NAME": "Wood County, Wisconsin",
-    "EMP": "5774",
-    "ESTAB": "43",
-    "NAICS2017": "621111",
-    "state": "55",
-    "county": "141"
-  },
-  {
-    "NAME": "Wood County, Wisconsin",
     "EMP": "7238",
     "ESTAB": "131",
     "NAICS2017": "621",
@@ -239612,6 +239604,14 @@
     "EMP": "5779",
     "ESTAB": "44",
     "NAICS2017": "62111",
+    "state": "55",
+    "county": "141"
+  },
+  {
+    "NAME": "Wood County, Wisconsin",
+    "EMP": "5774",
+    "ESTAB": "43",
+    "NAICS2017": "621111",
     "state": "55",
     "county": "141"
   },
