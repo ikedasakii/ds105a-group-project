@@ -1,9 +1,8 @@
 ## My Major Contributions
 
 **Most significant commits:** 
-- [22ea792](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/22ea792f4c836acf84b87f548f484068254dff31) -
-- Create the NB01 basics, including API calls and retrieving data for ACS, geographic and business data
-- [c9d6a86](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/tree/c9d6a86eb971e3aef38233e00d71cf26fb042cb9) - Add reflections folder structure and update NB01 with error handling
+- [22ea792](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/22ea792f4c836acf84b87f548f484068254dff31) Create the NB01 basics, including API calls and retrieving data for ACS, geographic and business data
+- [c9d6a86](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/tree/c9d6a86eb971e3aef38233e00d71cf26fb042cb9) Add reflections folder structure and update NB01 with error handling
 
 **What I implemented:**
 [Detailed description of what you built or created]
