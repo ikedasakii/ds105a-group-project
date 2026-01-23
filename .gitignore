@@ -169,3 +169,9 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+data/shapefiles/*.shp
+data/shapefiles/*.zip
+data/shapefiles/*.dbf
+data/shapefiles/*.prj
+data/shapefiles/*.shx
+data/shapefiles/
