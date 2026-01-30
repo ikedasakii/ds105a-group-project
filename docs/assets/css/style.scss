@@ -3,11 +3,12 @@
 
 @import "{{ site.theme }}";
 
-/* Custom background image - only on homepage */
+/* Custom background image - only on homepage, zoomed out */
+{% if page.title == "Home" %}
 .page-header {
-  {% if page.title == "Home" %}
-    background-image: url('/group-project-ds105a-2025-codingcats/Wisconsinscenery.jpg');
-    background-size: cover;
-    background-position: center;
-  {% endif %}
+  background-image: url('/group-project-ds105a-2025-codingcats/Wisconsinscenery.jpg');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
 }
+{% endif %}
