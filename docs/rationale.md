@@ -5,7 +5,7 @@ title: Rationale
 
 # Why Wisconsin?
 
-[Home](index.html) | [Rationale](rationale.html) | [Methodology](methodology.html) | [Findings](findings.html) | [About Us](about.html) | [Citations](citations.html)
+[Home](index.html) | [Rationale](rationale.html) | [Methodology](methodology.html) | [Findings](findings.html) | [About Us](aboutus.html) | [References](references.html)
 
 <div class="slider-container">
   <div class="slider-content">
