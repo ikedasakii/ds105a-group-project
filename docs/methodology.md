@@ -1,27 +1,17 @@
 ---
 layout: default
-title: Our Data Science workflow
+title: Our data Science Workflow
 ---
 
 <style>
-.page-header {
-  background-image: url('/group-project-ds105a-2025-codingcats/methodology2.png') !important;
-  background-size: cover !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-}
-</style>
 
-<div class="flowchart-container">
-
-<style>
 .flowchart-container {
   max-width: 1100px;
   margin: 50px auto;
   padding: 40px;
   background: white;
   border-radius: 20px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  box-shadow: none;
   position: relative;
 }
 
@@ -37,7 +27,7 @@ title: Our Data Science workflow
   background: white;
   padding: 20px 30px;
   border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   cursor: pointer;
   transition: all 0.3s;
   min-width: 200px;
@@ -45,8 +35,8 @@ title: Our Data Science workflow
 }
 
 .flowchart-box:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 
 .box-start {
@@ -173,8 +163,6 @@ li {
 }
 </style>
 
-<div class="flowchart-container">
-  
   <!-- START -->
   <div class="flow-row">
     <div class="flowchart-box box-start">
@@ -281,7 +269,7 @@ li {
     </div>
   </div>
 
-  <div class="click-hint">😼Click on colored boxes to see details😼</div>
+  <div class="click-hint">😼Click on coloured boxes to see details😼</div>
 </div>
 
 <script>
