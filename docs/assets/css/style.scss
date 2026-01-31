@@ -10,6 +10,11 @@ body {
   font-family: 'Roboto', sans-serif;
 }
 
+/* TEST */
+.page-header {
+  border: 10px solid red !important;
+}
+
 /* Custom background image – only on homepage */
 {% if page.title == "Home" %}
   .page-header {
