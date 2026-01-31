@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Who we are?
+title: About us
 ---
 
 <style>
@@ -142,7 +142,7 @@ title: Who we are?
 }
 </style>
 
-# Meet our team
+# Who we are? 
 
 <div class="team-container">
   <!-- Saki -->
