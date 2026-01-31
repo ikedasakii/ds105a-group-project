@@ -53,4 +53,8 @@ This analysis examines whether more densely populated (urban) counties exhibit h
 
 🙀 Saki Ikeda 😼 Raquel Berry 😹 Riccardo Crocetta 😺
 
+<div class="sticky-nav">
+
 | [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
+
+</div>
