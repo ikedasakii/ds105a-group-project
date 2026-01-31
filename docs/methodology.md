@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Methodology
+title: Methodology: Data Science workflow
 ---
 
 <style>
@@ -168,7 +168,6 @@ li {
 }
 </style>
 
-# Methodology: Our Data Science Workflow
 
 <div class="flowchart-container">
   
