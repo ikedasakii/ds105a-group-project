@@ -1,6 +1,6 @@
 ---
 layout: default
-title: About us
+title: About Us
 ---
 
 <style>
@@ -54,17 +54,17 @@ title: About us
   color: white;
 }
 
-/* Different gradient colors for each person */
+/* Different gradient colors for each person - SOFTER VERSION */
 .card-saki .flip-card-front {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #7986cb 0%, #9575cd 100%);
 }
 
 .card-raquel .flip-card-front {
-  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  background: linear-gradient(135deg, #e57373 0%, #f06292 100%);
 }
 
 .card-riccardo .flip-card-front {
-  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  background: linear-gradient(135deg, #64b5f6 0%, #4fc3f7 100%);
 }
 
 .flip-card-back {
@@ -100,16 +100,16 @@ title: About us
   height: 250px;
   border-radius: 50%;
   object-fit: cover;
-  border: 5px solid #667eea;
+  border: 5px solid #7986cb;
   margin-bottom: 20px;
 }
 
 .card-raquel .member-photo {
-  border-color: #f5576c;
+  border-color: #e57373;
 }
 
 .card-riccardo .member-photo {
-  border-color: #00f2fe;
+  border-color: #64b5f6;
 }
 
 .click-hint {
@@ -122,16 +122,16 @@ title: About us
 .back-name {
   font-size: 24px;
   font-weight: bold;
-  color: #667eea;
+  color: #7986cb;
   margin-top: 10px;
 }
 
 .card-raquel .back-name {
-  color: #f5576c;
+  color: #e57373;
 }
 
 .card-riccardo .back-name {
-  color: #00f2fe;
+  color: #64b5f6;
 }
 
 .back-info {
@@ -140,9 +140,13 @@ title: About us
   margin-top: 10px;
   line-height: 1.6;
 }
+
+h1 {
+  text-align: center !important;
+}
 </style>
 
-# Who we are? 
+# Who we are?
 
 <div class="team-container">
   <!-- Saki -->
