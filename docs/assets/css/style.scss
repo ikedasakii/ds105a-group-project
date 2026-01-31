@@ -10,10 +10,28 @@ body {
   font-family: 'Roboto', sans-serif;
 }
 
-/* Custom background image - TESTING WITHOUT CONDITIONAL */
+/* Custom background image */
 .page-header {
   background-image: url('/group-project-ds105a-2025-codingcats/Wisconsinscenery.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+/* Dark gray text for header (over background image) */
+.page-header h1,
+.page-header .project-name,
+.page-header .project-tagline,
+.page-header .btn {
+  color: #333333 !important; /* dark gray */
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.8); /* white shadow for readability */
+}
+
+/* Dark gray text for all main content */
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content p,
+.main-content strong {
+  color: #333333 !important;
 }
