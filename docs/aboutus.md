@@ -4,6 +4,31 @@ title: Who we are?
 ---
 
 <style>
+.page-header {
+  background: white !important;
+  position: relative;
+  overflow: visible;
+}
+
+.page-header::before {
+  content: "😺";
+  position: absolute;
+  top: 30px;
+  left: 15%;
+  font-size: 40px;
+  opacity: 0.2;
+}
+
+.page-header::after {
+  content: "😸 😻 😺";
+  position: absolute;
+  top: 40px;
+  right: 15%;
+  font-size: 30px;
+  opacity: 0.2;
+}
+
+<style>
 .team-container {
   display: flex;
   justify-content: center;
