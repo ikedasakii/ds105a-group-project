@@ -109,13 +109,13 @@ body {
   text-decoration: none !important;
 }
 
-/* Slider styles - WIDER VERSION */
+/* Slider styles - ACTUALLY WIDER VERSION */
 .slider-container {
   position: relative;
-  max-width: 90% !important;
-  width: 100%;
+  max-width: 1800px !important;
+  width: 95% !important;
   margin: 40px auto;
-  padding: 15px 100px;
+  padding: 15px 60px;
   clear: both;
 }
 
@@ -129,7 +129,7 @@ body {
 
 .slide {
   display: none;
-  padding: 50px 80px;
+  padding: 50px 100px;
   border-radius: 8px;
   min-height: 350px;
   width: 100%;
@@ -158,12 +158,12 @@ body {
 
 .slide h2 {
   margin-top: 0;
-  font-size: 1.8em;
+  font-size: 2em;
 }
 
 .slide p {
-  font-size: 1.05em;
-  line-height: 1.7;
+  font-size: 1.1em;
+  line-height: 1.8;
 }
 
 @keyframes fadeIn {
@@ -176,11 +176,11 @@ body {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  width: 100%;
+  width: calc(100% + 100px);
   display: flex;
   justify-content: space-between;
   pointer-events: none;
-  left: 0;
+  left: -50px;
 }
 
 .slider-arrow {
@@ -206,11 +206,11 @@ body {
 }
 
 .slider-arrow.prev {
-  margin-left: -25px;
+  margin-left: 0;
 }
 
 .slider-arrow.next {
-  margin-right: -25px;
+  margin-right: 0;
 }
 
 /* Dots navigation */
