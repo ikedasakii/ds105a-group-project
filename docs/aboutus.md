@@ -5,16 +5,16 @@ title: About us
 
 # About us
 
-[Home](index.html) | [Rationale](rationale.html) | [Methodology](methodology.html) | [Findings](findings.html) | [About Us](aboutus.html) | [References](references.html)
-
-
 <style>
 .team-container {
   display: flex;
   justify-content: center;
-  gap: 50px;
+  gap: 40px;
   flex-wrap: wrap;
-  margin: 60px 0;
+  margin: 60px 20px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .flip-card {
@@ -53,8 +53,20 @@ title: About us
 }
 
 .flip-card-front {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   color: white;
+}
+
+/* Different gradient colors for each person */
+.card-saki .flip-card-front {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.card-raquel .flip-card-front {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.card-riccardo .flip-card-front {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
 }
 
 .flip-card-back {
@@ -94,6 +106,14 @@ title: About us
   margin-bottom: 20px;
 }
 
+.card-raquel .member-photo {
+  border-color: #f5576c;
+}
+
+.card-riccardo .member-photo {
+  border-color: #00f2fe;
+}
+
 .click-hint {
   font-size: 14px;
   opacity: 0.7;
@@ -108,6 +128,14 @@ title: About us
   margin-top: 10px;
 }
 
+.card-raquel .back-name {
+  color: #f5576c;
+}
+
+.card-riccardo .back-name {
+  color: #00f2fe;
+}
+
 .back-info {
   font-size: 14px;
   color: #666;
@@ -120,10 +148,10 @@ title: About us
 
 <div class="team-container">
   <!-- Saki -->
-  <div class="flip-card" onclick="this.classList.toggle('flipped')">
+  <div class="flip-card card-saki" onclick="this.classList.toggle('flipped')">
     <div class="flip-card-inner">
       <div class="flip-card-front">
-        <div class="cat-avatar">🐱</div>
+        <div class="cat-avatar">😺</div>
         <div class="member-name">Saki Ikeda</div>
         <div class="member-role">Contribution: NB01</div>
         <div class="click-hint">Click to reveal!</div>
@@ -131,16 +159,16 @@ title: About us
       <div class="flip-card-back">
         <img src="Saki-profile.jpg" alt="Saki Ikeda" class="member-photo">
         <div class="back-name">Saki Ikeda</div>
-        <div class="back-info">Contribution: NB01<br>Final-year BSc Economics student at LSE<br>President of LSE Japan Society</div>
+        <div class="back-info">Contribution: NB01<br>US Census API Data Collection and Website Creation</div>
       </div>
     </div>
   </div>
 
   <!-- Raquel -->
-  <div class="flip-card" onclick="this.classList.toggle('flipped')">
+  <div class="flip-card card-raquel" onclick="this.classList.toggle('flipped')">
     <div class="flip-card-inner">
       <div class="flip-card-front">
-        <div class="cat-avatar">🐱</div>
+        <div class="cat-avatar">😻</div>
         <div class="member-name">Raquel Berry</div>
         <div class="member-role">Contribution: NB02</div>
         <div class="click-hint">Click to reveal!</div>
@@ -148,16 +176,16 @@ title: About us
       <div class="flip-card-back">
         <img src="Raquel-profile.jpg" alt="Raquel Berry" class="member-photo">
         <div class="back-name">Raquel Berry</div>
-        <div class="back-info">Contribution: NB02</div>
+        <div class="back-info">Contribution: NB02<br>Data Processing and Website Cration</div>
       </div>
     </div>
   </div>
 
   <!-- Riccardo -->
-  <div class="flip-card" onclick="this.classList.toggle('flipped')">
+  <div class="flip-card card-riccardo" onclick="this.classList.toggle('flipped')">
     <div class="flip-card-inner">
       <div class="flip-card-front">
-        <div class="cat-avatar">🐱</div>
+        <div class="cat-avatar">😸</div>
         <div class="member-name">Riccardo Crocetta</div>
         <div class="member-role">Contribution: NB03</div>
         <div class="click-hint">Click to reveal!</div>
@@ -165,7 +193,7 @@ title: About us
       <div class="flip-card-back">
         <img src="Ric-profile.jpg" alt="Riccardo Crocetta" class="member-photo">
         <div class="back-name">Riccardo Crocetta</div>
-        <div class="back-info">Contribution: NB03</div>
+        <div class="back-info">Contribution: NB03<br>Statistical analysis and 'Why Wisconsin'</div>
       </div>
     </div>
   </div>
@@ -181,5 +209,7 @@ document.addEventListener('keydown', function(e) {
   }
 });
 </script>
+
+| [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
 
 | [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
