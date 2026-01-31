@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Home
+title: Wisconsin Inequality Analysis
 ---
 
 <style>
@@ -42,8 +42,6 @@ title: Home
   color: #555555 !important;
 }
 </style>
-
-# Wisconsin Inequality Analysis
 
 **Research Question:** Is urbanization associated with income inequality in Wisconsin counties?
 
