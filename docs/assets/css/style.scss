@@ -112,10 +112,17 @@ body {
 /* Slider styles */
 .slider-container {
   position: relative;
-  max-width: 1200px;
+  max-width: 1600px;
   margin: 40px auto;
   padding: 15px 80px;
   clear: both;
+}
+
+.slide {
+  display: none;
+  padding: 50px 80px;  
+  border-radius: 8px;
+  min-height: 350px;
 }
 
 .slider-content {
