@@ -3,6 +3,15 @@ layout: default
 title: Rationale
 ---
 
+ <style>
+   .page-header {
+     background-image: url('/group-project-ds105a-2025-codingcats/manufacturing.jpg') !important;
+     background-size: cover !important;
+     background-position: center !important;
+     background-repeat: no-repeat !important;
+   }
+   </style>
+
 # Why Wisconsin?
 
 <div class="slider-container">
