@@ -167,8 +167,7 @@ li {
   <!-- START -->
   <div class="flow-row">
     <div class="flowchart-box box-start">
-      <div class="box-title">Project start</div>
-      <div class="box-subtitle">Curiosity-driven start</div>
+      <div class="box-title">Curiosity-driven start</div>
     </div>
   </div>
 
@@ -177,7 +176,7 @@ li {
   <!-- FAILED PLAN AND PIVOT - SIDE BY SIDE -->
   <div class="flow-row">
     <div class="flowchart-box box-failed" onclick="toggleBox(this)">
-      <div class="box-title">Plan A: EU Elections</div>
+      <div class="box-title">Plan A: EU Elections🇪🇺</div>
       <div class="box-subtitle">Click to expand →</div>
       <div class="box-content">
         <strong>Original Research Question:</strong><br>
@@ -205,8 +204,8 @@ li {
   <!-- COLLECT & STORE COMBINED -->
   <div class="flow-row">
     <div class="flowchart-box box-collect" onclick="toggleBox(this)">
-      <div class="box-title">😺 COLLECT & STORE (NB01)</div>
-      <div class="box-subtitle">US Census Bureau APIs</div>
+      <div class="box-title">COLLECT & STORE (NB01)</div>
+      <div class="box-subtitle">US Census Bureau APIs🇺🇸</div>
       <div class="box-content">
         <strong>Data Sources:</strong>
         <ul>
@@ -245,7 +244,7 @@ li {
   <!-- EXPLORE & ANALYSE -->
   <div class="flow-row">
     <div class="flowchart-box box-explore" onclick="toggleBox(this)">
-      <div class="box-title">😻 EXPLORE & ANALYSE (NB03)</div>
+      <div class="box-title">EXPLORE & ANALYSE (NB03)</div>
       <div class="box-subtitle">Statistical analysis + visualisations</div>
       <div class="box-content">
         <strong>Method:</strong> Ordinary Least Squares (OLS) Regression<br>
@@ -271,7 +270,7 @@ li {
     </div>
   </div>
 
-  <div class="click-hint">🙀 Click on colored boxes to see details</div>
+  <div class="click-hint">😼Click on colored boxes to see details😼</div>
 </div>
 
 <script>
