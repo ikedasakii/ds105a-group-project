@@ -1,6 +1,6 @@
 ---
 layout: default
-title: About Us
+title: Who we are?
 ---
 
 <style>
@@ -145,8 +145,6 @@ h1 {
   text-align: center !important;
 }
 </style>
-
-# Who we are?
 
 <div class="team-container">
   <!-- Saki -->
