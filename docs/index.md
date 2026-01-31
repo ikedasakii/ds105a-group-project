@@ -49,19 +49,19 @@ title: Home
 
 This analysis examines whether more densely populated (urban) counties exhibit higher levels of income inequality compared to rural counties, while controlling for economic structure (sectoral composition), median income levels, and some demographic and labour market condition factors.
 
-**Team:** Coding Cats
+**Team: Coding Cats**
 
 🙀 Saki Ikeda 😼 Raquel Berry 😹 Riccardo Crocetta 😺
 
 <div class="sticky-nav">
-     <table>
-       <tr>
-         <td><a href="index.md">Home</a></td>
-         <td><a href="rationale.md">Rationale</a></td>
-         <td><a href="methodology.md">Methodology</a></td>
-         <td><a href="mainfindings.md">Main findings</a></td>
-         <td><a href="aboutus.md">About Us</a></td>
-         <td><a href="references.md">References</a></td>
-       </tr>
-     </table>
-   </div>
+  <table>
+    <tr>
+      <td><a href="/group-project-ds105a-2025-codingcats/">Home</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/rationale.html">Rationale</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/methodology.html">Methodology</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/mainfindings.html">Main findings</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/aboutus.html">About Us</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/references.html">References</a></td>
+    </tr>
+  </table>
+</div>

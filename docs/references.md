@@ -30,14 +30,14 @@ Thiede, B. C., Monnat, S. M., & Hicks, J. (2020). Income inequality across the r
 University of Wisconsin Extension. (2019). WIndicators Volume 2, Number 3: How diverse is the Wisconsin economy, and why should we care? Community Economic Development. https://economicdevelopment.extension.wisc.edu/articles/
 
 <div class="sticky-nav">
-     <table>
-       <tr>
-         <td><a href="index.md">Home</a></td>
-         <td><a href="rationale.md">Rationale</a></td>
-         <td><a href="methodology.md">Methodology</a></td>
-         <td><a href="mainfindings.md">Main findings</a></td>
-         <td><a href="aboutus.md">About Us</a></td>
-         <td><a href="references.md">References</a></td>
-       </tr>
-     </table>
-   </div>
+  <table>
+    <tr>
+      <td><a href="/group-project-ds105a-2025-codingcats/">Home</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/rationale.html">Rationale</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/methodology.html">Methodology</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/mainfindings.html">Main findings</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/aboutus.html">About Us</a></td>
+      <td><a href="/group-project-ds105a-2025-codingcats/references.html">References</a></td>
+    </tr>
+  </table>
+</div>
