@@ -162,15 +162,13 @@ li {
 }
 </style>
 
-# Methodology: Our Data Science Workflow
-
 <div class="flowchart-container">
   
   <!-- START -->
   <div class="flow-row">
     <div class="flowchart-box box-start">
-      <div class="box-title">🎯 Research Question</div>
-      <div class="box-subtitle">Question-driven start</div>
+      <div class="box-title">Project start</div>
+      <div class="box-subtitle">Curiosity-driven start</div>
     </div>
   </div>
 
@@ -186,14 +184,14 @@ li {
         Analyse European Parliamentary election results (2019-2024)
         <br><br>
         <strong>Why it failed:</strong><br>
-        API request returned 404 error, couldn't access data
+        API request returned 404 error, couldn't access data😿
       </div>
     </div>
 
     <div class="arrow-right">→</div>
 
     <div class="flowchart-box box-pivot" onclick="toggleBox(this)">
-      <div class="box-title">🔄 PIVOT TO PLAN B</div>
+      <div class="box-title">🙀 PIVOT TO PLAN B</div>
       <div class="box-subtitle">Wisconsin Inequality Analysis</div>
       <div class="box-content">
         <strong>New Research Question:</strong><br>
@@ -207,7 +205,7 @@ li {
   <!-- COLLECT & STORE COMBINED -->
   <div class="flow-row">
     <div class="flowchart-box box-collect" onclick="toggleBox(this)">
-      <div class="box-title">📊 COLLECT & STORE (NB01)</div>
+      <div class="box-title">😺 COLLECT & STORE (NB01)</div>
       <div class="box-subtitle">US Census Bureau APIs</div>
       <div class="box-content">
         <strong>Data Sources:</strong>
@@ -226,7 +224,7 @@ li {
   <!-- PREPARE TABLES -->
   <div class="flow-row">
     <div class="flowchart-box box-prepare" onclick="toggleBox(this)">
-      <div class="box-title">🔧 PREPARE (NB02)</div>
+      <div class="box-title">PREPARE (NB02)</div>
       <div class="box-subtitle">Transform & clean data</div>
       <div class="box-content">
         <strong>Process:</strong>
@@ -247,18 +245,18 @@ li {
   <!-- EXPLORE & ANALYSE -->
   <div class="flow-row">
     <div class="flowchart-box box-explore" onclick="toggleBox(this)">
-      <div class="box-title">📈 EXPLORE & ANALYSE (NB03)</div>
+      <div class="box-title">😻 EXPLORE & ANALYSE (NB03)</div>
       <div class="box-subtitle">Statistical analysis + visualisations</div>
       <div class="box-content">
         <strong>Method:</strong> Ordinary Least Squares (OLS) Regression<br>
         <strong>Model:</strong> Gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment) + β₄(education) + β₅(manufacturing) + ε
         <br><br>
-        <strong>Key Findings:</strong>
+        <strong>Main findings:</strong>
         <ul>
           <li>❌ No significant association between population density and Gini coefficient (p > 0.05)</li>
           <li>✅ Strong association between professional services employment and inequality (p < 0.01)</li>
         </ul>
-        <strong>Visualisations:</strong> Heatmaps, scatter plots, choropleth maps
+        <strong>Visualisations:</strong> Heatmaps to show population density, scatter plots to show correlation
       </div>
     </div>
   </div>
@@ -268,12 +266,12 @@ li {
   <!-- COMMUNICATE -->
   <div class="flow-row">
     <div class="flowchart-box box-communicate">
-      <div class="box-title">📢 COMMUNICATE</div>
-      <div class="box-subtitle">Document & present findings</div>
+      <div class="box-title">COMMUNICATE</div>
+      <div class="box-subtitle">Document & present findings through GitHub website</div>
     </div>
   </div>
 
-  <div class="click-hint">💡 Click on colored boxes to see details</div>
+  <div class="click-hint">🙀 Click on colored boxes to see details</div>
 </div>
 
 <script>
