@@ -34,9 +34,9 @@ title: Rationale
   </div>
   
   <div class="slider-arrows">
-    <button class="slider-arrow" onclick="changeSlide(-1)">← Previous</button>
-    <button class="slider-arrow" onclick="changeSlide(1)">Next →</button>
-  </div>
+  <button class="slider-arrow prev" onclick="changeSlide(-1)">‹</button>
+  <button class="slider-arrow next" onclick="changeSlide(1)">›</button>
+</div>
   
   <div class="slider-nav">
     <button class="slider-dot active" onclick="goToSlide(0)"></button>
