@@ -18,29 +18,26 @@ body {
   background-repeat: no-repeat;
 }
 
-/* Homepage specific styles */
-{% if page.title == "Home" %}
-  /* Center all homepage content */
-  .main-content {
-    text-align: center;
-  }
-  
-  /* Black text for everything on homepage */
-  .main-content h1,
-  .main-content h2,
-  .main-content p,
-  .main-content strong {
-    color: black !important;
-  }
-  
-  /* Make Research Question bigger */
-  .main-content h2,
-  .main-content p strong {
-    font-size: 1.5em;
-  }
-  
-  /* Make "Research Question:" and "Team:" labels even bigger */
-  .main-content p strong:first-of-type {
-    font-size: 1.8em;
-  }
-{% endif %}
+/* Center and style the main title */
+.main-content h1 {
+  text-align: center;
+  color: black !important;
+}
+
+/* Style and enlarge Research Question and Team sections */
+.main-content p {
+  text-align: center;
+  color: black !important;
+  font-size: 1.3em;
+  line-height: 1.6;
+}
+
+.main-content strong {
+  color: black !important;
+  font-size: 1.2em;
+}
+
+/* Center the navigation menu */
+.main-content table {
+  margin: 0 auto;
+}
