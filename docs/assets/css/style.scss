@@ -23,8 +23,8 @@ body {
 .page-header .project-name,
 .page-header .project-tagline,
 .page-header .btn {
-  color: #333333 !important; /* dark gray */
-  text-shadow: 1px 1px 2px rgba(255,255,255,0.8); /* white shadow for readability */
+  color: #333333 !important;
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
 }
 
 /* Dark gray text for all main content */
@@ -34,4 +34,14 @@ body {
 .main-content p,
 .main-content strong {
   color: #333333 !important;
+}
+
+/* Dark gray for navigation links */
+.main-content table a {
+  color: #333333 !important;
+}
+
+/* Dark gray for navigation on hover */
+.main-content table a:hover {
+  color: #555555 !important; /* slightly lighter on hover */
 }
