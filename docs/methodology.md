@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Methodology
+title: Our Data Science workflow
 ---
 
 <style>
@@ -8,9 +8,9 @@ title: Methodology
   max-width: 1100px;
   margin: 50px auto;
   padding: 40px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: white;
   border-radius: 20px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
   position: relative;
 }
 
@@ -47,6 +47,8 @@ title: Methodology
   background: #ffebee;
   border: 3px dashed #f44336;
   position: relative;
+  flex: 1;
+  max-width: 400px;
 }
 
 .box-failed::after {
@@ -66,6 +68,8 @@ title: Methodology
   background: #fff3e0;
   border: 3px solid #ff9800;
   font-weight: bold;
+  flex: 1;
+  max-width: 400px;
 }
 
 .box-collect {
@@ -130,16 +134,21 @@ title: Methodology
 .arrow-down {
   text-align: center;
   font-size: 2.5em;
-  color: white;
+  color: #333333;
   margin: 10px 0;
+}
+
+.arrow-right {
+  font-size: 2.5em;
+  color: #333333;
 }
 
 .click-hint {
   text-align: center;
-  color: white;
+  color: #666666;
   font-style: italic;
   margin-top: 30px;
-  opacity: 0.9;
+  opacity: 0.8;
   font-size: 1.1em;
 }
 
@@ -167,7 +176,7 @@ li {
 
   <div class="arrow-down">↓</div>
 
-  <!-- ORIGINAL PLAN FAILED -->
+  <!-- FAILED PLAN AND PIVOT - SIDE BY SIDE -->
   <div class="flow-row">
     <div class="flowchart-box box-failed" onclick="toggleBox(this)">
       <div class="box-title">Plan A: EU Elections</div>
@@ -180,12 +189,9 @@ li {
         API request returned 404 error, couldn't access data
       </div>
     </div>
-  </div>
 
-  <div class="arrow-down">↓</div>
+    <div class="arrow-right">→</div>
 
-  <!-- PIVOT TO BACKUP -->
-  <div class="flow-row">
     <div class="flowchart-box box-pivot" onclick="toggleBox(this)">
       <div class="box-title">🔄 PIVOT TO PLAN B</div>
       <div class="box-subtitle">Wisconsin Inequality Analysis</div>
@@ -228,7 +234,7 @@ li {
           <li>Clean demographic variables (Gini, income, education, unemployment)</li>
           <li>Process geographic data (land area conversions)</li>
           <li>Aggregate business data (employees per business, manufacturing share)</li>
-          <li>Create normalized SQLite database with PRIMARY/FOREIGN key constraints</li>
+          <li>Create normalised SQLite database with PRIMARY/FOREIGN key constraints</li>
           <li>Comprehensive verification queries for data integrity</li>
         </ul>
         <strong>Output:</strong> Clean SQLite database ready for analysis
@@ -238,7 +244,7 @@ li {
 
   <div class="arrow-down">↓</div>
 
-  <!-- EXPLORE & ANALYZE -->
+  <!-- EXPLORE & ANALYSE -->
   <div class="flow-row">
     <div class="flowchart-box box-explore" onclick="toggleBox(this)">
       <div class="box-title">📈 EXPLORE & ANALYSE (NB03)</div>
