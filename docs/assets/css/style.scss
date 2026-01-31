@@ -10,17 +10,7 @@ body {
   font-family: 'Roboto', sans-serif;
 }
 
-/* Custom background image - ONLY on homepage */
-{% if page.title == "Home" %}
-.page-header {
-  background-image: url('/group-project-ds105a-2025-codingcats/Wisconsinscenery.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-{% endif %}
-
-/* Dark gray text for header (over background image) */
+/* Dark gray text for header */
 .page-header h1,
 .page-header .project-name,
 .page-header .project-tagline,
@@ -85,7 +75,7 @@ body {
   margin-bottom: 30px;
 }
 
-/* Team section - make label bigger and bold */
+/* Team section */
 .main-content > p:nth-of-type(3) {
   text-align: center;
   margin-bottom: 10px;
@@ -97,7 +87,7 @@ body {
   margin-bottom: 15px;
 }
 
-/* Team member names - smaller text */
+/* Team member names */
 .main-content > p:nth-of-type(4) {
   font-size: 1.1em !important;
   text-align: center;
@@ -114,7 +104,6 @@ body {
 }
 
 .slider-content {
-  padding: 30px;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   min-height: 350px;
@@ -124,6 +113,7 @@ body {
   display: none;
   padding: 30px;
   border-radius: 8px;
+  min-height: 350px;
 }
 
 .slide.active {
@@ -133,23 +123,28 @@ body {
 
 /* Different background color for each slide */
 .slide:nth-child(1) {
-  background: #e3f2fd;
+  background-color: #e3f2fd !important;
 }
 
 .slide:nth-child(2) {
-  background: #f3e5f5;
+  background-color: #f3e5f5 !important;
 }
 
 .slide:nth-child(3) {
-  background: #e8f5e9;
+  background-color: #e8f5e9 !important;
 }
 
 .slide:nth-child(4) {
-  background: #fff3e0;
+  background-color: #fff3e0 !important;
 }
 
 .slide h2 {
   margin-top: 0;
+  color: #333333 !important;
+}
+
+.slide p {
+  color: #333333 !important;
 }
 
 @keyframes fadeIn {
