@@ -5,8 +5,6 @@ title: References
 
 # Citations
 
-| [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
-
 Alder, S., Lagakos, D., & Ohanian, L. (2018). Competitive pressure and the decline of the Rust Belt: A macroeconomic analysis. Journal of Monetary Economics, 97, 83-98.
 
 Autor, D. H., & Dorn, D. (2013). The growth of low-skill service jobs and the polarization of the US labor market. American Economic Review, 103(5), 1553-1597.
@@ -30,3 +28,9 @@ Sommeiller, E., & Price, M. (2018). The New Gilded Age: Income Inequality in the
 Thiede, B. C., Monnat, S. M., & Hicks, J. (2020). Income inequality across the rural-urban continuum in the United States, 1970–2016. Rural Sociology, 85(4), 899-937.
 
 University of Wisconsin Extension. (2019). WIndicators Volume 2, Number 3: How diverse is the Wisconsin economy, and why should we care? Community Economic Development. https://economicdevelopment.extension.wisc.edu/articles/
+
+<div class="sticky-nav">
+
+| [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
+
+</div>
