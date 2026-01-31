@@ -208,4 +208,8 @@ document.addEventListener('keydown', function(e) {
 });
 </script>
 
+<div class="sticky-nav">
+
 | [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
+
+</div>
