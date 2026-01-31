@@ -5,7 +5,7 @@ title: References
 
 # Citations
 
-[Home](index.html) | [Rationale](rationale.html) | [Methodology](methodology.html) | [Findings](findings.html) | [About Us](about.html) | [References](references.html)
+| [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
 
 Alder, S., Lagakos, D., & Ohanian, L. (2018). Competitive pressure and the decline of the Rust Belt: A macroeconomic analysis. Journal of Monetary Economics, 97, 83-98.
 
