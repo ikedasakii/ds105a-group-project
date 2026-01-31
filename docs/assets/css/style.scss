@@ -10,6 +10,14 @@ body {
   font-family: 'Roboto', sans-serif;
 }
 
+/* Background image for homepage only */
+body.page-home .page-header {
+  background-image: url('/group-project-ds105a-2025-codingcats/Wisconsinscenery.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 /* Dark gray text for header */
 .page-header h1,
 .page-header .project-name,
@@ -40,7 +48,6 @@ body {
   color: #333333 !important;
 }
 
-/* Dark gray for navigation on hover */
 .main-content table a:hover {
   color: #555555 !important;
 }
@@ -67,130 +74,6 @@ body {
   margin-bottom: 20px;
 }
 
-/* Make "This analysis examines..." paragraph smaller */
 .main-content > p:nth-of-type(2) {
   font-size: 0.95em !important;
-  text-align: center;
-  line-height: 1.6;
-  margin-bottom: 30px;
-}
-
-/* Team section */
-.main-content > p:nth-of-type(3) {
-  text-align: center;
-  margin-bottom: 10px;
-}
-
-.main-content > p:nth-of-type(3) strong {
-  font-size: 1.8em !important;
-  display: block;
-  margin-bottom: 15px;
-}
-
-/* Team member names */
-.main-content > p:nth-of-type(4) {
-  font-size: 1.1em !important;
-  text-align: center;
-  color: #555555 !important;
-}
-
-/* Slider styles */
-.slider-container {
-  position: relative;
-  max-width: 750px;
-  margin: 40px auto;
-  padding: 15px;
-  clear: both;
-}
-
-.slider-content {
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  min-height: 350px;
-}
-
-.slide {
-  display: none;
-  padding: 30px;
-  border-radius: 8px;
-  min-height: 350px;
-}
-
-.slide.active {
-  display: block;
-  animation: fadeIn 0.5s;
-}
-
-/* Different background color for each slide */
-.slide:nth-child(1) {
-  background-color: #e3f2fd !important;
-}
-
-.slide:nth-child(2) {
-  background-color: #f3e5f5 !important;
-}
-
-.slide:nth-child(3) {
-  background-color: #e8f5e9 !important;
-}
-
-.slide:nth-child(4) {
-  background-color: #fff3e0 !important;
-}
-
-.slide h2 {
-  margin-top: 0;
-  color: #333333 !important;
-}
-
-.slide p {
-  color: #333333 !important;
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-.slider-nav {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  margin-top: 20px;
-}
-
-.slider-dot {
-  width: 15px;
-  height: 15px;
-  border-radius: 50%;
-  background: #ccc;
-  border: none;
-  cursor: pointer;
-  transition: all 0.3s;
-}
-
-.slider-dot.active {
-  background: #0066cc;
-  width: 40px;
-  border-radius: 10px;
-}
-
-.slider-arrows {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 20px;
-}
-
-.slider-arrow {
-  background: #0066cc;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  border-radius: 5px;
-  cursor: pointer;
-  font-size: 16px;
-}
-
-.slider-arrow:hover {
-  background: #004499;
-}
+  text-align
