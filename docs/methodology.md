@@ -3,28 +3,34 @@ layout: default
 title: Methodology
 ---
 
-# Methodology
-
 <style>
 .flowchart-container {
-  max-width: 1000px;
+  max-width: 1100px;
   margin: 50px auto;
   padding: 40px;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   border-radius: 20px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+.flow-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin: 20px 0;
 }
 
 .flowchart-box {
   background: white;
-  padding: 25px;
-  margin: 20px auto;
-  border-radius: 15px;
+  padding: 20px 30px;
+  border-radius: 12px;
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
   cursor: pointer;
   transition: all 0.3s;
-  position: relative;
-  max-width: 700px;
+  min-width: 200px;
+  text-align: center;
 }
 
 .flowchart-box:hover {
@@ -32,46 +38,72 @@ title: Methodology
   box-shadow: 0 8px 25px rgba(0,0,0,0.3);
 }
 
-.flowchart-box.expanded {
-  background: #f8f9fa;
+.box-start {
+  background: #e8eaf6;
+  border: 3px solid #673ab7;
 }
 
-.box-start {
-  background: #4facfe;
+.box-failed {
+  background: #ffebee;
+  border: 3px dashed #f44336;
+  position: relative;
+}
+
+.box-failed::after {
+  content: "❌ FAILED";
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  background: #f44336;
   color: white;
-  text-align: center;
-  font-size: 1.3em;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.7em;
   font-weight: bold;
 }
 
-.box-collection {
+.box-pivot {
+  background: #fff3e0;
+  border: 3px solid #ff9800;
+  font-weight: bold;
+}
+
+.box-collect {
   background: #e3f2fd;
   border-left: 5px solid #2196F3;
 }
 
-.box-transform {
+.box-store {
   background: #e8f5e9;
   border-left: 5px solid #4CAF50;
 }
 
-.box-analysis {
-  background: #fff3e0;
-  border-left: 5px solid #FF9800;
+.box-prepare {
+  background: #f3e5f5;
+  border-left: 5px solid #9c27b0;
 }
 
-.box-end {
-  background: #9c27b0;
-  color: white;
-  text-align: center;
-  font-size: 1.3em;
-  font-weight: bold;
+.box-explore {
+  background: #fff3e0;
+  border-left: 5px solid #ff9800;
+}
+
+.box-communicate {
+  background: #e0f2f1;
+  border-left: 5px solid #009688;
 }
 
 .box-title {
-  font-size: 1.4em;
+  font-size: 1.2em;
   font-weight: bold;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   color: #333;
+}
+
+.box-subtitle {
+  font-size: 0.85em;
+  color: #666;
+  font-style: italic;
 }
 
 .box-content {
@@ -80,6 +112,7 @@ title: Methodology
   padding-top: 15px;
   border-top: 2px solid #ddd;
   line-height: 1.6;
+  text-align: left;
 }
 
 .box-content.show {
@@ -98,41 +131,31 @@ title: Methodology
   }
 }
 
-.arrow {
+.arrow-down {
   text-align: center;
   font-size: 2.5em;
   color: white;
   margin: 10px 0;
 }
 
-.backup-box {
-  background: #ffebee;
-  border: 3px dashed #f44336;
-  padding: 20px;
-  margin: 20px auto;
-  max-width: 600px;
-  border-radius: 10px;
-  position: relative;
-  left: -150px;
+.arrow-right {
+  font-size: 2.5em;
+  color: white;
 }
 
-.decision-box {
-  background: #fff9c4;
-  border: 3px solid #FFC107;
-  padding: 20px;
-  margin: 20px auto;
-  max-width: 300px;
-  border-radius: 15px;
-  text-align: center;
-  transform: rotate(-2deg);
+.feedback-arrow {
+  position: absolute;
+  color: rgba(255,255,255,0.6);
+  font-size: 1.2em;
 }
 
 .click-hint {
   text-align: center;
   color: white;
   font-style: italic;
-  margin-top: 20px;
-  opacity: 0.8;
+  margin-top: 30px;
+  opacity: 0.9;
+  font-size: 1.1em;
 }
 
 ul {
@@ -145,114 +168,150 @@ li {
 }
 </style>
 
-# Methodology
+# Methodology: Our Data Science Workflow
 
 <div class="flowchart-container">
-  <div class="flowchart-box box-start">
-    🚀 Start: Wisconsin Inequality Project
-  </div>
-
-  <div class="arrow">↓</div>
-
-  <div class="backup-box">
-    <strong>⚠️ Original Plan Failed</strong><br>
-    Plan A: EU Parliamentary Elections API<br>
-    → API insufficient → Pivoted to Plan B
-  </div>
-
-  <div class="arrow">↓</div>
-
-  <div class="flowchart-box box-collection" onclick="toggleBox(this)">
-    <div class="box-title">📊 NB01: Data Collection</div>
-    <div class="box-subtitle">Click to expand →</div>
-    <div class="box-content">
-      <strong>Data Sources:</strong>
-      <ul>
-        <li><strong>US Census Bureau API:</strong> American Community Survey (ACS) 5-Year Estimates</li>
-        <li><strong>Geographic API:</strong> County boundaries and land area data</li>
-        <li><strong>Business Patterns API:</strong> Employment and sector data</li>
-      </ul>
-      <strong>Variables Collected:</strong>
-      <ul>
-        <li>Demographics: Gini coefficient, median income, education, unemployment</li>
-        <li>Geography: County shapefiles, land area for 72 Wisconsin counties</li>
-        <li>Economic: Business counts, employees per business, manufacturing share</li>
-      </ul>
-      <strong>Output:</strong> Raw JSON files stored for transformation
+  
+  <!-- START ROW -->
+  <div class="flow-row">
+    <div class="flowchart-box box-start">
+      <div class="box-title">🎯 Research Question</div>
+      <div class="box-subtitle">Question-driven start</div>
     </div>
   </div>
 
-  <div class="arrow">↓</div>
+  <div class="arrow-down">↓</div>
 
-  <div class="flowchart-box box-transform" onclick="toggleBox(this)">
-    <div class="box-title">🔧 NB02: Data Transformation</div>
-    <div class="box-subtitle">Click to expand →</div>
-    <div class="box-content">
-      <strong>Process:</strong>
-      <ul>
-        <li><strong>Data Cleaning:</strong> Processed ACS demographic variables, converted land area measurements, aggregated business data</li>
-        <li><strong>Database Design:</strong> Created normalized SQLite database with PRIMARY KEY and FOREIGN KEY constraints</li>
-        <li><strong>Quality Assurance:</strong> Comprehensive verification queries to validate data integrity</li>
-      </ul>
-      <strong>Key Challenges:</strong>
-      <ul>
-        <li>Missing data for small counties → Implemented null-handling protocols</li>
-        <li>Inconsistent FIPS codes → Created standardized mapping table</li>
-      </ul>
-      <strong>Output:</strong> Clean SQLite database ready for analysis
+  <!-- ORIGINAL PLAN FAILED -->
+  <div class="flow-row">
+    <div class="flowchart-box box-failed" onclick="toggleBox(this)">
+      <div class="box-title">Plan A: EU Elections</div>
+      <div class="box-subtitle">Click to expand →</div>
+      <div class="box-content">
+        <strong>Original Research Question:</strong><br>
+        Analyze European Parliamentary election results (2019-2024)
+        <br><br>
+        <strong>Why it failed:</strong><br>
+        ❌ IFES API insufficient data coverage<br>
+        ❌ Missing historical election results<br>
+        ❌ Limited country availability
+      </div>
     </div>
   </div>
 
-  <div class="arrow">↓</div>
+  <div class="arrow-down">↓</div>
 
-  <div class="flowchart-box box-analysis" onclick="toggleBox(this)">
-    <div class="box-title">📈 NB03: Analysis</div>
-    <div class="box-subtitle">Click to expand →</div>
-    <div class="box-content">
-      <strong>Method:</strong> OLS Regression Analysis<br>
-      <strong>Equation:</strong> Gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment) + β₄(education) + β₅(manufacturing) + ε
-      
-      <strong>Key Findings:</strong>
-      <ul>
-        <li>❌ <strong>No significant association</strong> between population density and Gini coefficient (p > 0.05)</li>
-        <li>✅ <strong>Strong association</strong> between professional services employment and inequality (p < 0.01)</li>
-      </ul>
-      
-      <strong>Visualizations:</strong>
-      <ul>
-        <li>Heatmaps: Geographic distribution of population density</li>
-        <li>Scatter plots: Correlation between urbanization and inequality</li>
-        <li>Choropleth maps: Income inequality patterns by county</li>
-      </ul>
+  <!-- PIVOT TO BACKUP -->
+  <div class="flow-row">
+    <div class="flowchart-box box-pivot">
+      <div class="box-title">🔄 PIVOT TO PLAN B</div>
+      <div class="box-subtitle">Wisconsin Inequality Analysis</div>
     </div>
   </div>
 
-  <div class="arrow">↓</div>
+  <div class="arrow-down">↓</div>
 
-  <div class="flowchart-box box-end">
-    ✨ Results & Documentation
+  <!-- COLLECT DATA -->
+  <div class="flow-row">
+    <div class="flowchart-box box-collect" onclick="toggleBox(this)">
+      <div class="box-title">📊 COLLECT (NB01)</div>
+      <div class="box-subtitle">US Census Bureau APIs</div>
+      <div class="box-content">
+        <strong>Data Sources:</strong>
+        <ul>
+          <li>American Community Survey (ACS) 5-Year Estimates</li>
+          <li>Geographic Boundaries API (county shapefiles)</li>
+          <li>County Business Patterns API</li>
+        </ul>
+        <strong>Variables:</strong> Gini coefficient, median income, education, unemployment, land area, business counts, employment by sector
+      </div>
+    </div>
   </div>
 
-  <div class="click-hint">💡 Click on any box to see details</div>
+  <div class="arrow-down">↓</div>
+
+  <!-- STORE FILES -->
+  <div class="flow-row">
+    <div class="flowchart-box box-store" onclick="toggleBox(this)">
+      <div class="box-title">💾 STORE</div>
+      <div class="box-subtitle">Raw data saved</div>
+      <div class="box-content">
+        <strong>Format:</strong> JSON files<br>
+        <strong>Output:</strong> Raw API responses saved for reproducibility and transformation
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-down">↓</div>
+
+  <!-- PREPARE TABLES -->
+  <div class="flow-row">
+    <div class="flowchart-box box-prepare" onclick="toggleBox(this)">
+      <div class="box-title">🔧 PREPARE (NB02)</div>
+      <div class="box-subtitle">Transform & clean</div>
+      <div class="box-content">
+        <strong>Process:</strong>
+        <ul>
+          <li>Clean demographic variables (Gini, income, education, unemployment)</li>
+          <li>Convert geographic measurements (land area)</li>
+          <li>Aggregate business data (employees per business, manufacturing %)</li>
+          <li>Create normalized SQLite database with PRIMARY/FOREIGN keys</li>
+        </ul>
+        <strong>Challenges:</strong> Missing data for small counties, inconsistent FIPS codes
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-down">↓</div>
+
+  <!-- EXPLORE & ANALYZE -->
+  <div class="flow-row">
+    <div class="flowchart-box box-explore" onclick="toggleBox(this)">
+      <div class="box-title">📈 EXPLORE & ANALYZE (NB03)</div>
+      <div class="box-subtitle">OLS Regression + Visualizations</div>
+      <div class="box-content">
+        <strong>Method:</strong> Ordinary Least Squares (OLS) Regression<br>
+        <strong>Model:</strong> Gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment) + β₄(education) + β₅(manufacturing) + ε
+        <br><br>
+        <strong>Findings:</strong>
+        <ul>
+          <li>❌ No significant association: population density ↔ inequality (p > 0.05)</li>
+          <li>✅ Strong association: professional services ↔ inequality (p < 0.01)</li>
+        </ul>
+        <strong>Visualizations:</strong> Heatmaps, scatter plots, choropleth maps
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-down">↓</div>
+
+  <!-- COMMUNICATE -->
+  <div class="flow-row">
+    <div class="flowchart-box box-communicate">
+      <div class="box-title">📢 COMMUNICATE</div>
+      <div class="box-subtitle">Document & present findings</div>
+    </div>
+  </div>
+
+  <div class="click-hint">💡 Click on colored boxes to see details</div>
 </div>
 
 <script>
 function toggleBox(element) {
   const content = element.querySelector('.box-content');
+  
+  if (!content) return; // Skip boxes without expandable content
+  
   const isExpanded = content.classList.contains('show');
   
   // Close all boxes
   document.querySelectorAll('.box-content').forEach(box => {
     box.classList.remove('show');
   });
-  document.querySelectorAll('.flowchart-box').forEach(box => {
-    box.classList.remove('expanded');
-  });
   
   // Open clicked box if it wasn't already open
   if (!isExpanded) {
     content.classList.add('show');
-    element.classList.add('expanded');
   }
 }
 </script>
