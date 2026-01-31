@@ -292,6 +292,52 @@ function toggleBox(element) {
 }
 </script>
 
+<!-- ADD ACCORDION SECTION HERE -->
+<style>
+.accordion-section {
+  max-width: 1000px;
+  margin: 50px auto;
+}
+/* ... rest of accordion CSS ... */
+</style>
+
+<div class="accordion-section">
+  
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      📊 Data Sources & Temporal Alignment
+    </div>
+    <div class="accordion-content">
+      <!-- content here -->
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      🎯 Variable Selection & Theoretical Framework
+    </div>
+    <div class="accordion-content">
+      <!-- content here -->
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggleAccordion(header) {
+  const content = header.nextElementSibling;
+  const isActive = content.classList.contains('active');
+  
+  document.querySelectorAll('.accordion-content').forEach(item => {
+    item.classList.remove('active');
+  });
+  
+  if (!isActive) {
+    content.classList.add('active');
+  }
+}
+</script>
+
 <div class="sticky-nav">
   <table>
     <tr>
