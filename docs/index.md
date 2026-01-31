@@ -1,6 +1,13 @@
 ---
 layout: default
 title: Home
+custom_css: |
+  .page-header {
+    background-image: url('/group-project-ds105a-2025-codingcats/Wisconsinscenery.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
 ---
 
 # Wisconsin Inequality Analysis
