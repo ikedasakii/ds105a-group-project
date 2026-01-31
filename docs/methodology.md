@@ -8,7 +8,14 @@ title: Methodology
 Your rationale content goes here...
 
 <div class="sticky-nav">
-
-| [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
-
-</div>
+     <table>
+       <tr>
+         <td><a href="index.md">Home</a></td>
+         <td><a href="rationale.md">Rationale</a></td>
+         <td><a href="methodology.md">Methodology</a></td>
+         <td><a href="mainfindings.md">Main findings</a></td>
+         <td><a href="aboutus.md">About Us</a></td>
+         <td><a href="references.md">References</a></td>
+       </tr>
+     </table>
+   </div>
