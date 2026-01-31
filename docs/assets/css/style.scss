@@ -1,76 +1,9 @@
----
----
-
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
-
-@import "{{ site.theme }}";
-
-/* Apply Roboto font to all text */
-body {
-  font-family: 'Roboto', sans-serif;
-}
-
-/* Background image - apply to all pages, we'll override for others if needed */
-.page-header {
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-/* Dark gray text for header */
-.page-header h1,
-.page-header .project-name,
-.page-header .project-tagline,
-.page-header .btn {
-  color: #333333 !important;
-  text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
-}
-
-/* Dark gray text for all main content */
-.main-content h1,
-.main-content h2,
-.main-content h3,
-.main-content p,
-.main-content strong {
-  color: #333333 !important;
-}
-
-/* Center and enlarge main title */
-.main-content > h1:first-child {
-  text-align: center;
-  font-size: 2.5em !important;
-  margin-bottom: 40px;
-}
-
-/* Dark gray for navigation links */
-.main-content table a {
-  color: #333333 !important;
-}
-
-.main-content table a:hover {
-  color: #555555 !important;
-}
-
-/* Move navigation to top right */
-.main-content > table {
-  float: right;
-  margin: 20px 0 20px 20px;
-  background: white;
-  padding: 15px;
-  border-radius: 8px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-}
-
-.main-content > table td {
-  padding: 8px 15px;
-}
-
 /* Slider styles */
 .slider-container {
   position: relative;
-  max-width: 750px;
+  max-width: 1200px;  /* Increased from 750px */
   margin: 40px auto;
-  padding: 15px;
+  padding: 15px 80px;  /* Added horizontal padding for arrows */
   clear: both;
 }
 
@@ -78,11 +11,12 @@ body {
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   min-height: 350px;
+  position: relative;
 }
 
 .slide {
   display: none;
-  padding: 30px;
+  padding: 40px 50px;  /* Increased padding */
   border-radius: 8px;
   min-height: 350px;
 }
@@ -110,6 +44,12 @@ body {
 
 .slide h2 {
   margin-top: 0;
+  font-size: 1.8em;
+}
+
+.slide p {
+  font-size: 1.05em;
+  line-height: 1.7;
 }
 
 @keyframes fadeIn {
@@ -117,11 +57,54 @@ body {
   to { opacity: 1; }
 }
 
+/* Arrow buttons on the sides */
+.slider-arrows {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  left: 0;
+}
+
+.slider-arrow {
+  background: #0066cc;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: all;
+  transition: all 0.3s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.slider-arrow:hover {
+  background: #004499;
+  transform: scale(1.1);
+}
+
+.slider-arrow.prev {
+  margin-left: -25px;
+}
+
+.slider-arrow.next {
+  margin-right: -25px;
+}
+
+/* Dots navigation */
 .slider-nav {
   display: flex;
   justify-content: center;
   gap: 10px;
-  margin-top: 20px;
+  margin-top: 30px;
 }
 
 .slider-dot {
@@ -138,22 +121,6 @@ body {
   background: #0066cc;
   width: 40px;
   border-radius: 10px;
-}
-
-.slider-arrows {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 20px;
-}
-
-.slider-arrow {
-  background: #0066cc;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  border-radius: 5px;
-  cursor: pointer;
-  font-size: 16px;
 }
 
 .slider-arrow:hover {
