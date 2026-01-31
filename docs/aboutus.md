@@ -3,14 +3,11 @@ layout: default
 title: About us
 ---
 
-# About us
-
 <style>
 .team-container {
   display: flex;
   justify-content: center;
   gap: 40px;
-  flex-wrap: wrap;
   margin: 60px 20px;
   max-width: 1400px;
   margin-left: auto;
@@ -23,6 +20,7 @@ title: About us
   height: 400px;
   perspective: 1000px;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .flip-card-inner {
@@ -144,7 +142,7 @@ title: About us
 }
 </style>
 
-# Meet the Coding Cats 🐱
+# Meet our team
 
 <div class="team-container">
   <!-- Saki -->
@@ -176,7 +174,7 @@ title: About us
       <div class="flip-card-back">
         <img src="Raquel-profile.jpg" alt="Raquel Berry" class="member-photo">
         <div class="back-name">Raquel Berry</div>
-        <div class="back-info">Contribution: NB02<br>Data Processing and Website Cration</div>
+        <div class="back-info">Contribution: NB02<br>Data Processing and Website Creation</div>
       </div>
     </div>
   </div>
@@ -193,7 +191,7 @@ title: About us
       <div class="flip-card-back">
         <img src="Ric-profile.jpg" alt="Riccardo Crocetta" class="member-photo">
         <div class="back-name">Riccardo Crocetta</div>
-        <div class="back-info">Contribution: NB03<br>Statistical analysis and 'Why Wisconsin'</div>
+        <div class="back-info">Contribution: NB03</div>
       </div>
     </div>
   </div>
@@ -209,7 +207,5 @@ document.addEventListener('keydown', function(e) {
   }
 });
 </script>
-
-| [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
 
 | [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
