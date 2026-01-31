@@ -43,17 +43,5 @@ body {
 
 /* Dark gray for navigation on hover */
 .main-content table a:hover {
-  color: #555555 !important;
-}
-
-/* Make Research Question and Team sections bigger and centered */
-.main-content > p {
-  font-size: 1.4em !important;
-  text-align: center !important;
-  line-height: 1.6;
-}
-
-/* Make the labels (Research Question: and Team:) even bigger */
-.main-content > p strong {
-  font-size: 1.2em !important;
+  color: #555555 !important; /* slightly lighter on hover */
 }
