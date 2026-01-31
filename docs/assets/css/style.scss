@@ -7,7 +7,7 @@
 /* Custom background image – only on homepage, zoomed out */
 {% if page.title == "Home" %}
   .page-header {
-    background-image: url('/group-project-ds105a-2025-codingcats/Wisconsinscenery.jpg');
+    background-image: url('Wisconsinscenery.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
