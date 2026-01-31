@@ -1,100 +1,17 @@
----
----
-
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
-
-@import "{{ site.theme }}";
-
-/* Apply Roboto font to all text */
-body {
-  font-family: 'Roboto', sans-serif;
-}
-
-/* Custom background image */
-.page-header {
-  background-image: url('/group-project-ds105a-2025-codingcats/Wisconsinscenery.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-/* Dark gray text for header (over background image) */
-.page-header h1,
-.page-header .project-name,
-.page-header .project-tagline,
-.page-header .btn {
-  color: #333333 !important;
-  text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
-}
-
-/* Dark gray text for all main content */
-.main-content h1,
-.main-content h2,
-.main-content h3,
-.main-content p,
-.main-content strong {
-  color: #333333 !important;
-}
-
-/* Dark gray for navigation links */
-.main-content table a {
-  color: #333333 !important;
-}
-
-/* Dark gray for navigation on hover */
-.main-content table a:hover {
-  color: #555555 !important;
-}
-
-/* Homepage specific styles */
-.main-content > p:first-of-type {
-  font-size: 1.5em !important;
-  font-weight: bold;
-  text-align: center;
-  margin-bottom: 20px;
-}
-
-/* Make "This analysis examines..." paragraph smaller */
-.main-content > p:nth-of-type(2) {
-  font-size: 0.95em !important;
-  text-align: center;
-  line-height: 1.6;
-  margin-bottom: 30px;
-}
-
-/* Team section - make label bigger and bold */
-.main-content > p:nth-of-type(3) {
-  text-align: center;
-  margin-bottom: 10px;
-}
-
-.main-content > p:nth-of-type(3) strong {
-  font-size: 1.8em !important;
-  display: block;
-  margin-bottom: 15px;
-}
-
-/* Team member names - smaller text */
-.main-content > p:nth-of-type(4) {
-  font-size: 1.1em !important;
-  text-align: center;
-  color: #555555 !important;
-}
-
 /* Slider styles */
 .slider-container {
   position: relative;
-  max-width: 900px;
+  max-width: 750px;  /* Reduced from 900px */
   margin: 40px auto;
-  padding: 20px;
+  padding: 15px;  /* Reduced from 20px */
 }
 
 .slider-content {
   background: #f8f9fa;
-  padding: 40px;
+  padding: 30px;  /* Reduced from 40px */
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  min-height: 400px;
+  min-height: 350px;  /* Reduced from 400px */
 }
 
 .slide {
@@ -104,6 +21,31 @@ body {
 .slide.active {
   display: block;
   animation: fadeIn 0.5s;
+}
+
+/* Different background color for each slide */
+.slide:nth-child(1) {
+  background: #e3f2fd;  /* Light blue */
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.slide:nth-child(2) {
+  background: #f3e5f5;  /* Light purple */
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.slide:nth-child(3) {
+  background: #e8f5e9;  /* Light green */
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.slide:nth-child(4) {
+  background: #fff3e0;  /* Light orange */
+  padding: 30px;
+  border-radius: 8px;
 }
 
 @keyframes fadeIn {
