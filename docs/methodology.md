@@ -5,7 +5,7 @@ title: Our Data Science workflow
 
 <style>
 .page-header {
-  background-image: url('/group-project-ds105a-2025-codingcats/methodology2.jpg') !important;
+  background-image: url('/group-project-ds105a-2025-codingcats/methodology2.png') !important;
   background-size: cover !important;
   background-position: center !important;
   background-repeat: no-repeat !important;
