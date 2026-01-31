@@ -5,8 +5,6 @@ title: Rationale
 
 # Why Wisconsin?
 
-[Home](index.html) | [Rationale](rationale.html) | [Methodology](methodology.html) | [Findings](findings.html) | [About Us](aboutus.html) | [References](references.html)
-
 <div class="slider-container">
   <div class="slider-content">
     <div class="slide active">
@@ -72,3 +70,9 @@ function goToSlide(n) {
   showSlide(currentSlide);
 }
 </script>
+
+<div class="sticky-nav">
+
+| [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
+
+</div>
