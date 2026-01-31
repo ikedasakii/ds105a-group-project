@@ -109,29 +109,29 @@ body {
   text-decoration: none !important;
 }
 
-/* Slider styles - ACTUALLY WIDER VERSION */
+/* Slider styles - FULL WIDTH VERSION */
 .slider-container {
   position: relative;
-  max-width: 1800px !important;
-  width: 95% !important;
-  margin: 40px auto;
-  padding: 15px 60px;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 40px 0;
+  padding: 0;
   clear: both;
 }
 
 .slider-content {
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  min-height: 350px;
+  border-radius: 0;
+  box-shadow: none;
+  min-height: 400px;
   position: relative;
   width: 100%;
 }
 
 .slide {
   display: none;
-  padding: 50px 100px;
-  border-radius: 8px;
-  min-height: 350px;
+  padding: 60px 120px;
+  border-radius: 0;
+  min-height: 400px;
   width: 100%;
 }
 
@@ -158,12 +158,14 @@ body {
 
 .slide h2 {
   margin-top: 0;
-  font-size: 2em;
+  font-size: 1.6em;
+  margin-bottom: 25px;
 }
 
 .slide p {
-  font-size: 1.1em;
-  line-height: 1.8;
+  font-size: 0.95em;
+  line-height: 1.7;
+  margin-bottom: 15px;
 }
 
 @keyframes fadeIn {
@@ -176,11 +178,12 @@ body {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  width: calc(100% + 100px);
+  width: 100%;
   display: flex;
   justify-content: space-between;
   pointer-events: none;
-  left: -50px;
+  left: 0;
+  padding: 0 40px;
 }
 
 .slider-arrow {
@@ -203,14 +206,6 @@ body {
 .slider-arrow:hover {
   background: #004499;
   transform: scale(1.1);
-}
-
-.slider-arrow.prev {
-  margin-left: 0;
-}
-
-.slider-arrow.next {
-  margin-right: 0;
 }
 
 /* Dots navigation */
