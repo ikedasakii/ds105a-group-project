@@ -4,6 +4,17 @@ title: Our Data Science workflow
 ---
 
 <style>
+.page-header {
+  background-image: url('/group-project-ds105a-2025-codingcats/methodology2.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+</style>
+
+<div class="flowchart-container">
+
+<style>
 .flowchart-container {
   max-width: 1100px;
   margin: 50px auto;
