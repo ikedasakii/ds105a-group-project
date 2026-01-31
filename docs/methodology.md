@@ -5,6 +5,10 @@ title: Methodology
 
 # Methodology
 
-[Home](index.html) | [Rationale](rationale.html) | [Methodology](methodology.html) | [Findings](findings.html) | [About Us](aboutus.html) | [References](references.html)
-
 Your rationale content goes here...
+
+<div class="sticky-nav">
+
+| [Home](index.md) | [Rationale](rationale.md) | [Methodology](methodology.md) | [Main findings](mainfindings.md) | [About Us](aboutus.md) | [References](references.md) |
+
+</div>
