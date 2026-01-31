@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Methodology: Data Science workflow
+title: Methodology
 ---
 
 <style>
@@ -73,11 +73,6 @@ title: Methodology: Data Science workflow
   border-left: 5px solid #2196F3;
 }
 
-.box-store {
-  background: #e8f5e9;
-  border-left: 5px solid #4CAF50;
-}
-
 .box-prepare {
   background: #f3e5f5;
   border-left: 5px solid #9c27b0;
@@ -113,6 +108,7 @@ title: Methodology: Data Science workflow
   border-top: 2px solid #ddd;
   line-height: 1.6;
   text-align: left;
+  font-size: 0.9em;
 }
 
 .box-content.show {
@@ -138,17 +134,6 @@ title: Methodology: Data Science workflow
   margin: 10px 0;
 }
 
-.arrow-right {
-  font-size: 2.5em;
-  color: white;
-}
-
-.feedback-arrow {
-  position: absolute;
-  color: rgba(255,255,255,0.6);
-  font-size: 1.2em;
-}
-
 .click-hint {
   text-align: center;
   color: white;
@@ -168,10 +153,11 @@ li {
 }
 </style>
 
+# Methodology: Our Data Science Workflow
 
 <div class="flowchart-container">
   
-  <!-- START ROW -->
+  <!-- START -->
   <div class="flow-row">
     <div class="flowchart-box box-start">
       <div class="box-title">🎯 Research Question</div>
@@ -188,12 +174,10 @@ li {
       <div class="box-subtitle">Click to expand →</div>
       <div class="box-content">
         <strong>Original Research Question:</strong><br>
-        Analyze European Parliamentary election results (2019-2024)
+        Analyse European Parliamentary election results (2019-2024)
         <br><br>
         <strong>Why it failed:</strong><br>
-        ❌ IFES API insufficient data coverage<br>
-        ❌ Missing historical election results<br>
-        ❌ Limited country availability
+        API request returned 404 error, couldn't access data
       </div>
     </div>
   </div>
@@ -202,41 +186,31 @@ li {
 
   <!-- PIVOT TO BACKUP -->
   <div class="flow-row">
-    <div class="flowchart-box box-pivot">
+    <div class="flowchart-box box-pivot" onclick="toggleBox(this)">
       <div class="box-title">🔄 PIVOT TO PLAN B</div>
       <div class="box-subtitle">Wisconsin Inequality Analysis</div>
-    </div>
-  </div>
-
-  <div class="arrow-down">↓</div>
-
-  <!-- COLLECT DATA -->
-  <div class="flow-row">
-    <div class="flowchart-box box-collect" onclick="toggleBox(this)">
-      <div class="box-title">📊 COLLECT (NB01)</div>
-      <div class="box-subtitle">US Census Bureau APIs</div>
       <div class="box-content">
-        <strong>Data Sources:</strong>
-        <ul>
-          <li>American Community Survey (ACS) 5-Year Estimates</li>
-          <li>Geographic Boundaries API (county shapefiles)</li>
-          <li>County Business Patterns API</li>
-        </ul>
-        <strong>Variables:</strong> Gini coefficient, median income, education, unemployment, land area, business counts, employment by sector
+        <strong>New Research Question:</strong><br>
+        "Is urbanization associated with income inequality in Wisconsin counties?"
       </div>
     </div>
   </div>
 
   <div class="arrow-down">↓</div>
 
-  <!-- STORE FILES -->
+  <!-- COLLECT & STORE COMBINED -->
   <div class="flow-row">
-    <div class="flowchart-box box-store" onclick="toggleBox(this)">
-      <div class="box-title">💾 STORE</div>
-      <div class="box-subtitle">Raw data saved</div>
+    <div class="flowchart-box box-collect" onclick="toggleBox(this)">
+      <div class="box-title">📊 COLLECT & STORE (NB01)</div>
+      <div class="box-subtitle">US Census Bureau APIs</div>
       <div class="box-content">
-        <strong>Format:</strong> JSON files<br>
-        <strong>Output:</strong> Raw API responses saved for reproducibility and transformation
+        <strong>Data Sources:</strong>
+        <ul>
+          <li>American Community Survey (ACS) 5-Year Estimates</li>
+          <li>Geographic Boundaries API</li>
+          <li>County Business Patterns API</li>
+        </ul>
+        <strong>Output:</strong> Raw JSON files saved to repository
       </div>
     </div>
   </div>
@@ -247,16 +221,17 @@ li {
   <div class="flow-row">
     <div class="flowchart-box box-prepare" onclick="toggleBox(this)">
       <div class="box-title">🔧 PREPARE (NB02)</div>
-      <div class="box-subtitle">Transform & clean</div>
+      <div class="box-subtitle">Transform & clean data</div>
       <div class="box-content">
         <strong>Process:</strong>
         <ul>
           <li>Clean demographic variables (Gini, income, education, unemployment)</li>
-          <li>Convert geographic measurements (land area)</li>
-          <li>Aggregate business data (employees per business, manufacturing %)</li>
-          <li>Create normalized SQLite database with PRIMARY/FOREIGN keys</li>
+          <li>Process geographic data (land area conversions)</li>
+          <li>Aggregate business data (employees per business, manufacturing share)</li>
+          <li>Create normalized SQLite database with PRIMARY/FOREIGN key constraints</li>
+          <li>Comprehensive verification queries for data integrity</li>
         </ul>
-        <strong>Challenges:</strong> Missing data for small counties, inconsistent FIPS codes
+        <strong>Output:</strong> Clean SQLite database ready for analysis
       </div>
     </div>
   </div>
@@ -266,18 +241,18 @@ li {
   <!-- EXPLORE & ANALYZE -->
   <div class="flow-row">
     <div class="flowchart-box box-explore" onclick="toggleBox(this)">
-      <div class="box-title">📈 EXPLORE & ANALYZE (NB03)</div>
-      <div class="box-subtitle">OLS Regression + Visualizations</div>
+      <div class="box-title">📈 EXPLORE & ANALYSE (NB03)</div>
+      <div class="box-subtitle">Statistical analysis + visualisations</div>
       <div class="box-content">
         <strong>Method:</strong> Ordinary Least Squares (OLS) Regression<br>
         <strong>Model:</strong> Gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment) + β₄(education) + β₅(manufacturing) + ε
         <br><br>
-        <strong>Findings:</strong>
+        <strong>Key Findings:</strong>
         <ul>
-          <li>❌ No significant association: population density ↔ inequality (p > 0.05)</li>
-          <li>✅ Strong association: professional services ↔ inequality (p < 0.01)</li>
+          <li>❌ No significant association between population density and Gini coefficient (p > 0.05)</li>
+          <li>✅ Strong association between professional services employment and inequality (p < 0.01)</li>
         </ul>
-        <strong>Visualizations:</strong> Heatmaps, scatter plots, choropleth maps
+        <strong>Visualisations:</strong> Heatmaps, scatter plots, choropleth maps
       </div>
     </div>
   </div>
@@ -299,7 +274,7 @@ li {
 function toggleBox(element) {
   const content = element.querySelector('.box-content');
   
-  if (!content) return; // Skip boxes without expandable content
+  if (!content) return;
   
   const isExpanded = content.classList.contains('show');
   
