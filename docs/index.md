@@ -51,7 +51,7 @@ This analysis examines whether more densely populated (urban) counties exhibit h
 
 **Team: Coding Cats**
 
-🙀 Saki Ikeda 😼 Raquel Berry 😹 Riccardo Crocetta 😺
+**🙀 Saki Ikeda 😼 Raquel Berry 😹 Riccardo Crocetta 😺**
 
 <div class="sticky-nav">
   <table>
