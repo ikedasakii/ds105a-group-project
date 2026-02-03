@@ -282,3 +282,22 @@ body {
 .main-content ol {
   max-width: 100% !important;
 }
+
+/* Force profile photos to be perfect circles - ABOUT US PAGE */
+.member-photo {
+  width: 250px !important;
+  height: 250px !important;
+  min-width: 250px !important;
+  min-height: 250px !important;
+  max-width: 250px !important;
+  max-height: 250px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
+  flex-shrink: 0 !important;
+}
+
+.flip-card-back {
+  overflow: hidden !important;
+}
