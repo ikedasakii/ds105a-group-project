@@ -12,9 +12,24 @@ title: Why Wisconsin?
    }
    </style>
 
-## 1. Economic Diversity and Long-term Trends
+<style>
+body {
+  margin: 0;
+  padding: 0;
+}
+.section {
+  padding: 60px 100px;
+  font-size: 1.1em;
+}
+.section-1 { background: #ffd4b3; }
+.section-2 { background: #b8e6d5; }
+.section-3 { background: #f5d9f0; }
+.section-4 { background: #d4e5ff; }
+</style>
 
-<div style="background: #ffd4b3; padding: 60px 80px; border-radius: 15px; margin: 30px 0; font-size: 1.1em;">
+<div class="section section-1">
+
+## 1. Economic Diversity and Long-term Trends
 
 Wisconsin's economy has a great variety of activities belonging to several of the main economic sectors of the United States of America, including manufacturing, agriculture, retail, construction (University of Wisconsin Extension, 2019). The state supports multiple economic clusters including advanced manufacturing, food and beverage processing, and forest products (University of Wisconsin Extension, 2019).
 
@@ -24,9 +39,9 @@ Another important reason is our interest for Wisconsin as one of the key "rust b
 
 </div>
 
-## 2. Geographic Variation
+<div class="section section-2">
 
-<div style="background: #b8e6d5; padding: 60px 80px; border-radius: 15px; margin: 30px 0; font-size: 1.1em;">
+## 2. Geographic Variation
 
 Wisconsin encompasses 72 counties ranging from dense urban centers such as Milwaukee and Madison to rural agricultural regions, providing natural variation in population density and economic structure necessary for cross-sectional analysis.
 
@@ -34,22 +49,21 @@ Previous research has demonstrated that county-level analysis effectively captur
 
 </div>
 
-## 3. Data Availability
+<div class="section section-3">
 
-<div style="background: #f5d9f0; padding: 60px 80px; border-radius: 15px; margin: 30px 0; font-size: 1.1em;">
+## 3. Data Availability
 
 All 72 Wisconsin counties have complete data coverage across Census Bureau APIs (ACS, GEOINFO, CBP). Having complete county coverage is key for our regression analysis because, even though we are not confident in giving causal interpretations, it still allows our approximate linear relationship to discuss the whole state, and not have a key county missing, for example.
 
 </div>
 
-## 4. Policy Relevance
+<div class="section section-4">
 
-<div style="background: linear-gradient(135deg, #c2e9fb 0%, #a1c4fd 100%); padding: 40px; border-radius: 10px; margin: 20px 0;">
+## 4. Policy Relevance
 
 With 72 observations for each of the counties, Wisconsin provides sufficient statistical power for multivariate regression analysis while remaining computationally feasible. County-level analysis has been established as an appropriate scale for examining regional income inequality patterns, having strong data reliability whilst also balancing the level of geographic "specificity" (Sommeiller & Price, 2018, Thiede et al., 2020).
 
 </div>
-   
 
 <div class="sticky-nav">
   <table>
