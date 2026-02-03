@@ -40,6 +40,10 @@ title: Main findings
 - Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
 - z-statistics reported (not t-statistics) due to robust standard error estimation
 
+# Key findings 3: 
+
+[Scatter plot](main_findings_publication.png)
+
 <div class="sticky-nav">
   <table>
     <tr>
