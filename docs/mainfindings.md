@@ -45,13 +45,54 @@ title: Main findings
 
 ## Visualisation 3: Scatter plots comparing urbanisation and professional services 
 
-![Visualisation 1](main_findings_publication.png)
+<div class="visualization-container" style="position: relative; display: inline-block; width: 100%;">
+  <img src="main_findings_publication.png" alt="Visualization 3" style="width: 100%; height: auto;">
+  
+  <!-- Clickable comment marker -->
+  <div class="comment-marker" style="position: absolute; top: 85%; left: 5%; cursor: pointer; z-index: 10;">
+    <span class="marker-icon" style="display: inline-block; width: 35px; height: 35px; background: #0066cc; color: white; border-radius: 50%; text-align: center; line-height: 35px; font-size: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.3); border: 2px solid white;">ℹ️</span>
+  </div>
+  
+  <!-- Comment bubble (hidden by default) -->
+  <div class="comment-bubble" style="display: none; position: absolute; background: white; border: 2px solid #0066cc; border-radius: 10px; padding: 20px; max-width: 400px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); z-index: 100; bottom: 100px; left: 50px;">
+    <div class="bubble-close" style="position: absolute; top: 5px; right: 10px; font-size: 24px; cursor: pointer; color: #666; font-weight: bold;">×</div>
+    <p style="margin: 0; font-size: 14px; line-height: 1.6;"><strong style="color: #0066cc;">Note on Variable Transformation:</strong><br><br>
+    Population density exhibits substantial skew towards low values, with few highly dense counties. Applying a natural logarithm transformation was done for visualization purposes to reduce the influence of extreme outliers and improve the interpretability of scatterplots.<br><br>
+    The transformation compresses the scale while preserving the rank order of observations and the direction of relationships. And note that in our regression we instead used the untransformed pop_density, not logs, so levels, as is correct, are used in the regression, ensuring the regression represents population density units vs log density units.</p>
+  </div>
+</div>
+
+<script>
+(function() {
+  const marker = document.querySelector('.comment-marker');
+  const bubble = document.querySelector('.comment-bubble');
+  const closeBtn = document.querySelector('.bubble-close');
+  
+  if (marker && bubble && closeBtn) {
+    marker.addEventListener('click', function(e) {
+      e.stopPropagation();
+      bubble.style.display = bubble.style.display === 'none' ? 'block' : 'none';
+    });
+    
+    closeBtn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      bubble.style.display = 'none';
+    });
+    
+    document.addEventListener('click', function(e) {
+      if (!e.target.closest('.comment-marker') && !e.target.closest('.comment-bubble')) {
+        bubble.style.display = 'none';
+      }
+    });
+  }
+})();
+</script>
 
 
 -----
 
 
-## Our key findings:**
+## Our key findings:
 
 Using OLS regression with heteroscedasticity-robust standard errors (HC1), we obtain linear parameter estimates of the relationships between the Gini coefficient and the various regressors across Wisconsin's 72 counties. Our model has an R² = 0.429 but the adjusted R² = 0.313, i.e. after accounting for the fact that R² increases mathematically with the amount of regressors included, our model explains 31.3% of variation in Gini coefficients across Wisconsin counties.
 
