@@ -18,7 +18,6 @@ Essentially, nearly a third of county-level inequality (Gini coefficient) variat
         <li><strong>Typical urban county</strong> (75th percentile density): 139.5 people per square mile</li>
         <li><strong>Density difference</strong>: 110.9 people per square mile Moving from a rural to urban county is associated with a <strong>0.001 increase in the Gini coefficient</strong>, representing approximately a <strong>0.2% increase in inequality</strong> relative to the mean Gini of 0.423. Note that Wisconsin's county-level Gini range of 0.09 (from 0.39 to 0.48) so the "urbanization effect" accounts for 1.1% of the total Gini range.</li>
       </ul>
-      <p>The scatter plot A in Visualization 1 below indicates that this relationship seems to be nearly insignificant in practical terms. At the very least there is substantial noise in the relationship. As explained in Section 1, the economic theory argues that Urbanization is associated with inequality mainly through the concentration of high-wage professional jobs, attraction of high-skilled workers and the development of low-wage service sectors to serve urban professionals (Glaeser et al., 2009). Therefore it is expected that, after controlling for the composition of employment for each main sector in each county, the relationship between population density and Gini coefficient is weak, with a 0.00000864 parameter coefficient.</p>
     </div>
     
     <div class="slide">
@@ -97,14 +96,15 @@ function goToSlide(n) {
 [*Read full analysis here*](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/blob/main/PLAN%20B%3A%20NB03-Data-Analysis-and-Visualisation%20Final.ipynb)
 
 
+--------
+
+
 ## OLS regression output heteroskedastic-robust standard errors (HC1) 
 
 **Method**: OLS with heteroscedasticity-robust standard errors (HC1) | **n** = 72 Wisconsin counties | **Date**: 02 Feb 2026
 
 **Model Fit**: R² = 0.429 | Adj. R² = 0.313 | F-statistic = 12.01 (p < 0.001) | Log-Likelihood = 198.98 | AIC = -372.0 | BIC = -342.4
 
-
----
 
 | Variable | Coefficient (β) | Robust Std Error | z-statistic | p-value | [0.025 | 0.975] | Significance |
 |----------|----------------:|-----------------:|------------:|--------:|-------:|-------:|:------------:|
@@ -124,8 +124,6 @@ function goToSlide(n) {
 
 *Significance levels: * p < 0.05, ** p < 0.01, *** p < 0.001*
 
----
-
 **Notes**: 
 - Standard errors are heteroscedasticity-robust (HC1) using White's method
 - Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
@@ -138,7 +136,7 @@ function goToSlide(n) {
 ---
 
 
-![Visualisation 3](main_findings_publication.png)
+![Visualisation 3](figures/main_findings_publication.png)
 
 <div class="sticky-nav">
   <table>
