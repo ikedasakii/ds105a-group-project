@@ -12,7 +12,7 @@ title: Why Wisconsin?
    }
    </style>
 
-<div style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); padding: 40px; border-radius: 10px; margin: 20px 0;">
+<div style="background: #ffd4b3; padding: 60px 80px; border-radius: 15px; margin: 30px 0; font-size: 1.1em;">
 
 ## 1. Economic Diversity and Long-term Trends
 
@@ -24,7 +24,7 @@ Another important reason is our interest for Wisconsin as one of the key "rust b
 
 </div>
 
-<div style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); padding: 40px; border-radius: 10px; margin: 20px 0;">
+<div style="background: #b8e6d5; padding: 60px 80px; border-radius: 15px; margin: 30px 0; font-size: 1.1em;">
 
 ## 2. Geographic Variation
 
@@ -34,7 +34,7 @@ Previous research has demonstrated that county-level analysis effectively captur
 
 </div>
 
-<div style="background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%); padding: 40px; border-radius: 10px; margin: 20px 0;">
+<div style="background: #f5d9f0; padding: 60px 80px; border-radius: 15px; margin: 30px 0; font-size: 1.1em;">
 
 ## 3. Data Availability
 
