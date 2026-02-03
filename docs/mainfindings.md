@@ -3,9 +3,9 @@ layout: default
 title: Main findings
 ---
 
-# Population density heatmap across Wisconsin counties
+# Key findings 1
 
-![Wisconsin County Population Density Heatmap](wisconsin_choropleth_with_numbers.png)
+![Wisconsin County Population Density and Gini Coefficient Heatmap](docs/wisconsin_density_gini_sidebyside.png)
 
 ## OLS Regression Results with Robust Standard Errors (HC1)
 
