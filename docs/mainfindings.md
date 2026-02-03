@@ -33,7 +33,7 @@ title: Main findings
 | Accommodation/Food Services (%) | 5.30×10⁻⁵ | 0.000 | 0.48 | 0.629 | -0.000 | 0.000 | |
 | Avg Employees per Business | 0.0004 | 0.001 | 0.69 | 0.490 | -0.001 | 0.001 | |
 
-*Significance levels: * p < 0.05, ** p < 0.01, *** p < 0.001*
+*Significance levels: p < 0.05,  ** p < 0.01,  *** p < 0.001
 
 **Notes**: 
 - Standard errors are heteroscedasticity-robust (HC1) using White's method
