@@ -3,11 +3,11 @@ layout: default
 title: Main findings
 ---
 
-# Population density heatmap across Wisconsin counties
+# Key findings 1
 
-![Wisconsin County Population Density Heatmap](wisconsin_choropleth_with_numbers.png)
+![Wisconsin County Population Density and Gini Coefficient Heatmap](wisconsin_density_gini_sidebyside.png)
 
-## OLS Regression Results with Robust Standard Errors (HC1)
+# Key findings 2: OLS Regression Results with Robust Standard Errors (HC1)
 
 **Method**: OLS with heteroscedasticity-robust standard errors (HC1) | **n** = 72 Wisconsin counties | **Date**: 02 Feb 2026
 
