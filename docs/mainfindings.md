@@ -41,10 +41,17 @@ title: Main findings
 - z-statistics reported (not t-statistics) due to robust standard error estimation
 
 
+--------
+
+## Visualisation 3: Scatter plots comparing urbanisation and professional services 
+
+![Visualisation 1](main_findings_publication.png)
+
+
 -----
 
 
-**Our key findings:**
+## Our key findings:**
 
 Using OLS regression with heteroscedasticity-robust standard errors (HC1), we obtain linear parameter estimates of the relationships between the Gini coefficient and the various regressors across Wisconsin's 72 counties. Our model has an R² = 0.429 but the adjusted R² = 0.313, i.e. after accounting for the fact that R² increases mathematically with the amount of regressors included, our model explains 31.3% of variation in Gini coefficients across Wisconsin counties.
 
@@ -136,12 +143,6 @@ function goToSlide(n) {
 
 [*Read full analysis here*](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/blob/main/PLAN%20B%3A%20NB03-Data-Analysis-and-Visualisation%20Final.ipynb)
 
-
---------
-
-## Visualisation 3: Scatter plots comparing urbanisation and professional services 
-
-![Visualisation 1](main_findings_publication.png)
 
 
 <div class="sticky-nav">
