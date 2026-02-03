@@ -12,23 +12,6 @@ title: Why Wisconsin?
    }
    </style>
 
-<style>
-body {
-  margin: 0;
-  padding: 0;
-}
-.section {
-  padding: 60px 100px;
-  font-size: 1.1em;
-}
-.section-1 { background: #ffd4b3; }
-.section-2 { background: #b8e6d5; }
-.section-3 { background: #f5d9f0; }
-.section-4 { background: #d4e5ff; }
-</style>
-
-<div class="section section-1">
-
 ## 1. Economic Diversity and Long-term Trends
 
 Wisconsin's economy has a great variety of activities belonging to several of the main economic sectors of the United States of America, including manufacturing, agriculture, retail, construction (University of Wisconsin Extension, 2019). The state supports multiple economic clusters including advanced manufacturing, food and beverage processing, and forest products (University of Wisconsin Extension, 2019).
@@ -37,9 +20,6 @@ Recent economic impact studies confirm that Wisconsin agriculture contributed $1
 
 Another important reason is our interest for Wisconsin as one of the key "rust belt" states which underwent a drastic economic transformation from the 1980s onwards (Alder et al., 2018). After a push to liberalize trade, the state lost a substantial portion of its manufacturing base to international competitive pressures whilst inequality steadily increased since then, not dissimilar to the rest of the USA (Thiede et al., 2020).
 
-</div>
-
-<div class="section section-2">
 
 ## 2. Geographic Variation
 
@@ -47,17 +27,11 @@ Wisconsin encompasses 72 counties ranging from dense urban centers such as Milwa
 
 Previous research has demonstrated that county-level analysis effectively captures regional economic disparities and their relationship to inequality (Park & Shin, 2024). Additionally, whilst population density across countries or US states is moderately reliable proxy for urbanization, when it is analysed at the county level, its accuracy as a measure of urbanization strengthens substantially (Thiede et al., 2020).
 
-</div>
-
-<div class="section section-3">
 
 ## 3. Data Availability
 
 All 72 Wisconsin counties have complete data coverage across Census Bureau APIs (ACS, GEOINFO, CBP). Having complete county coverage is key for our regression analysis because, even though we are not confident in giving causal interpretations, it still allows our approximate linear relationship to discuss the whole state, and not have a key county missing, for example.
 
-</div>
-
-<div class="section section-4">
 
 ## 4. Policy Relevance
 
