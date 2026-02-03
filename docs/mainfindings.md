@@ -3,29 +3,30 @@ layout: default
 title: Main findings
 ---
 
+# Our key findings
 
 <div class="slider-container">
   <div class="slider-content">
     <div class="slide active">
-      <h2>Key Finding 1: No Practically Significant Association between Population Density and Gini Coefficient</h2>
+      <h2> 1: No practically significant association between population density and Gini coefficient</h2>
       <p>Population density is statistically significant (β = 8.87e-06, p = 0.002) but practically negligible—moving from a typical rural to urban county increases the Gini coefficient by only 0.001 (0.2% of the mean).</p>
       <p>This "urbanization effect" accounts for just 1.1% of Wisconsin's total Gini range, with substantial noise in the relationship as shown in Visualization 1 below.</p>
     </div>
     
     <div class="slide">
-      <h2>Key Finding 2: Professional Services Employment Strongly Associated with Inequality</h2>
+      <h2> 2: Professional services employment strongly associated with inequality</h2>
       <p>Professional services employment is the strongest predictor in our model (β = 0.0011, p < 0.001). A 1 percentage point increase in professional services employment is associated with a 0.0011 increase in Gini coefficient, representing 1.22% of Wisconsin's total Gini range.</p>
       <p>A 10 percentage point difference accounts for 12.2% of the total range, with visually less noise than the population density relationship.</p>
     </div>
     
     <div class="slide">
-      <h2>Key Finding 3: Retail Employment Shows Modest Positive Association with Inequality</h2>
+      <h2> 3: Retail employment shows modest positive association with inequality</h2>
       <p>Retail trade employment is positively associated with inequality at the 5% significance level (β = 0.0003, p = 0.021), though this effect is roughly one-quarter the magnitude of professional services (β = 0.0011) and not practically significant.</p>
       <p>A 1 percentage point increase in retail employment share represents only 0.33% of Wisconsin's total Gini range, suggesting retail employment is not a primary driver of county-level inequality patterns.</p>
     </div>
     
     <div class="slide">
-      <h2>Key Finding 4: Other Regressors Show No Robust Statistically Significant Effect</h2>
+      <h2> 4: Other regressors show no robust statistically significant effect</h2>
       <p>Several variables including median income, unemployment rate, manufacturing, and agriculture showed no robust significant effects on inequality when using heteroscedasticity-corrected standard errors.</p>
       <p>These null results help rule out alternative explanations and focus attention on professional services employment as the primary predictor. Importantly, our cross-sectional observational design establishes associations rather than causal effects—establishing causality would require panel data or instrumental variables beyond the scope of this analysis.</p>
     </div>
