@@ -50,4 +50,3 @@ With 72 observations for each of the counties, Wisconsin provides sufficient sta
       <td><a href="/group-project-ds105a-2025-codingcats/references.html">References</a></td>
     </tr>
   </table>
-</div>
