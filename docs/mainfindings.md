@@ -136,7 +136,7 @@ function goToSlide(n) {
 ---
 
 
-![Visualisation 3](figures/main_findings_publication.png)
+![Visualisation 3](main_findings_publication.png)
 
 <div class="sticky-nav">
   <table>
