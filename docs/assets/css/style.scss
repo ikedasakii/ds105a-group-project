@@ -10,11 +10,11 @@ body {
   margin: 0;
 }
 
-/* MAKE EVERYTHING WIDER */
+/* MAKE EVERYTHING WIDER - SLIGHTLY NARROWER */
 .main-content {
-  max-width: 95% !important;
+  max-width: 90% !important;
   margin: 0 auto !important;
-  padding: 2rem 2.5% !important;
+  padding: 2rem 5% !important;
 }
 
 .main-content img {
@@ -124,7 +124,7 @@ body {
   text-decoration: none !important;
 }
 
-/* Slider styles - MAXIMUM WIDTH VERSION */
+/* Slider styles - SLIGHTLY NARROWER */
 .slider-container {
   position: relative;
   width: 100vw !important;
@@ -147,7 +147,7 @@ body {
 
 .slide {
   display: none;
-  padding: 60px 6% !important;
+  padding: 60px 10% !important;
   border-radius: 0;
   min-height: 400px;
   width: 100%;
@@ -208,7 +208,7 @@ body {
   justify-content: space-between;
   pointer-events: none;
   left: 0;
-  padding: 0 2%;
+  padding: 0 5%;
 }
 
 .slider-arrow {
