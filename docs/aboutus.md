@@ -100,8 +100,14 @@ title: Who we are?
   height: 250px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center;
   border: 5px solid #7986cb;
   margin-bottom: 20px;
+  flex-shrink: 0;
+}
+
+.card-saki .member-photo {
+  border-color: #7986cb;
 }
 
 .card-raquel .member-photo {
@@ -139,6 +145,7 @@ title: Who we are?
   color: #666;
   margin-top: 10px;
   line-height: 1.6;
+  text-align: center;
 }
 
 h1 {
@@ -193,7 +200,7 @@ h1 {
       <div class="flip-card-back">
         <img src="Ric-profile.jpg" alt="Riccardo Crocetta" class="member-photo">
         <div class="back-name">Riccardo Crocetta</div>
-        <div class="back-info">Contribution: Explanatory Data Analysis and Visualisations</div>
+        <div class="back-info">Contribution: NB03<br>Explanatory Data Analysis and Visualisations</div>
       </div>
     </div>
   </div>
