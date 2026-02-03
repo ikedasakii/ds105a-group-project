@@ -176,7 +176,7 @@ h1 {
       <div class="flip-card-back">
         <img src="Raquel-profile.jpg" alt="Raquel Berry" class="member-photo">
         <div class="back-name">Raquel Berry</div>
-        <div class="back-info">Contribution: NB02<br>Data Processing and Website Creation</div>
+        <div class="back-info">Contribution: NB02<br>Data Processing, Visualisations, and README</div>
       </div>
     </div>
   </div>
@@ -193,7 +193,7 @@ h1 {
       <div class="flip-card-back">
         <img src="Ric-profile.jpg" alt="Riccardo Crocetta" class="member-photo">
         <div class="back-name">Riccardo Crocetta</div>
-        <div class="back-info">Contribution: NB03</div>
+        <div class="back-info">Contribution: Explanatory Data Analysis and Visualisations</div>
       </div>
     </div>
   </div>
