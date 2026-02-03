@@ -7,7 +7,7 @@ title: Main findings
 
 ![Wisconsin County Population Density and Gini Coefficient Heatmap](docs/wisconsin_density_gini_sidebyside.png)
 
-## OLS Regression Results with Robust Standard Errors (HC1)
+# Key findings 2: OLS Regression Results with Robust Standard Errors (HC1)
 
 **Method**: OLS with heteroscedasticity-robust standard errors (HC1) | **n** = 72 Wisconsin counties | **Date**: 02 Feb 2026
 
