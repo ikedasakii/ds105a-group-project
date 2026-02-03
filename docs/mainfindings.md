@@ -3,7 +3,40 @@ layout: default
 title: Main findings
 ---
 
-# Our key findings
+<style>
+/* Add spacing between major sections */
+.main-content > h1:first-of-type {
+  margin-bottom: 60px;
+}
+
+.slider-container {
+  margin-bottom: 80px;
+}
+
+.main-content > p {
+  margin: 60px 0;
+}
+
+.main-content > h2 {
+  margin-top: 80px;
+  margin-bottom: 40px;
+}
+
+.main-content > hr {
+  margin: 60px 0;
+}
+
+.main-content > table {
+  margin: 60px 0;
+}
+
+.main-content > p > img {
+  margin: 80px 0;
+  display: block;
+}
+</style>
+
+# Our key findings:
 
 <div class="slider-container">
   <div class="slider-content">
@@ -45,39 +78,9 @@ title: Main findings
   </div>
 </div>
 
-<script>
-let currentSlide = 0;
-const slides = document.querySelectorAll('.slide');
-const dots = document.querySelectorAll('.slider-dot');
-
-function showSlide(n) {
-  slides.forEach(slide => slide.classList.remove('active'));
-  dots.forEach(dot => dot.classList.remove('active'));
-  
-  if (n >= slides.length) currentSlide = 0;
-  if (n < 0) currentSlide = slides.length - 1;
-  
-  slides[currentSlide].classList.add('active');
-  dots[currentSlide].classList.add('active');
-}
-
-function changeSlide(direction) {
-  currentSlide += direction;
-  showSlide(currentSlide);
-}
-
-function goToSlide(n) {
-  currentSlide = n;
-  showSlide(currentSlide);
-}
-</script>
-
-
 [*Read full analysis here*](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/blob/main/PLAN%20B%3A%20NB03-Data-Analysis-and-Visualisation%20Final.ipynb)
 
-
-
-
+<br><br>
 
 ## OLS regression output heteroskedastic-robust standard errors (HC1) 
 
@@ -85,6 +88,7 @@ function goToSlide(n) {
 
 **Model Fit**: R² = 0.429 | Adj. R² = 0.313 | F-statistic = 12.01 (p < 0.001) | Log-Likelihood = 198.98 | AIC = -372.0 | BIC = -342.4
 
+<br>
 
 ---
 
@@ -113,16 +117,19 @@ function goToSlide(n) {
 - Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
 - z-statistics reported (not t-statistics) due to robust standard error estimation
 
----
-
+<br><br>
 
 ![Visualisation 1](wisconsin_density_gini_sidebyside.png)
 
+<br><br>
 
 ---
 
+<br><br>
 
 ![Visualisation 3](main_findings_publication.png)
+
+<br><br>
 
 <div class="sticky-nav">
   <table>
