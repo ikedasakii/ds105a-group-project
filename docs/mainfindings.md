@@ -2,34 +2,51 @@
 layout: default
 title: Main findings
 ---
+## OLS Regression Results with Robust Standard Errors (HC1)
 
-## OLS Regression Results
+**Method**: OLS with heteroscedasticity-robust standard errors (HC1) | **n** = 72 Wisconsin counties | **Date**: 02 Feb 2026
 
-**Model**: OLS with standard errors | **n** = 72 | **Adj. R²** = 0.313 | **F-statistic** = 3.69 (p < 0.001)
+**Model Fit**: R² = 0.429 | Adj. R² = 0.313 | F-statistic = 12.01 (p < 0.001) | Log-Likelihood = 198.98 | AIC = -372.0 | BIC = -342.4
 
 ---
 
-| Variable | Coefficient (β) | Std Error | t-statistic | p-value | 95% CI | |
-|----------|----------------:|----------:|------------:|--------:|--------|:---:|
-| **Intercept** | 0.4100 | 0.026 | 15.92 | < 0.001 | [0.358, 0.461] | *** |
-| Population Density | 8.64×10⁻⁶ | 5.13×10⁻⁶ | 1.68 | 0.098 | [-1.63×10⁻⁶, 1.89×10⁻⁵] | |
-| Median Income | -6.17×10⁻⁷ | 2.88×10⁻⁷ | -2.14 | 0.037 | [-1.19×10⁻⁶, -3.95×10⁻⁸] | * |
-| Unemployment Rate | 0.0033 | 0.002 | 1.44 | 0.156 | [-0.001, 0.008] | |
-| Agriculture Employment (%) | 0.0003 | 0.001 | 0.34 | 0.737 | [-0.002, 0.002] | |
-| Construction Employment (%) | 0.0002 | 0.000 | 0.80 | 0.430 | [-0.000, 0.001] | |
-| Manufacturing Employment (%) | -4.56×10⁻⁵ | 6.49×10⁻⁵ | -0.70 | 0.485 | [-0.000, 8.43×10⁻⁵] | |
-| Retail Employment (%) | 0.0003 | 0.000 | 2.24 | 0.029 | [3.22×10⁻⁵, 0.001] | * |
-| Finance Employment (%) | 9.55×10⁻⁵ | 0.000 | 0.50 | 0.622 | [-0.000, 0.000] | |
-| Professional Services (%) | 0.0011 | 0.000 | 3.25 | 0.002 | [0.000, 0.002] | ** |
-| Healthcare Employment (%) | -5.26×10⁻⁶ | 9.95×10⁻⁵ | -0.05 | 0.958 | [-0.000, 0.000] | |
-| Accommodation/Food (%) | 5.30×10⁻⁵ | 0.000 | 0.45 | 0.652 | [-0.000, 0.000] | |
-| Avg Employees per Business | 0.0004 | 0.001 | 0.72 | 0.477 | [-0.001, 0.001] | |
+| Variable | Coefficient (β) | Robust Std Error | z-statistic | p-value | [0.025 | 0.975] | Significance |
+|----------|----------------:|-----------------:|------------:|--------:|-------:|-------:|:------------:|
+| **Intercept** | **0.4100** | 0.023 | 17.92 | **< 0.001** | 0.365 | 0.455 | *** |
+| Population Density | 8.64×10⁻⁶ | 2.79×10⁻⁶ | 3.10 | 0.002 | 3.17×10⁻⁶ | 1.41×10⁻⁵ | ** |
+| Median Income | -6.17×10⁻⁷ | 3.55×10⁻⁷ | -1.74 | 0.083 | -1.31×10⁻⁶ | 7.97×10⁻⁸ | |
+| Unemployment Rate | 0.0033 | 0.002 | 1.58 | 0.114 | -0.001 | 0.007 | |
+| Agriculture Employment (%) | 0.0003 | 0.001 | 0.54 | 0.587 | -0.001 | 0.002 | |
+| Construction Employment (%) | 0.0002 | 0.000 | 0.80 | 0.423 | -0.000 | 0.001 | |
+| Manufacturing Employment (%) | -4.56×10⁻⁵ | 5.86×10⁻⁵ | -0.78 | 0.436 | -0.000 | 6.93×10⁻⁵ | |
+| Retail Employment (%) | 0.0003 | 0.000 | 2.31 | 0.021 | 4.57×10⁻⁵ | 0.001 | * |
+| Finance Employment (%) | 9.55×10⁻⁵ | 0.000 | 0.62 | 0.537 | -0.000 | 0.000 | |
+| **Professional Services (%)** | **0.0011** | 0.000 | 3.77 | **< 0.001** | 0.001 | 0.002 | *** |
+| Healthcare Employment (%) | -5.26×10⁻⁶ | 0.000 | -0.05 | 0.963 | -0.000 | 0.000 | |
+| Accommodation/Food Services (%) | 5.30×10⁻⁵ | 0.000 | 0.48 | 0.629 | -0.000 | 0.000 | |
+| Avg Employees per Business | 0.0004 | 0.001 | 0.69 | 0.490 | -0.001 | 0.001 | |
 
 *Significance levels: * p < 0.05, ** p < 0.01, *** p < 0.001*
 
 ---
 
-**Diagnostics**: Durbin-Watson = 1.781 | Condition No. = 9.02×10⁵ | Jarque-Bera = 10.48 (p = 0.005)
+### Model Diagnostics
+
+| Statistic | Value | Interpretation |
+|-----------|------:|----------------|
+| **Omnibus** | 10.54 (p = 0.005) | Residuals show non-normality |
+| **Durbin-Watson** | 1.781 | No serious autocorrelation |
+| **Jarque-Bera** | 10.48 (p = 0.005) | Residuals non-normal (slight positive skew) |
+| **Skewness** | 0.840 | Mild positive skew |
+| **Kurtosis** | 3.819 | Near normal |
+| **Condition Number** | 9.02×10⁵ | Strong multicollinearity warning |
+
+---
+
+**Notes**: 
+- Standard errors are heteroscedasticity-robust (HC1) using White's method
+- Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
+- z-statistics reported (not t-statistics) due to robust standard error estimation
 
 <div class="sticky-nav">
   <table>
