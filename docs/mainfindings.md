@@ -35,19 +35,6 @@ title: Main findings
 
 ---
 
-### Model Diagnostics
-
-| Statistic | Value | Interpretation |
-|-----------|------:|----------------|
-| **Omnibus** | 10.54 (p = 0.005) | Residuals show non-normality |
-| **Durbin-Watson** | 1.781 | No serious autocorrelation |
-| **Jarque-Bera** | 10.48 (p = 0.005) | Residuals non-normal (slight positive skew) |
-| **Skewness** | 0.840 | Mild positive skew |
-| **Kurtosis** | 3.819 | Near normal |
-| **Condition Number** | 9.02×10⁵ | Strong multicollinearity warning |
-
----
-
 **Notes**: 
 - Standard errors are heteroscedasticity-robust (HC1) using White's method
 - Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
