@@ -1,0 +1,127 @@
+{
+  "research_question": "Is urbanization associated with income inequality in Wisconsin counties?",
+  "answer_summary": "Yes - urbanization predicts higher inequality even after controlling for economic structure",
+  "dataset": {
+    "n_counties": 72,
+    "data_year": 2022,
+    "source": "US Census Bureau ACS 5-year estimates",
+    "geographic_scope": "All 72 Wisconsin counties"
+  },
+  "exploratory_findings": {
+    "urban_rural_gap": {
+      "rural_mean_gini": 0.4225222222222222,
+      "urban_mean_gini": 0.42430833333333334,
+      "absolute_difference": 0.001786111111111155,
+      "percent_difference": 0.4227259578720499,
+      "interpretation": "Urban counties have 0.4% higher inequality in raw comparison"
+    },
+    "structural_differences": {
+      "professional_services": {
+        "rural_mean": 9.321427056858278,
+        "urban_mean": 14.993092812437267,
+        "percent_diff": 60.84546626802209,
+        "interpretation": "Urban counties have 61% more professional services employment"
+      },
+      "agriculture": {
+        "rural_mean": 2.1923970631450604,
+        "urban_mean": 0.6311018536667506,
+        "percent_diff": -71.21407137987059,
+        "interpretation": "Urban counties have 71% less agricultural employment"
+      },
+      "median_income": {
+        "rural_mean": 62925.583333333336,
+        "urban_mean": 74685.58333333333,
+        "percent_diff": 18.688742125288194,
+        "interpretation": "Urban counties have 19% higher median income"
+      }
+    }
+  },
+  "regression_results": {
+    "main_finding": {
+      "variable": "Population Density (Urbanization)",
+      "coefficient": 8.63992499584489e-06,
+      "p_value": 0.001961101766112969,
+      "significance_level": "p = 0.002",
+      "interpretation": "Higher population density predicts higher inequality after controlling for income, employment, and 9 industry sectors"
+    },
+    "model_quality": {
+      "r_squared": 0.42902455486514013,
+      "adjusted_r_squared": 0.3128939558546602,
+      "n_predictors": 12,
+      "n_significant": 3,
+      "robust_standard_errors": true,
+      "method": "OLS with HC1 heteroscedasticity-robust standard errors"
+    },
+    "all_significant_predictors": [
+      {
+        "variable": "pct_professional",
+        "coefficient": 0.0010942203434563522,
+        "p_value": 0.00016396329470023843,
+        "direction": "increases",
+        "interpretation": "Increases inequality"
+      },
+      {
+        "variable": "pop_density",
+        "coefficient": 8.63992499584489e-06,
+        "p_value": 0.001961101766112969,
+        "direction": "increases",
+        "interpretation": "Increases inequality"
+      },
+      {
+        "variable": "pct_retail",
+        "coefficient": 0.00030033617311715386,
+        "p_value": 0.020775600998414682,
+        "direction": "increases",
+        "interpretation": "Increases inequality"
+      }
+    ]
+  },
+  "key_insight": {
+    "finding": "Urbanization effect operates through economic channels",
+    "explanation": "Raw urban-rural inequality gap is modest (3.2%), but urban counties have fundamentally different economic structures (61% more professional services, 71% less agriculture). Regression reveals urbanization still predicts inequality even after accounting for these structural differences.",
+    "implication": "Policy interventions in urban areas need to address both economic structure AND within-sector inequality. Simply diversifying the economy may not reduce inequality if urban economic structures inherently produce unequal outcomes."
+  },
+  "visualizations": {
+    "categorical_comparison": {
+      "file": "figures/urban_category_inequality.png",
+      "type": "bar chart with confidence intervals",
+      "description": "Shows rural vs suburban vs urban inequality with individual county variation"
+    },
+    "coefficient_plot": {
+      "file": "figures/coefficient_plot.png",
+      "type": "regression coefficient plot",
+      "description": "Shows all 12 predictors with 95% confidence intervals and significance"
+    },
+    "correlation_heatmap": {
+      "file": "figures/correlation_heatmap_complete.png",
+      "type": "correlation matrix",
+      "description": "Shows relationships among all 14 variables"
+    }
+  },
+  "methodology": {
+    "dependent_variable": "Gini coefficient (income inequality)",
+    "main_independent_variable": "Population density (people per square mile)",
+    "control_variables": [
+      "Median household income",
+      "Unemployment rate",
+      "Average employees per business",
+      "Agriculture employment %",
+      "Construction employment %",
+      "Manufacturing employment %",
+      "Retail employment %",
+      "Finance employment %",
+      "Professional services %",
+      "Healthcare employment %",
+      "Accommodation employment %"
+    ],
+    "estimation_method": "OLS regression with HC1 robust standard errors",
+    "sample_size": 72
+  },
+  "metadata": {
+    "analysis_date": "2025-01-31",
+    "notebook": "NB03_Exploratory_Analysis.ipynb",
+    "team": "codingcats",
+    "course": "LSE DS105A",
+    "authors": "Raquel and team"
+  }
+}
