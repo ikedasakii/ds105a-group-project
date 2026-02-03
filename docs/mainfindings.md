@@ -3,11 +3,7 @@ layout: default
 title: Main findings
 ---
 
-# Key findings 1
-
-![Wisconsin County Population Density and Gini Coefficient Heatmap](wisconsin_density_gini_sidebyside.png)
-
-# Key findings 2: OLS Regression Results with Robust Standard Errors (HC1)
+![Visualisation 1](wisconsin_density_gini_sidebyside.png)
 
 **Method**: OLS with heteroscedasticity-robust standard errors (HC1) | **n** = 72 Wisconsin counties | **Date**: 02 Feb 2026
 
@@ -40,9 +36,23 @@ title: Main findings
 - Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
 - z-statistics reported (not t-statistics) due to robust standard error estimation
 
-# Key findings 3: 
 
-![Scatter plot](main_findings_publication.png)
+## Key Findings 1: No Practically Significant Association between pop_density and Gini coefficient
+
+Population density is statistically significant (β = 8.87e-06, p = 0.002) but practically negligible—moving from a typical rural to urban county increases the Gini coefficient by only 0.001 (0.2% of the mean). This "urbanization effect" accounts for just 1.1% of Wisconsin's total Gini range, with substantial noise in the relationship as shown in Visualization 1 below.
+
+[*Read full analysis here*](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/blob/main/PLAN%20B%3A%20NB03-Data-Analysis-and-Visualisation%20Final.ipynb)
+
+## Key Findings 2: Professional Services Employment Strongly Associated with Inequality
+
+Professional services employment is the strongest predictor in our model (β = 0.0011, p < 0.001). A 1 percentage point increase in professional services employment is associated with a 0.0011 increase in Gini coefficient, representing 1.22% of Wisconsin's total Gini range. A 10 percentage point difference accounts for 12.2% of the total range, with visually less noise than the population density relationship.
+
+[*Read full analysis here*](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/blob/main/PLAN%20B%3A%20NB03-Data-Analysis-and-Visualisation%20Final.ipynb)
+
+
+
+
+![Visualisation 3](main_findings_publication.png)
 
 <div class="sticky-nav">
   <table>
