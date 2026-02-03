@@ -4,40 +4,50 @@ title: Main findings
 ---
 
 <style>
-/* Add spacing between major sections */
-.main-content > h1:first-of-type {
-  margin-bottom: 60px;
+/* Section styling for clear visual separation */
+.findings-section {
+  background: #f8f9fa;
+  padding: 40px;
+  margin: 40px 0;
+  border-radius: 10px;
+  border-left: 5px solid #0066cc;
 }
 
-.slider-container {
-  margin-bottom: 80px;
+.regression-section {
+  background: #fff9e6;
+  padding: 40px;
+  margin: 40px 0;
+  border-radius: 10px;
+  border-left: 5px solid #f39c12;
 }
 
-.main-content > p {
-  margin: 60px 0;
+.visualization-section {
+  background: #e8f4f8;
+  padding: 40px;
+  margin: 40px 0;
+  border-radius: 10px;
+  border-left: 5px solid #6BB8B7;
 }
 
-.main-content > h2 {
-  margin-top: 80px;
-  margin-bottom: 40px;
+.section-divider {
+  border: none;
+  height: 3px;
+  background: linear-gradient(to right, #0066cc, transparent);
+  margin: 50px 0;
 }
 
-.main-content > hr {
-  margin: 60px 0;
-}
-
-.main-content > table {
-  margin: 60px 0;
-}
-
-.main-content > p > img {
-  margin: 80px 0;
-  display: block;
+.section-header {
+  font-size: 1.8em;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #0066cc;
 }
 </style>
 
 # Our key findings:
 
+<div class="findings-section">
 <div class="slider-container">
   <div class="slider-content">
     <div class="slide active">
@@ -79,16 +89,18 @@ title: Main findings
 </div>
 
 [*Read full analysis here*](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/blob/main/PLAN%20B%3A%20NB03-Data-Analysis-and-Visualisation%20Final.ipynb)
+</div>
 
-<br><br>
+<hr class="section-divider">
+
+<div class="regression-section">
+<h2 class="section-header">📊 Regression Analysis</h2>
 
 ## OLS regression output heteroskedastic-robust standard errors (HC1) 
 
 **Method**: OLS with heteroscedasticity-robust standard errors (HC1) | **n** = 72 Wisconsin counties | **Date**: 02 Feb 2026
 
 **Model Fit**: R² = 0.429 | Adj. R² = 0.313 | F-statistic = 12.01 (p < 0.001) | Log-Likelihood = 198.98 | AIC = -372.0 | BIC = -342.4
-
-<br>
 
 ---
 
@@ -116,20 +128,50 @@ title: Main findings
 - Standard errors are heteroscedasticity-robust (HC1) using White's method
 - Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
 - z-statistics reported (not t-statistics) due to robust standard error estimation
+</div>
 
-<br><br>
+<hr class="section-divider">
+
+<div class="visualization-section">
+<h2 class="section-header">🗺️ Visualization 1: Geographic & Regression Analysis</h2>
 
 ![Visualisation 1](wisconsin_density_gini_sidebyside.png)
+</div>
 
-<br><br>
+<hr class="section-divider">
 
----
-
-<br><br>
+<div class="visualization-section">
+<h2 class="section-header">📈 Visualization 2: Comparative Analysis</h2>
 
 ![Visualisation 3](main_findings_publication.png)
+</div>
 
-<br><br>
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slide');
+const dots = document.querySelectorAll('.slider-dot');
+
+function showSlide(n) {
+  slides.forEach(slide => slide.classList.remove('active'));
+  dots.forEach(dot => dot.classList.remove('active'));
+  
+  if (n >= slides.length) currentSlide = 0;
+  if (n < 0) currentSlide = slides.length - 1;
+  
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+
+function changeSlide(direction) {
+  currentSlide += direction;
+  showSlide(currentSlide);
+}
+
+function goToSlide(n) {
+  currentSlide = n;
+  showSlide(currentSlide);
+}
+</script>
 
 <div class="sticky-nav">
   <table>
