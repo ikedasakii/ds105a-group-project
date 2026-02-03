@@ -231,11 +231,12 @@ title: Methodology
 # Methodology: Our Data Science Workflow
 
 <div class="flowchart-container">
-  
+
   <!-- START -->
   <div class="flow-row">
     <div class="flowchart-box box-start">
       <div class="box-title">Curiosity-driven start</div>
+      <div class="box-subtitle">Using our Econometrics background</div>
     </div>
   </div>
 
@@ -316,14 +317,14 @@ title: Methodology
       <div class="box-subtitle">Statistical analysis + visualisations</div>
       <div class="box-content">
         <strong>Method:</strong> Ordinary Least Squares (OLS) Regression<br>
-        <strong>Model:</strong> Gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment) + β₄(education) + β₅(manufacturing) + ε
+        <strong>Model:</strong> Gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_rate) + ... + ε
         <br><br>
         <strong>Main findings:</strong>
         <ul>
           <li>❌ No significant association between population density and Gini coefficient (p > 0.05)</li>
-          <li>✅ Strong association between professional services employment and inequality (p < 0.01)</li>
+          <li>✅ Stronger association between professional services employment and inequality (p < 0.01)</li>
         </ul>
-        <strong>Visualisations:</strong> Heatmaps to show population density, scatter plots to show correlation
+        <strong>Visualisations:</strong> Several visualisation types: heatmaps and scatter pots
       </div>
     </div>
   </div>
@@ -334,7 +335,7 @@ title: Methodology
   <div class="flow-row">
     <div class="flowchart-box box-communicate">
       <div class="box-title">COMMUNICATE</div>
-      <div class="box-subtitle">Document & present findings through GitHub website</div>
+      <div class="box-subtitle">Document findings by creating our GitHub website</div>
     </div>
   </div>
 

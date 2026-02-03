@@ -3,15 +3,88 @@ layout: default
 title: Main findings
 ---
 
-# Key findings 1
+# Our key findings:
 
-![Wisconsin County Population Density and Gini Coefficient Heatmap](wisconsin_density_gini_sidebyside.png)
+<div class="slider-container">
+  <div class="slider-content">
+    <div class="slide active">
+      <h2> 1: No practically significant association between population density and Gini coefficient</h2>
+      <p>Population density is statistically significant (β = 8.87e-06, p = 0.002) but practically negligible—moving from a typical rural to urban county increases the Gini coefficient by only 0.001 (0.2% of the mean).</p>
+      <p>This "urbanization effect" accounts for just 1.1% of Wisconsin's total Gini range, with substantial noise in the relationship as shown in Visualization 1 below.</p>
+    </div>
+    
+    <div class="slide">
+      <h2> 2: Professional services employment strongly associated with inequality</h2>
+      <p>Professional services employment is the strongest predictor in our model (β = 0.0011, p < 0.001). A 1 percentage point increase in professional services employment is associated with a 0.0011 increase in Gini coefficient, representing 1.22% of Wisconsin's total Gini range.</p>
+      <p>A 10 percentage point difference accounts for 12.2% of the total range, with visually less noise than the population density relationship.</p>
+    </div>
+    
+    <div class="slide">
+      <h2> 3: Retail employment shows modest positive association with inequality</h2>
+      <p>Retail trade employment is positively associated with inequality at the 5% significance level (β = 0.0003, p = 0.021), though this effect is roughly one-quarter the magnitude of professional services (β = 0.0011) and not practically significant.</p>
+      <p>A 1 percentage point increase in retail employment share represents only 0.33% of Wisconsin's total Gini range, suggesting retail employment is not a primary driver of county-level inequality patterns.</p>
+    </div>
+    
+    <div class="slide">
+      <h2> 4: Other regressors show no robust statistically significant effect</h2>
+      <p>Several variables including median income, unemployment rate, manufacturing, and agriculture showed no robust significant effects on inequality when using heteroscedasticity-corrected standard errors.</p>
+      <p>These null results help rule out alternative explanations and focus attention on professional services employment as the primary predictor. Importantly, our cross-sectional observational design establishes associations rather than causal effects—establishing causality would require panel data or instrumental variables beyond the scope of this analysis.</p>
+    </div>
+  </div>
+  
+  <div class="slider-arrows">
+    <button class="slider-arrow prev" onclick="changeSlide(-1)">‹</button>
+    <button class="slider-arrow next" onclick="changeSlide(1)">›</button>
+  </div>
+  
+  <div class="slider-nav">
+    <button class="slider-dot active" onclick="goToSlide(0)"></button>
+    <button class="slider-dot" onclick="goToSlide(1)"></button>
+    <button class="slider-dot" onclick="goToSlide(2)"></button>
+    <button class="slider-dot" onclick="goToSlide(3)"></button>
+  </div>
+</div>
 
-# Key findings 2: OLS Regression Results with Robust Standard Errors (HC1)
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slide');
+const dots = document.querySelectorAll('.slider-dot');
+
+function showSlide(n) {
+  slides.forEach(slide => slide.classList.remove('active'));
+  dots.forEach(dot => dot.classList.remove('active'));
+  
+  if (n >= slides.length) currentSlide = 0;
+  if (n < 0) currentSlide = slides.length - 1;
+  
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+
+function changeSlide(direction) {
+  currentSlide += direction;
+  showSlide(currentSlide);
+}
+
+function goToSlide(n) {
+  currentSlide = n;
+  showSlide(currentSlide);
+}
+</script>
+
+
+[*Read full analysis here*](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/blob/main/PLAN%20B%3A%20NB03-Data-Analysis-and-Visualisation%20Final.ipynb)
+
+
+
+
+
+## OLS regression output heteroskedastic-robust standard errors (HC1) 
 
 **Method**: OLS with heteroscedasticity-robust standard errors (HC1) | **n** = 72 Wisconsin counties | **Date**: 02 Feb 2026
 
 **Model Fit**: R² = 0.429 | Adj. R² = 0.313 | F-statistic = 12.01 (p < 0.001) | Log-Likelihood = 198.98 | AIC = -372.0 | BIC = -342.4
+
 
 ---
 
@@ -39,6 +112,15 @@ title: Main findings
 - Standard errors are heteroscedasticity-robust (HC1) using White's method
 - Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
 - z-statistics reported (not t-statistics) due to robust standard error estimation
+
+
+![Visualisation 1](wisconsin_density_gini_sidebyside.png)
+
+
+---
+
+
+![Visualisation 3](main_findings_publication.png)
 
 <div class="sticky-nav">
   <table>
