@@ -9,6 +9,7 @@ title: Main findings
 
 **Model Fit**: R² = 0.429 | Adj. R² = 0.313 | F-statistic = 12.01 (p < 0.001) | Log-Likelihood = 198.98 | AIC = -372.0 | BIC = -342.4
 
+
 ---
 
 | Variable | Coefficient (β) | Robust Std Error | z-statistic | p-value | [0.025 | 0.975] | Significance |
@@ -29,7 +30,9 @@ title: Main findings
 
 *Significance levels: * p < 0.05, ** p < 0.01, *** p < 0.001*
 
+
 ---
+
 
 **Notes**: 
 - Standard errors are heteroscedasticity-robust (HC1) using White's method
@@ -40,21 +43,74 @@ title: Main findings
 ![Visualisation 1](wisconsin_density_gini_sidebyside.png)
 
 
-## Key Findings 1: No Practically Significant Association between pop_density and Gini coefficient
 
-Population density is statistically significant (β = 8.87e-06, p = 0.002) but practically negligible—moving from a typical rural to urban county increases the Gini coefficient by only 0.001 (0.2% of the mean). This "urbanization effect" accounts for just 1.1% of Wisconsin's total Gini range, with substantial noise in the relationship as shown in Visualization 1 below.
+<div class="slider-container">
+  <div class="slider-content">
+    <div class="slide active">
+      <h2>Key Finding 1: No Practically Significant Association between Population Density and Gini Coefficient</h2>
+      <p>Population density is statistically significant (β = 8.87e-06, p = 0.002) but practically negligible—moving from a typical rural to urban county increases the Gini coefficient by only 0.001 (0.2% of the mean).</p>
+      <p>This "urbanization effect" accounts for just 1.1% of Wisconsin's total Gini range, with substantial noise in the relationship as shown in Visualization 1 below.</p>
+    </div>
+    
+    <div class="slide">
+      <h2>Key Finding 2: Professional Services Employment Strongly Associated with Inequality</h2>
+      <p>Professional services employment is the strongest predictor in our model (β = 0.0011, p < 0.001). A 1 percentage point increase in professional services employment is associated with a 0.0011 increase in Gini coefficient, representing 1.22% of Wisconsin's total Gini range.</p>
+      <p>A 10 percentage point difference accounts for 12.2% of the total range, with visually less noise than the population density relationship.</p>
+    </div>
+    
+    <div class="slide">
+      <h2>Key Finding 3: Retail Employment Shows Modest Positive Association with Inequality</h2>
+      <p>Retail trade employment is positively associated with inequality at the 5% significance level (β = 0.0003, p = 0.021), though this effect is roughly one-quarter the magnitude of professional services (β = 0.0011) and not practically significant.</p>
+      <p>A 1 percentage point increase in retail employment share represents only 0.33% of Wisconsin's total Gini range, suggesting retail employment is not a primary driver of county-level inequality patterns.</p>
+    </div>
+    
+    <div class="slide">
+      <h2>Key Finding 4: Other Regressors Show No Robust Statistically Significant Effect</h2>
+      <p>Several variables including median income, unemployment rate, manufacturing, and agriculture showed no robust significant effects on inequality when using heteroscedasticity-corrected standard errors.</p>
+      <p>These null results help rule out alternative explanations and focus attention on professional services employment as the primary predictor. Importantly, our cross-sectional observational design establishes associations rather than causal effects—establishing causality would require panel data or instrumental variables beyond the scope of this analysis.</p>
+    </div>
+  </div>
+  
+  <div class="slider-arrows">
+    <button class="slider-arrow prev" onclick="changeSlide(-1)">‹</button>
+    <button class="slider-arrow next" onclick="changeSlide(1)">›</button>
+  </div>
+  
+  <div class="slider-nav">
+    <button class="slider-dot active" onclick="goToSlide(0)"></button>
+    <button class="slider-dot" onclick="goToSlide(1)"></button>
+    <button class="slider-dot" onclick="goToSlide(2)"></button>
+    <button class="slider-dot" onclick="goToSlide(3)"></button>
+  </div>
+</div>
 
-## Key Findings 2: Professional Services Employment Strongly Associated with Inequality
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slide');
+const dots = document.querySelectorAll('.slider-dot');
 
-Professional services employment is the strongest predictor in our model (β = 0.0011, p < 0.001). A 1 percentage point increase in professional services employment is associated with a 0.0011 increase in Gini coefficient, representing 1.22% of Wisconsin's total Gini range. A 10 percentage point difference accounts for 12.2% of the total range, with visually less noise than the population density relationship.
+function showSlide(n) {
+  slides.forEach(slide => slide.classList.remove('active'));
+  dots.forEach(dot => dot.classList.remove('active'));
+  
+  if (n >= slides.length) currentSlide = 0;
+  if (n < 0) currentSlide = slides.length - 1;
+  
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
 
-## Key Findings 3: Retail Employment Shows Modest Positive Association with Inequality
+function changeSlide(direction) {
+  currentSlide += direction;
+  showSlide(currentSlide);
+}
 
-Retail trade employment is positively associated with inequality at the 5% significance level (β = 0.0003, p = 0.021), though this effect is roughly one-quarter the magnitude of professional services (β = 0.0011) and not practically significant. A 1 percentage point increase in retail employment share represents only 0.33% of Wisconsin's total Gini range, suggesting retail employment is not a primary driver of county-level inequality patterns.
+function goToSlide(n) {
+  currentSlide = n;
+  showSlide(currentSlide);
+}
+</script>
 
-## Key Findings 4: Other Regressors Show No Robust Statistically Significant Effect
-
-Several variables including median income, unemployment rate, manufacturing, and agriculture, showed no robust significant effects on inequality when using heteroscedasticity-corrected standard errors. These null results help rule out alternative explanations and focus attention on professional services employment as the primary predictor. Importantly, our cross-sectional observational design establishes associations rather than causal effects—establishing causality would require panel data or instrumental variables beyond the scope of this analysis.
 
 [*Read full analysis here*](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/blob/main/PLAN%20B%3A%20NB03-Data-Analysis-and-Visualisation%20Final.ipynb)
 
