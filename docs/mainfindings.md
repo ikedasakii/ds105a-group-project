@@ -5,7 +5,7 @@ title: Main findings
 
 # Key findings 1
 
-![Wisconsin County Population Density and Gini Coefficient Heatmap](docs/wisconsin_density_gini_sidebyside.png)
+![Wisconsin County Population Density and Gini Coefficient Heatmap](wisconsin_density_gini_sidebyside.png)
 
 # Key findings 2: OLS Regression Results with Robust Standard Errors (HC1)
 
