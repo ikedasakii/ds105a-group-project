@@ -3,8 +3,6 @@ layout: default
 title: References
 ---
 
-# Citations
-
 Alder, S., Lagakos, D., & Ohanian, L. (2018). Competitive pressure and the decline of the Rust Belt: A macroeconomic analysis. Journal of Monetary Economics, 97, 83-98.
 
 Autor, D. H., & Dorn, D. (2013). The growth of low-skill service jobs and the polarization of the US labor market. American Economic Review, 103(5), 1553-1597.
