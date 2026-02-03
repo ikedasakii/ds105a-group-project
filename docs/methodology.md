@@ -23,6 +23,25 @@ title: Methodology
   position: relative;
 }
 
+/* Methodology header banner - matches the accordion style */
+.methodology-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 25px 40px;
+  text-align: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  border-radius: 10px;
+  margin: 40px auto 50px auto;
+  max-width: 1100px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.methodology-header::before {
+  content: "📊 ";
+  margin-right: 10px;
+}
+
 .flow-row {
   display: flex;
   justify-content: center;
@@ -228,7 +247,9 @@ title: Methodology
 }
 </style>
 
-# Methodology: Our Data Science Workflow
+<div class="methodology-header">
+  Methodology: Our Data Science Workflow
+</div>
 
 <div class="flowchart-container">
 
@@ -339,7 +360,7 @@ title: Methodology
     </div>
   </div>
 
-  <div class="click-hint">😼Click on coloured boxes to see details😼</div>
+  <div class="click-hint">Click on coloured boxes to see details</div>
 </div>
 
 <script>
@@ -364,7 +385,7 @@ function toggleBox(element) {
   
   <div class="accordion-item">
     <div class="accordion-header" onclick="toggleAccordion(this)">
-      📊 Data Sources & Temporal Alignment
+      Data Sources & Temporal Alignment
     </div>
     <div class="accordion-content">
       <p>This analysis combines three Census Bureau datasets collected in NB01 and processed in NB02:</p>
@@ -381,7 +402,7 @@ function toggleBox(element) {
 
   <div class="accordion-item">
     <div class="accordion-header" onclick="toggleAccordion(this)">
-      🎯 Variable Selection & Theoretical Framework
+      Variable Selection & Theoretical Framework
     </div>
     <div class="accordion-content">
       <h3>Dependent Variable: Gini Index (Income Inequality)</h3>
