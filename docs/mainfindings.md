@@ -42,7 +42,7 @@ title: Main findings
 
 # Key findings 3: 
 
-[Scatter plot](main_findings_publication.png)
+![Scatter plot](main_findings_publication.png)
 
 <div class="sticky-nav">
   <table>
