@@ -1,4 +1,4 @@
- ---
+---
 layout: default
 title: Main findings
 ---
@@ -39,29 +39,36 @@ title: Main findings
   width: fit-content !important;
 }
 
-/* Add background color to regression table ONLY - more specific selector */
-.main-content > table:not(.sticky-nav table) {
-  background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 100%) !important;
-  border-radius: 8px !important;
-  overflow: visible !important;
-  width: 100% !important;
-  display: table !important;
+/* Make table scrollable with background */
+.table-wrapper {
+  overflow-x: auto;
+  margin: 30px 0;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 100%);
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-.main-content > table thead {
-  background: rgba(0, 102, 204, 0.1) !important;
+.table-wrapper table {
+  width: 100%;
+  min-width: 900px;
+  background: transparent !important;
 }
 
-.main-content > table tr:nth-child(even) {
+.table-wrapper table thead {
+  background: rgba(0, 102, 204, 0.15) !important;
+}
+
+.table-wrapper table tr:nth-child(even) {
   background: rgba(255, 255, 255, 0.5) !important;
 }
 
-.main-content > table tr:hover {
-  background: rgba(0, 102, 204, 0.08) !important;
+.table-wrapper table tr:hover {
+  background: rgba(0, 102, 204, 0.1) !important;
 }
 
-.main-content > table td,
-.main-content > table th {
+.table-wrapper table td,
+.table-wrapper table th {
   padding: 12px 15px !important;
   white-space: nowrap;
 }
@@ -89,6 +96,7 @@ title: Main findings
 
 **Model Fit**: R² = 0.429 | Adj. R² = 0.313 | F-statistic = 12.01 (p < 0.001) | Log-Likelihood = 198.98 | AIC = -372.0 | BIC = -342.4
 
+<div class="table-wrapper">
 
 | Variable | Coefficient (β) | Robust Std Error | z-statistic | p-value | [0.025 | 0.975] | Significance |
 |----------|----------------:|-----------------:|------------:|--------:|-------:|-------:|:------------:|
@@ -106,7 +114,9 @@ title: Main findings
 | Accommodation/Food Services (%) | 5.30×10⁻⁵ | 0.000 | 0.48 | 0.629 | -0.000 | 0.000 | |
 | Avg Employees per Business | 0.0004 | 0.001 | 0.69 | 0.490 | -0.001 | 0.001 | |
 
-*Significance levels: * p < 0.05, ** p < 0.01, *** p < 0.001*
+</div>
+
+*Significance levels: \* p < 0.05, \*\* p < 0.01, \*\*\* p < 0.001*
 
 **Notes**: 
 - Standard errors are heteroscedasticity-robust (HC1) using White's method
