@@ -39,6 +39,33 @@ title: Main findings
   width: fit-content !important;
 }
 
+/* Add light blue background to regression table */
+.main-content table {
+  background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 100%) !important;
+  border-radius: 8px !important;
+  padding: 15px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+}
+
+.main-content table thead {
+  background: rgba(0, 102, 204, 0.12) !important;
+}
+
+.main-content table tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.4) !important;
+}
+
+.main-content table tbody tr:hover {
+  background: rgba(0, 102, 204, 0.08) !important;
+}
+
+/* Don't apply to sticky nav */
+.sticky-nav table {
+  background: white !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
 @keyframes pulse {
   0%, 100% { transform: scale(1); }
   50% { transform: scale(1.15); }
