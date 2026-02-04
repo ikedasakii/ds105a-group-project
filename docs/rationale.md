@@ -5,7 +5,7 @@ title: Why Wisconsin?
 
  <style>
    .page-header {
-     background-image: url('/group-project-ds105a-2025-codingcats/manufacturing.jpg') !important;
+     background-image: url('rationale.jpg') !important;
      background-size: cover !important;
      background-position: center !important;
      background-repeat: no-repeat !important;
