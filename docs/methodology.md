@@ -6,7 +6,7 @@ title: Methodology
 <style>
 /* Page header background */
 .page-header {
-  background-image: url('/group-project-ds105a-2025-codingcats/methodology2.png') !important;
+  background-image: url('methodology.jpg') !important;
   background-size: cover !important;
   background-position: center !important;
   background-repeat: no-repeat !important;
