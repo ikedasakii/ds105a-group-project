@@ -12,6 +12,29 @@ title: Methodology
   background-repeat: no-repeat !important;
 }
 
+/* Make methodology title visible with purple background */
+.page-header h1,
+.page-header .project-name {
+  color: white !important;
+  font-weight: bold !important;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7) !important;
+  background: rgba(102, 126, 234, 0.85) !important;
+  padding: 20px 40px !important;
+  border-radius: 10px !important;
+  display: inline-block !important;
+}
+
+.page-header .project-tagline {
+  color: white !important;
+  font-weight: 600 !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7) !important;
+  background: rgba(102, 126, 234, 0.7) !important;
+  padding: 10px 30px !important;
+  border-radius: 8px !important;
+  display: inline-block !important;
+  margin-top: 10px !important;
+}
+
 /* Flowchart styles */
 .flowchart-container {
   max-width: 1100px;
