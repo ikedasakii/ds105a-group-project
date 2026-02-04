@@ -85,6 +85,17 @@ title: Main Findings
 
 ## Visualisation 2: OLS regression table heteroskedastic-robust standard errors (HC1) 
 
+Using OLS regression with heteroscedasticity-robust standard errors (HC1), we obtain linear parameter estimates of the relationships between the Gini coefficient and the various regressors across Wisconsin's 72 counties. Our model has an R² = 0.429 but the adjusted R² = 0.313, i.e. after accounting for the fact that R² increases mathematically with the amount of regressors included, our model explains 31.3% of variation in Gini coefficients across Wisconsin counties.
+
+Essentially, nearly a third of county-level inequality (Gini coefficient) variation can be explained by population density and sectoral composition (specifically pct_retail and pct_professional). We also control for median_income, unemployment_rate and average employees per business, but they do not appear statistically significant. The remaining variation reflects the countless unobserved or omitted factors such as, for example, historical development patterns of each Wisconsin county, local state politics and institutional development, migration dynamics and measurement error in inequality estimates (Alder et al., 2018).
+
+```
+gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_rate) +
+       β₄(pct_agriculture) + β₅(pct_construction) + β₆(pct_manufacturing) +
+       β₇(pct_retail) + β₈(pct_finance) + β₉(pct_professional) +
+       β₁₀(pct_healthcare) + β₁₁(pct_accommodation) + β₁₂(avg_emp_per_business) + ε
+```
+
 **Method**: OLS with heteroscedasticity-robust standard errors (HC1) | **n** = 72 Wisconsin counties | **Date**: 02 Feb 2026
 
 **Model Fit**: R² = 0.429 | Adj. R² = 0.313 | F-statistic = 12.01 (p < 0.001) | Log-Likelihood = 198.98 | AIC = -372.0 | BIC = -342.4
@@ -109,6 +120,7 @@ title: Main Findings
 *Significance levels: \* p < 0.05, \*\* p < 0.01, \*\*\* p < 0.001*
 
 **Notes**: 
+-  If the p-value is strictly smaller than 5% (0.05), we reject the null hypothesis that β = 0 for a given regressor. *(Wooldridge, J. M. (2015). Introductory Econometrics: A Modern Approach (6th ed.). Cengage Learning.)*
 - Standard errors are heteroscedasticity-robust (HC1) using White's method
 - Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
 - z-statistics reported (not t-statistics) due to robust standard error estimation
@@ -171,10 +183,6 @@ title: Main Findings
 
 
 ## Our key findings:
-
-Using OLS regression with heteroscedasticity-robust standard errors (HC1), we obtain linear parameter estimates of the relationships between the Gini coefficient and the various regressors across Wisconsin's 72 counties. Our model has an R² = 0.429 but the adjusted R² = 0.313, i.e. after accounting for the fact that R² increases mathematically with the amount of regressors included, our model explains 31.3% of variation in Gini coefficients across Wisconsin counties.
-
-Essentially, nearly a third of county-level inequality (Gini coefficient) variation can be explained by population density and sectoral composition (specifically pct_retail and pct_professional). We also control for median_income, unemployment_rate and average employees per business, but they do not appear statistically significant. The remaining variation reflects the countless unobserved or omitted factors such as, for example, historical development patterns of each Wisconsin county, local state politics and institutional development, migration dynamics and measurement error in inequality estimates (Alder et al., 2018).
 
 <div class="slider-container">
   <div class="slider-content">
