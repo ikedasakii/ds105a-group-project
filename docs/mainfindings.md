@@ -1,4 +1,4 @@
----
+ ---
 layout: default
 title: Main findings
 ---
@@ -39,23 +39,31 @@ title: Main findings
   width: fit-content !important;
 }
 
-/* Add background color to regression table */
-.main-content table {
+/* Add background color to regression table ONLY - more specific selector */
+.main-content > table:not(.sticky-nav table) {
   background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 100%) !important;
   border-radius: 8px !important;
-  overflow: hidden !important;
+  overflow: visible !important;
+  width: 100% !important;
+  display: table !important;
 }
 
-.main-content table thead {
+.main-content > table thead {
   background: rgba(0, 102, 204, 0.1) !important;
 }
 
-.main-content table tr:nth-child(even) {
+.main-content > table tr:nth-child(even) {
   background: rgba(255, 255, 255, 0.5) !important;
 }
 
-.main-content table tr:hover {
+.main-content > table tr:hover {
   background: rgba(0, 102, 204, 0.08) !important;
+}
+
+.main-content > table td,
+.main-content > table th {
+  padding: 12px 15px !important;
+  white-space: nowrap;
 }
 
 @keyframes pulse {
@@ -171,7 +179,7 @@ Essentially, nearly a third of county-level inequality (Gini coefficient) variat
 <div class="slider-container">
   <div class="slider-content">
     <div class="slide active">
-      <h2> 1: No Practically Significant Association between pop_density and Gini coefficient</h2>
+      <h3> 1: No Practically Significant Association between pop_density and Gini coefficient</h3>
       <p><strong>Population density emerges as a statistically significant predictor of income inequality at the 5% significance level (β = 8.87e-06, p = 0.002).</strong> Taking typical "rural" and "urban" counties as being the first and third quartiles:</p>
       <ul>
         <li><strong>Typical rural county</strong> (25th percentile density): 28.6 people per square mile</li>
@@ -182,7 +190,7 @@ Essentially, nearly a third of county-level inequality (Gini coefficient) variat
     </div>
     
     <div class="slide">
-      <h2>2: Professional Services Employment Strongly Associated with Inequality</h2>
+      <h3>2: Professional Services Employment Strongly Associated with Inequality</h3>
       <p><strong>Professional services employment is the strongest and most statistically significant predictor in our model at the 5% significance level (β = 0.0011, p < 0.001).</strong></p>
       <p>A 1 percentage point increase in professional services employment share is associated with a <strong>0.0011 increase in the Gini coefficient</strong>. Relative to Wisconsin's county-level Gini coefficient range of 0.09, the professional services coefficient of 0.0011 per percentage point is associated with a <strong>1.22%</strong> difference in total Gini range and a <strong>10 percentage point difference</strong> in professional services employment is associated with a 0.011 change in Gini, amounting to <strong>12.2%</strong> of the total Gini range. Clearly, the relationship has visually less noise as seen in scatter plot B in visualization 3, compared to the previous association discussed, plotted to its left.</p>
       <p><strong>For a Real-world comparison from the data</strong></p>
@@ -195,14 +203,14 @@ Essentially, nearly a third of county-level inequality (Gini coefficient) variat
     </div>
     
     <div class="slide">
-      <h2> 3: Retail Employment Shows Modest Positive Association with Inequality</h2>
+      <h3> 3: Retail Employment Shows Modest Positive Association with Inequality</h3>
       <p><strong>Retail trade employment is positively associated with inequality at the 5% significance level (β = 0.0003, p = 0.021), though this effect is weaker than professional services and not practically significant.</strong> A 1 percentage point increase in retail employment share is associated with a <strong>0.0003 increase in Gini coefficient</strong>, representing approximately <strong>0.33% of Wisconsin's total Gini range</strong>.</p>
       <p><strong>Comparison to professional services:</strong> This effect is roughly <strong>one-quarter the magnitude</strong> of the professional services coefficient (β = 0.0011), and the statistical evidence is weaker (p = 0.021 vs p < 0.001). While retail employment shows a detectable positive association with inequality it is not practically significant.</p>
       <p><strong>Interpretation:</strong> Counties with higher retail employment shares exhibit modestly higher inequality levels. Retail sectors are characterized by compressed wage structures with predominantly low-wage frontline positions and a thin management layer (Autor & Dorn, 2013). The positive association between retail concentration and inequality is thus fairly consistent with our expectations, though perhaps we expected a practically significant relationship, aside from a positive, statistically significant one (Autor & Dorn, 2013). In other words, the relatively minimal coefficient suggests retail employment is not a primary explanatore of county-level inequality patterns in Wisconsin, much less than the % of professional "white-collar" sector jobs.</p>
     </div>
     
     <div class="slide">
-      <h2> 4: Other Regressors Show No Robust Statistically Significant Effect</h2>
+      <h3> 4: Other Regressors Show No Robust Statistically Significant Effect</h3>
       <p><strong>Several variables initially appeared significant at the 5% significance level but lost significance when using robust standard errors:</strong></p>
       <ul>
         <li><strong>Median income</strong> (p = 0.037 standard, p = 0.083 HC1): No robust effect after heteroscedasticity correction</li>
