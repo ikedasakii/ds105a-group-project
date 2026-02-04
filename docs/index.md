@@ -5,7 +5,7 @@ title: Wisconsin Inequality Analysis
 
 <style>
 .page-header {
-  background-image: url('/group-project-ds105a-2025-codingcats/Wisconsinscenery.jpg') !important;
+  background-image: url('homepage.jpg') !important;
   background-size: cover !important;
   background-position: center !important;
   background-repeat: no-repeat !important;
