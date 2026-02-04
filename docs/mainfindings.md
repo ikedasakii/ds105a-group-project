@@ -90,6 +90,8 @@ Using OLS regression with heteroscedasticity-robust standard errors (HC1), we ob
 Essentially, nearly a third of county-level inequality (Gini coefficient) variation can be explained by population density and sectoral composition (specifically pct_retail and pct_professional). We also control for median_income, unemployment_rate and average employees per business, but they do not appear statistically significant. The remaining variation reflects the countless unobserved or omitted factors such as, for example, historical development patterns of each Wisconsin county, local state politics and institutional development, migration dynamics and measurement error in inequality estimates (Alder et al., 2018).
 
 ```
+**Our regression model:**
+
 gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_rate) +
        β₄(pct_agriculture) + β₅(pct_construction) + β₆(pct_manufacturing) +
        β₇(pct_retail) + β₈(pct_finance) + β₉(pct_professional) +
@@ -120,7 +122,7 @@ gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_ra
 *Significance levels: \* p < 0.05, \*\* p < 0.01, \*\*\* p < 0.001*
 
 **Notes**: 
--  If the p-value is strictly smaller than 5% (0.05), we reject the null hypothesis that β = 0 for a given regressor. *(Wooldridge, J. M. (2015). Introductory Econometrics: A Modern Approach (6th ed.). Cengage Learning.)*
+-  If the p-value is strictly smaller than 5% (0.05), we reject the null hypothesis that β = 0 for a given regressor. (Wooldridge, 2015.) 
 - Standard errors are heteroscedasticity-robust (HC1) using White's method
 - Large condition number indicates multicollinearity, primarily from median_income (VIF = 47.30)
 - z-statistics reported (not t-statistics) due to robust standard error estimation
@@ -218,7 +220,7 @@ gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_ra
     </div>
     
     <div class="slide">
-      <h3> 4: Other Regressors Show No Robust Statistically Significant Effect</h3>
+      <h3><strong>4: Other Regressors Show No Robust Statistically Significant Effect<strong></h3>
       <p><strong>Several variables initially appeared significant at the 5% significance level but lost significance when using robust standard errors:</strong></p>
       <ul>
         <li><strong>Median income</strong> (p = 0.037 standard, p = 0.083 HC1): No robust effect after heteroscedasticity correction</li>
