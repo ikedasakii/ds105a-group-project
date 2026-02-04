@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Main findings
+title: Main Findings
 ---
 
 <style>
