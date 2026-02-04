@@ -16,7 +16,7 @@ title: Wisconsin Inequality Analysis
   justify-content: center !important;
 }
 
-/* Make homepage title visible */
+/* Make homepage title visible - stacked vertically */
 .page-header h1,
 .page-header .project-name {
   color: white !important;
@@ -63,14 +63,14 @@ title: Wisconsin Inequality Analysis
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5) !important;
 }
 
-/* Research Question Section */
+/* Research Question Section - static color matching homepage palette */
 .research-section {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #8ba3c7;
   color: white;
   padding: 60px 40px;
   margin: 60px 0;
   border-radius: 15px;
-  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+  box-shadow: 0 6px 20px rgba(139, 163, 199, 0.3);
 }
 
 .research-section h2 {
@@ -93,24 +93,24 @@ title: Wisconsin Inequality Analysis
   color: white !important;
 }
 
-/* Navigation Cards */
+/* Navigation Cards - smaller and 5 cards in grid */
 .nav-cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-  margin: 80px auto;
-  max-width: 1200px;
+  gap: 25px;
+  margin: 70px auto;
+  max-width: 1100px;
 }
 
 .nav-card {
   background: white;
-  padding: 40px 30px;
-  border-radius: 15px;
+  padding: 30px 25px;
+  border-radius: 12px;
   text-align: center;
   text-decoration: none;
   box-shadow: 0 4px 15px rgba(0,0,0,0.1);
   transition: all 0.3s;
-  border-top: 5px solid #0066cc;
+  border-top: 4px solid #0066cc;
 }
 
 .nav-card:hover {
@@ -119,15 +119,15 @@ title: Wisconsin Inequality Analysis
 }
 
 .nav-card-icon {
-  font-size: 3.5em;
-  margin-bottom: 20px;
+  font-size: 3em;
+  margin-bottom: 15px;
   display: block;
 }
 
 .nav-card h3 {
-  font-size: 1.5em !important;
+  font-size: 1.4em !important;
   color: #0066cc !important;
-  margin-bottom: 15px !important;
+  margin-bottom: 12px !important;
   font-weight: 700 !important;
   background: none !important;
   padding: 0 !important;
@@ -136,47 +136,63 @@ title: Wisconsin Inequality Analysis
 }
 
 .nav-card p {
-  font-size: 1em !important;
+  font-size: 0.95em !important;
   color: #666 !important;
   line-height: 1.6;
 }
 
 .nav-card-rationale {
-  border-top-color: #ff9800;
+  border-top-color: #d4a574;
 }
 
 .nav-card-rationale h3 {
-  color: #ff9800 !important;
+  color: #d4a574 !important;
 }
 
 .nav-card-methodology {
-  border-top-color: #9c27b0;
+  border-top-color: #8ba3c7;
 }
 
 .nav-card-methodology h3 {
-  color: #9c27b0 !important;
+  color: #8ba3c7 !important;
 }
 
 .nav-card-findings {
-  border-top-color: #4caf50;
+  border-top-color: #6b9b7f;
 }
 
 .nav-card-findings h3 {
-  color: #4caf50 !important;
+  color: #6b9b7f !important;
 }
 
-/* Team Section */
+.nav-card-about {
+  border-top-color: #c7a08b;
+}
+
+.nav-card-about h3 {
+  color: #c7a08b !important;
+}
+
+.nav-card-references {
+  border-top-color: #7a8b99;
+}
+
+.nav-card-references h3 {
+  color: #7a8b99 !important;
+}
+
+/* Team Section - static color */
 .team-section {
-  background: #f8f9fa;
-  padding: 60px 40px;
-  margin: 80px 0 40px 0;
+  background: #e8f0e8;
+  padding: 50px 40px;
+  margin: 70px 0 40px 0;
   border-radius: 15px;
   text-align: center;
 }
 
 .team-section h2 {
-  font-size: 2.5em !important;
-  margin-bottom: 30px !important;
+  font-size: 2.3em !important;
+  margin-bottom: 25px !important;
   color: #333 !important;
   background: none !important;
   padding: 0 !important;
@@ -188,6 +204,12 @@ title: Wisconsin Inequality Analysis
   font-size: 1.3em !important;
   color: #555 !important;
   margin-top: 20px;
+}
+
+@media (max-width: 1024px) {
+  .nav-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 768px) {
@@ -207,19 +229,31 @@ title: Wisconsin Inequality Analysis
   <a href="/group-project-ds105a-2025-codingcats/rationale.html" class="nav-card nav-card-rationale">
     <span class="nav-card-icon">📌</span>
     <h3>Why Wisconsin?</h3>
-    <p>Discover our rationale for choosing Wisconsin as our study area and the economic diversity it offers</p>
+    <p>Discover our rationale for choosing Wisconsin and the economic diversity it offers</p>
   </a>
   
   <a href="/group-project-ds105a-2025-codingcats/methodology.html" class="nav-card nav-card-methodology">
     <span class="nav-card-icon">🔬</span>
     <h3>Methodology</h3>
-    <p>Explore our data science workflow from data collection to analysis and visualization</p>
+    <p>Explore our data workflow from collection to analysis</p>
   </a>
   
   <a href="/group-project-ds105a-2025-codingcats/mainfindings.html" class="nav-card nav-card-findings">
     <span class="nav-card-icon">📊</span>
     <h3>Key Findings</h3>
-    <p>View our regression results and discover what drives inequality in Wisconsin counties</p>
+    <p>View our results on inequality drivers in Wisconsin</p>
+  </a>
+  
+  <a href="/group-project-ds105a-2025-codingcats/aboutus.html" class="nav-card nav-card-about">
+    <span class="nav-card-icon">👥</span>
+    <h3>About Us</h3>
+    <p>Meet the Coding Cats team behind this project</p>
+  </a>
+  
+  <a href="/group-project-ds105a-2025-codingcats/references.html" class="nav-card nav-card-references">
+    <span class="nav-card-icon">📚</span>
+    <h3>References</h3>
+    <p>Academic sources and research literature cited</p>
   </a>
 </div>
 
