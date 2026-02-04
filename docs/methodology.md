@@ -469,9 +469,13 @@ function toggleBox(element) {
         
         <li><strong>Sector employment shares (9 sectors):</strong> Controls for industrial composition including agriculture, construction, manufacturing, retail, finance, professional services, healthcare, and accommodation/food services. This tests whether urbanization explains inequality aside from sectoral composition alone.</li>
       </ol>
+      
+      <h3>Note on OLS Methodology:</h3>
+      
+      <p>OLS provides linear parameter estimates using population-level data given we have all 72 Wisconsin counties. The underlying data has been randomly sampled by the US Census Bureau. To read more about the underlying assumptions, check our NB03, where we have carried out diagnostic checks to ensure errors are approximately normally distributed. Most importantly, we cannot claim exogeneity, so we cannot establish causality, but only associations between our variables.</p>
     </div>
   </div>
-
+  
   <div class="accordion-item">
     <div class="accordion-header" onclick="toggleAccordion(this)">
       🔍 Cross-Sectional Study Design
