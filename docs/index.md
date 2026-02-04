@@ -22,7 +22,9 @@ title: Wisconsin Inequality Analysis
   background: rgba(0, 0, 0, 0.4) !important;
   padding: 20px 40px !important;
   border-radius: 10px !important;
-  display: inline-block !important;
+  display: block !important;
+  margin: 0 auto 20px auto !important;
+  width: fit-content !important;
 }
 
 .page-header .project-tagline {
@@ -33,8 +35,9 @@ title: Wisconsin Inequality Analysis
   background: rgba(0, 0, 0, 0.3) !important;
   padding: 10px 30px !important;
   border-radius: 8px !important;
-  display: inline-block !important;
-  margin-top: 10px !important;
+  display: block !important;
+  margin: 0 auto !important;
+  width: fit-content !important;
 }
 
 .page-header .btn {
@@ -42,6 +45,7 @@ title: Wisconsin Inequality Analysis
   color: #333 !important;
   font-weight: bold !important;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  margin-top: 20px !important;
 }
 
 /* Content styling */
