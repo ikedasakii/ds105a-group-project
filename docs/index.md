@@ -263,12 +263,6 @@ title: Wisconsin Inequality Analysis
   </a>
 </div>
 
-<div class="team-section">
-  <h2>Team: Coding Cats</h2>
-  <div class="team-members">
-    🙀 <strong>Saki Ikeda</strong> · 😼 <strong>Raquel Berry</strong> · 😹 <strong>Riccardo Crocetta</strong> 😺
-  </div>
-</div>
 
 <div class="sticky-nav">
   <table>
