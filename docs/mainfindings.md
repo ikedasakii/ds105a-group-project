@@ -220,7 +220,7 @@ gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_ra
     </div>
     
     <div class="slide">
-      <h3><strong>4: Other Regressors Show No Robust Statistically Significant Effect<strong></h3>
+      <h3>4: Other Regressors Show No Robust Statistically Significant Effect</h3>
       <p><strong>Several variables initially appeared significant at the 5% significance level but lost significance when using robust standard errors:</strong></p>
       <ul>
         <li><strong>Median income</strong> (p = 0.037 standard, p = 0.083 HC1): No robust effect after heteroscedasticity correction</li>
