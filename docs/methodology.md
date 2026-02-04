@@ -364,7 +364,10 @@ title: Methodology
       <div class="box-subtitle">Statistical analysis + visualisations</div>
       <div class="box-content">
         <strong>Method:</strong> Ordinary Least Squares (OLS) Regression<br>
-        <strong>Model:</strong> Gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_rate) + ... + ε
+        <strong>Model:</strong> Gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_rate) +
+       β₄(pct_agriculture) + β₅(pct_construction) + β₆(pct_manufacturing) +
+       β₇(pct_retail) + β₈(pct_finance) + β₉(pct_professional) +
+       β₁₀(pct_healthcare) + β₁₁(pct_accommodation) + β₁₂(avg_emp_per_business) + ε
         <br><br>
         <strong>Main findings:</strong>
         <ul>
