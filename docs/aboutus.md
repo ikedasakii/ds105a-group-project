@@ -270,5 +270,3 @@ document.addEventListener('keydown', function(e) {
 </div>
 </document_content></document>
 </documents>
-
-this is my aboutus.md. fully updated code with aboutus.jpg added
