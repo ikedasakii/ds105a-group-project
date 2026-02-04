@@ -12,6 +12,7 @@ title: Wisconsin Inequality Analysis
   background-repeat: no-repeat !important;
   min-height: 400px !important;
   display: flex !important;
+  flex-direction: column !important;
   align-items: center !important;
   justify-content: center !important;
 }
@@ -30,6 +31,7 @@ title: Wisconsin Inequality Analysis
   display: block !important;
   margin: 0 auto 20px auto !important;
   width: fit-content !important;
+  text-align: center !important;
 }
 
 .page-header .project-tagline {
@@ -44,6 +46,7 @@ title: Wisconsin Inequality Analysis
   display: block !important;
   margin: 0 auto !important;
   width: fit-content !important;
+  text-align: center !important;
 }
 
 .page-header .btn {
@@ -63,19 +66,20 @@ title: Wisconsin Inequality Analysis
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5) !important;
 }
 
-/* Research Question Section - static color matching homepage palette */
+/* Research Question Section - smaller and static color */
 .research-section {
   background: #8ba3c7;
   color: white;
-  padding: 60px 40px;
-  margin: 60px 0;
+  padding: 40px 30px;
+  margin: 50px auto;
+  max-width: 1000px;
   border-radius: 15px;
   box-shadow: 0 6px 20px rgba(139, 163, 199, 0.3);
 }
 
 .research-section h2 {
-  font-size: 2.5em !important;
-  margin-bottom: 30px !important;
+  font-size: 2em !important;
+  margin-bottom: 20px !important;
   text-align: center;
   color: white !important;
   background: none !important;
@@ -85,10 +89,10 @@ title: Wisconsin Inequality Analysis
 }
 
 .research-section p {
-  font-size: 1.2em !important;
-  line-height: 1.8;
+  font-size: 1.1em !important;
+  line-height: 1.7;
   text-align: center;
-  max-width: 900px;
+  max-width: 850px;
   margin: 0 auto;
   color: white !important;
 }
@@ -259,6 +263,12 @@ title: Wisconsin Inequality Analysis
   </a>
 </div>
 
+<div class="team-section">
+  <h2>Team: Coding Cats</h2>
+  <div class="team-members">
+    🙀 <strong>Saki Ikeda</strong> · 😼 <strong>Raquel Berry</strong> · 😹 <strong>Riccardo Crocetta</strong> 😺
+  </div>
+</div>
 
 <div class="sticky-nav">
   <table>
