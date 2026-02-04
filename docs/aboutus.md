@@ -268,5 +268,3 @@ document.addEventListener('keydown', function(e) {
     </tr>
   </table>
 </div>
-</document_content></document>
-</documents>
