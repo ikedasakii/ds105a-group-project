@@ -1,7 +1,7 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/nbUfoLSy)
 # Group Project DS105A Coding cats
 
-![](docs/homepage.png)
+![](docs/homepage.jpg)
 
 **Authors:**  
 - Raquel Berry (https://github.com/RaquelBerry)
@@ -26,7 +26,7 @@ Our answer to the question is: urbanization itself shows no meaningful associati
 
 Check out the [website](https://lse-ds105.github.io/group-project-ds105a-2025-codingcats/) to understand how we arrived at this conclusion. 
 
-## Team Contributions & Project Organisation
+**Team Contributions:**
 
 The project was planned and completed collaboratively, with clear division of responsibilities and regular coordination across team members. We agreed early on the research question, key variables, and overall workflow, and then worked sequentially through the pipeline (data collection → transformation → analysis → website), with each stage building directly on the previous one to minimise conflicts.
 
