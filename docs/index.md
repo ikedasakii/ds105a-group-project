@@ -4,13 +4,47 @@ title: Wisconsin Inequality Analysis
 ---
 
 <style>
+/* Homepage background image */
 .page-header {
   background-image: url('homepage.jpg') !important;
   background-size: cover !important;
-  background-position: center !important;
+  background-position: center 35% !important;
   background-repeat: no-repeat !important;
 }
 
+/* Make homepage title visible */
+.page-header h1,
+.page-header .project-name {
+  color: white !important;
+  font-weight: bold !important;
+  text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.9), 
+               0 0 20px rgba(0, 0, 0, 0.7) !important;
+  background: rgba(0, 0, 0, 0.4) !important;
+  padding: 20px 40px !important;
+  border-radius: 10px !important;
+  display: inline-block !important;
+}
+
+.page-header .project-tagline {
+  color: white !important;
+  font-weight: 600 !important;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8),
+               0 0 15px rgba(0, 0, 0, 0.6) !important;
+  background: rgba(0, 0, 0, 0.3) !important;
+  padding: 10px 30px !important;
+  border-radius: 8px !important;
+  display: inline-block !important;
+  margin-top: 10px !important;
+}
+
+.page-header .btn {
+  background: rgba(255, 255, 255, 0.9) !important;
+  color: #333 !important;
+  font-weight: bold !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Content styling */
 .main-content > p:first-of-type {
   font-size: 1.5em !important;
   font-weight: bold;
