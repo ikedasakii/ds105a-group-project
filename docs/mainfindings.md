@@ -89,6 +89,8 @@ Using OLS regression with heteroscedasticity-robust standard errors (HC1), we ob
 
 Essentially, nearly a third of county-level inequality (Gini coefficient) variation can be explained by population density and sectoral composition (specifically pct_retail and pct_professional). We also control for median_income, unemployment_rate and average employees per business, but they do not appear statistically significant. The remaining variation reflects the countless unobserved or omitted factors such as, for example, historical development patterns of each Wisconsin county, local state politics and institutional development, migration dynamics and measurement error in inequality estimates (Alder et al., 2018).
 
+OLS is a linear estimate, with population level data given we have all 72 counties. The underlying data has been randomly sampled, per the US census Bureau. To read more about the underlying assumptions, check our NB03, where we have carried out checks to ensure errors are approximately normally distributed. Most importantly, we cannot claim exogeneity, so we cannot establish causality, but only associations.
+
 ```
 Our regression model:
 
