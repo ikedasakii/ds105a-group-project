@@ -65,6 +65,10 @@ title: References
 
 <p>University of Wisconsin Extension. (2019). WIndicators Volume 2, Number 3: How diverse is the Wisconsin economy, and why should we care? <em>Community Economic Development</em>. https://economicdevelopment.extension.wisc.edu/articles/</p>
 
+<p>Wooldridge, J. M. (2015). Introductory Econometrics: A Modern Approach (6th ed.). Cengage Learning.</p>
+  
+<p>Fox, J. (2015). Applied Regression Analysis and Generalized Linear Models (3rd ed.). SAGE Publications.</p>
+
 </div>
 
 <div class="sticky-nav">
