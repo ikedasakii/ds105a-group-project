@@ -4,6 +4,41 @@ title: Who we are?
 ---
 
 <style>
+/* Page header background */
+.page-header {
+  background-image: url('aboutus.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+/* Make about us title visible */
+.page-header h1,
+.page-header .project-name {
+  color: white !important;
+  font-weight: bold !important;
+  text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.9), 
+               0 0 20px rgba(0, 0, 0, 0.7) !important;
+  background: rgba(0, 0, 0, 0.4) !important;
+  padding: 20px 40px !important;
+  border-radius: 10px !important;
+  display: block !important;
+  margin: 0 auto 20px auto !important;
+  width: fit-content !important;
+}
+
+.page-header .project-tagline {
+  color: white !important;
+  font-weight: 600 !important;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8) !important;
+  background: rgba(0, 0, 0, 0.3) !important;
+  padding: 10px 30px !important;
+  border-radius: 8px !important;
+  display: block !important;
+  margin: 0 auto !important;
+  width: fit-content !important;
+}
+
 .team-container {
   display: flex;
   justify-content: center;
@@ -70,6 +105,7 @@ title: Who we are?
 .flip-card-back {
   background: white;
   transform: rotateY(180deg);
+  overflow: hidden;
 }
 
 .cat-avatar {
@@ -96,26 +132,29 @@ title: Who we are?
 }
 
 .member-photo {
-  width: 250px;
-  height: 250px;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center;
-  border: 5px solid #7986cb;
-  margin-bottom: 20px;
-  flex-shrink: 0;
+  width: 220px !important;
+  height: 220px !important;
+  min-width: 220px !important;
+  min-height: 220px !important;
+  max-width: 220px !important;
+  max-height: 220px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
+  flex-shrink: 0 !important;
 }
 
 .card-saki .member-photo {
-  border-color: #7986cb;
+  border: 5px solid #7986cb;
 }
 
 .card-raquel .member-photo {
-  border-color: #e57373;
+  border: 5px solid #e57373;
 }
 
 .card-riccardo .member-photo {
-  border-color: #64b5f6;
+  border: 5px solid #64b5f6;
 }
 
 .click-hint {
@@ -229,3 +268,7 @@ document.addEventListener('keydown', function(e) {
     </tr>
   </table>
 </div>
+</document_content></document>
+</documents>
+
+this is my aboutus.md. fully updated code with aboutus.jpg added
