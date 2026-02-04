@@ -70,16 +70,20 @@ title: Wisconsin Inequality Analysis
 .research-section {
   background: #8ba3c7;
   color: white;
-  padding: 40px 30px;
+  padding: 50px 40px;
   margin: 50px auto;
   max-width: 1000px;
   border-radius: 15px;
   box-shadow: 0 6px 20px rgba(139, 163, 199, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .research-section h2 {
   font-size: 2em !important;
-  margin-bottom: 20px !important;
+  margin-bottom: 25px !important;
   text-align: center;
   color: white !important;
   background: none !important;
@@ -89,12 +93,18 @@ title: Wisconsin Inequality Analysis
 }
 
 .research-section p {
-  font-size: 1.1em !important;
+  font-size: 1.15em !important;
   line-height: 1.7;
   text-align: center;
   max-width: 850px;
   margin: 0 auto;
   color: white !important;
+}
+
+.research-section p:first-of-type {
+  font-size: 1.4em !important;
+  font-weight: 600;
+  margin-bottom: 30px !important;
 }
 
 /* Navigation Cards - back to original size with longer descriptions */
@@ -262,7 +272,6 @@ title: Wisconsin Inequality Analysis
     <p>Academic sources and research literature cited</p>
   </a>
 </div>
-
 
 <div class="sticky-nav">
   <table>
