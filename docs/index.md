@@ -93,25 +93,24 @@ title: Wisconsin Inequality Analysis
   color: white !important;
 }
 
-/* Navigation Cards - smaller boxes */
+/* Navigation Cards - back to original size with longer descriptions */
 .nav-cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 30px;
   margin: 70px auto;
-  max-width: 950px;
+  max-width: 1200px;
 }
 
 .nav-card {
   background: white;
-  padding: 25px 20px;
-  border-radius: 10px;
+  padding: 40px 30px;
+  border-radius: 15px;
   text-align: center;
   text-decoration: none;
   box-shadow: 0 4px 15px rgba(0,0,0,0.1);
   transition: all 0.3s;
-  border-top: 4px solid #0066cc;
-  min-height: 200px;
+  border-top: 5px solid #0066cc;
 }
 
 .nav-card:hover {
@@ -120,15 +119,15 @@ title: Wisconsin Inequality Analysis
 }
 
 .nav-card-icon {
-  font-size: 2.5em;
-  margin-bottom: 12px;
+  font-size: 3.5em;
+  margin-bottom: 20px;
   display: block;
 }
 
 .nav-card h3 {
-  font-size: 1.3em !important;
+  font-size: 1.5em !important;
   color: #0066cc !important;
-  margin-bottom: 10px !important;
+  margin-bottom: 15px !important;
   font-weight: 700 !important;
   background: none !important;
   padding: 0 !important;
@@ -137,9 +136,9 @@ title: Wisconsin Inequality Analysis
 }
 
 .nav-card p {
-  font-size: 0.9em !important;
+  font-size: 1em !important;
   color: #666 !important;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 .nav-card-rationale {
@@ -230,42 +229,36 @@ title: Wisconsin Inequality Analysis
   <a href="/group-project-ds105a-2025-codingcats/rationale.html" class="nav-card nav-card-rationale">
     <span class="nav-card-icon">📌</span>
     <h3>Why Wisconsin?</h3>
-    <p>Our rationale for choosing Wisconsin</p>
+    <p>Discover our rationale for choosing Wisconsin as our study area and the economic diversity it offers</p>
   </a>
   
   <a href="/group-project-ds105a-2025-codingcats/methodology.html" class="nav-card nav-card-methodology">
     <span class="nav-card-icon">🔬</span>
     <h3>Methodology</h3>
-    <p>Our data science workflow</p>
+    <p>Explore our data science workflow from data collection to analysis and visualization</p>
   </a>
   
   <a href="/group-project-ds105a-2025-codingcats/mainfindings.html" class="nav-card nav-card-findings">
     <span class="nav-card-icon">📊</span>
     <h3>Key Findings</h3>
-    <p>Regression results and insights</p>
+    <p>View our regression results and discover what drives inequality in Wisconsin counties</p>
   </a>
 </div>
 
-<div class="nav-cards" style="grid-template-columns: repeat(2, 1fr); max-width: 650px;">
+<div class="nav-cards" style="grid-template-columns: repeat(2, 1fr); max-width: 820px;">
   <a href="/group-project-ds105a-2025-codingcats/aboutus.html" class="nav-card nav-card-about">
     <span class="nav-card-icon">👥</span>
     <h3>About Us</h3>
-    <p>Meet the Coding Cats team</p>
+    <p>Meet the Coding Cats team behind this project</p>
   </a>
   
   <a href="/group-project-ds105a-2025-codingcats/references.html" class="nav-card nav-card-references">
     <span class="nav-card-icon">📚</span>
     <h3>References</h3>
-    <p>Academic sources cited</p>
+    <p>Academic sources and research literature cited</p>
   </a>
 </div>
 
-<div class="team-section">
-  <h2>Team: Coding Cats</h2>
-  <div class="team-members">
-    🙀 <strong>Saki Ikeda</strong> · 😼 <strong>Raquel Berry</strong> · 😹 <strong>Riccardo Crocetta</strong> 😺
-  </div>
-</div>
 
 <div class="sticky-nav">
   <table>
