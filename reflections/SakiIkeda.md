@@ -6,7 +6,6 @@
 - [2167692](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/actions/runs/21676928281) Final additions to the website made
 
 **What I implemented:**
-[Detailed description of what you built or created]
 
 In NB01, I collected Wisconsin Census Data from three APIs: ACS (American Community Survey), Geographic API for county land areas, and Business data for employment and business establishment data. I constructed a function which includes error handling with try-except blocks to manage API failures, authentication errors and networking issues. 
 
@@ -27,7 +26,6 @@ I was also responsible for creating the website. I collaborated with Riccardo, w
 5. For the website, I chose a static website using GitHub Pages and Jekyll with custom CSS styling, choosing this approach for its simplicity, easy version control through Git, and the ability to write content in markdown while having full design control through CSS customisation. The design features interactive components (sliders for key findings, flip cards for team profiles, clickable info bubble for visualisation notes...) to create a cohesive and user-friendly presentation of our Wisconsin inequality analysis.
 
 **Challenges and solutions:**
-[Describe problems you encountered and how you solved them]
 
 Our original idea focused on European parliamentary elections, using the Elections Guide API and Eurostat data. However, we encountered persistent 401 authentication errors with the Elections Guide API. This forced us to completely pivot our research question and use our plan B, even before starting NB01. 
 
@@ -36,4 +34,10 @@ We switched to analysing Wisconsin inequality patterns using the US Census Burea
 My main challenge for the website creation was the trial-and-error process of making the website visually engaging while keeping in mind all of the DS105 assesment critereas (how to best tell our narrative, answering the research question... etc.). For example, making the OLS output table scrollable while preserving formatting required testing multiple CSS approaches. I tried my best to mix interactive sliders and aesthetic colours whilst communicating with my groupmates to ensure that all of the criterea were met. 
 
 ## Learning Integration
+
+**How I applied my previous feedbacks and grew as a DS105 learner**
+
+In my early course assessments, my mistake was that I had neglected data validation practices. In the W04 Practice, I excluded years with zero heatwave counts from my output, and accidentally submitted a broken WHO link in my code. This is why, afterwards, I emphasised data validation. For NB01, I created a collect_census_data() function with structured error handling for all three APIs (ACS, geographic, and business data), to catch missing data early. In NB02, Raquel re-validated each JSONs using describe(), summary() and df.head() checks throughout, maintaining notebook conciseness while rigorously verifying data quality. Addressing the broken link feedback, I triple-checked our website contained no external broken links and instead consolidated all academic citations on a dedicated references page. In Mini-project 2, I was suggested to implement SQL storage and expand data collection to score further higher. Hence I applied both suggestions by including SQL structure in NB02 and collecting comprehensive data across 72 counties from three separate Census APIs. I believe this demonstrates my commitment to pushing my DS learning beyond minimum requirements and actively applying feedback to improve my practice.
+
+**How I demonstrated active engagement beyond lectures**
 
