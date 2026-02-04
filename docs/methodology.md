@@ -21,7 +21,9 @@ title: Methodology
   background: rgba(102, 126, 234, 0.85) !important;
   padding: 20px 40px !important;
   border-radius: 10px !important;
-  display: inline-block !important;
+  display: block !important;
+  margin: 0 auto 20px auto !important;
+  width: fit-content !important;
 }
 
 .page-header .project-tagline {
@@ -31,8 +33,9 @@ title: Methodology
   background: rgba(102, 126, 234, 0.7) !important;
   padding: 10px 30px !important;
   border-radius: 8px !important;
-  display: inline-block !important;
-  margin-top: 10px !important;
+  display: block !important;
+  margin: 0 auto !important;
+  width: fit-content !important;
 }
 
 /* Flowchart styles */
@@ -408,7 +411,7 @@ function toggleBox(element) {
   
   <div class="accordion-item">
     <div class="accordion-header" onclick="toggleAccordion(this)">
-      Scope
+      🎯 Scope
     </div>
     <div class="accordion-content">
       <p>We felt it was essential to be able to thoroughly explain any unique economic structures of the area analysed. Although we considered doing several US states, the whole of the USA is not only immense, but any two geographic/judicial/cultural/demographic areas can and often do have radically different economic structures.</p>
@@ -419,7 +422,7 @@ function toggleBox(element) {
 
   <div class="accordion-item">
     <div class="accordion-header" onclick="toggleAccordion(this)">
-      Data Sources & Temporal Alignment
+      📊 Data Sources & Temporal Alignment
     </div>
     <div class="accordion-content">
       <p>This analysis combines three Census Bureau datasets collected in NB01 and processed in NB02:</p>
@@ -436,7 +439,7 @@ function toggleBox(element) {
 
   <div class="accordion-item">
     <div class="accordion-header" onclick="toggleAccordion(this)">
-      Variable Selection & Theoretical Framework
+      🎯 Variable Selection & Theoretical Framework
     </div>
     <div class="accordion-content">
       <h3>Dependent Variable: Gini Index (Income Inequality)</h3>
