@@ -363,18 +363,21 @@ title: Methodology
       <div class="box-title">EXPLORE & ANALYSE (NB03)</div>
       <div class="box-subtitle">Statistical analysis + visualisations</div>
       <div class="box-content">
-        <strong>Method:</strong> Ordinary Least Squares (OLS) Regression<br>
-        <strong>Model:</strong> Gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_rate) +
+        <strong>Method:</strong> Ordinary Least Squares (OLS) Regression<br><br>
+        <strong>Model:</strong><br>
+        <code style="display: block; background: #f5f5f5; padding: 10px; border-radius: 5px; margin: 10px 0; font-size: 0.85em; overflow-x: auto;">
+gini = β₀ + β₁(pop_density) + β₂(median_income) + β₃(unemployment_rate) +
        β₄(pct_agriculture) + β₅(pct_construction) + β₆(pct_manufacturing) +
        β₇(pct_retail) + β₈(pct_finance) + β₉(pct_professional) +
        β₁₀(pct_healthcare) + β₁₁(pct_accommodation) + β₁₂(avg_emp_per_business) + ε
-        <br><br>
+        </code>
+        <br>
         <strong>Main findings:</strong>
         <ul>
-          <li>❌ No significant association between population density and Gini coefficient (p > 0.05)</li>
-          <li>✅ Stronger association between professional services employment and inequality (p < 0.01)</li>
+          <li>No practically significant association between population density and Gini coefficient</li>
+          <li>✅ Stronger association between professional services employment and inequality (p < 0.001)</li>
         </ul>
-        <strong>Visualisations:</strong> Several visualisation types: heatmaps and scatter pots
+        <strong>Visualisations:</strong> Heatmaps and scatter plots
       </div>
     </div>
   </div>
@@ -389,7 +392,7 @@ title: Methodology
     </div>
   </div>
 
-  <div class="click-hint">Click on coloured boxes to see details</div>
+  <div class="click-hint">😸Click on coloured boxes to see details😸</div>
 </div>
 
 <script>
@@ -466,6 +469,30 @@ function toggleBox(element) {
         
         <li><strong>Sector employment shares (9 sectors):</strong> Controls for industrial composition including agriculture, construction, manufacturing, retail, finance, professional services, healthcare, and accommodation/food services. This tests whether urbanization explains inequality aside from sectoral composition alone.</li>
       </ol>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      🔍 Cross-Sectional Study Design
+    </div>
+    <div class="accordion-content">
+      <h3>This is a cross-sectional observational study:</h3>
+      <ul>
+        <li><strong>Single time point:</strong> We observe counties once, not over time, with the caveat that some data refers to a 5-year average between 2018-2023.</li>
+        <li><strong>Between-unit variation:</strong> We compare different counties to each other</li>
+        <li><strong>No temporal dynamics:</strong> We do not account for changes in inequality over time.</li>
+      </ul>
+      
+      <h3>Strengths of Cross-Sectional Data:</h3>
+      <p>We have all 72 Wisconsin counties included, with a fairly manageable data cleaning and collection process as it is not computationally intensive. With caveats about accuracy, precision, and the inability to confidently attribute causal interpretations to our results, our relationships are still fairly intuitive: we compare measured characteristics between counties.</p>
+      
+      <h3>Limitations of Cross-Sectional Design:</h3>
+      <ul>
+        <li>Our analysis reveals associations rather than causal relationships between urbanization and inequality</li>
+        <li>Unobserved factors such as historical development, institutions, and culture may confound our results</li>
+        <li>Findings are specific to Wisconsin in 2021-2022 and may not apply to other states or time periods</li>
+      </ul>
     </div>
   </div>
 
