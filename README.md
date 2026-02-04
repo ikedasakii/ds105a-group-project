@@ -11,7 +11,7 @@
 - Saki Ikeda (https://github.com/ikedasakii)
 
  
-Our individual reflections available in the [`reflections/`](reflections/) folder. 
+Our individual reflections are available in the [`reflections/`](reflections/) folder. 
 
 
 
