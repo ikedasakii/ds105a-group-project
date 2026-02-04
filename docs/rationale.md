@@ -37,8 +37,6 @@ All 72 Wisconsin counties have complete data coverage across Census Bureau APIs 
 
 With 72 observations for each of the counties, Wisconsin provides sufficient statistical power for multivariate regression analysis while remaining computationally feasible. County-level analysis has been established as an appropriate scale for examining regional income inequality patterns, having strong data reliability whilst also balancing the level of geographic "specificity" (Sommeiller & Price, 2018, Thiede et al., 2020).
 
-</div>
-
 <div class="sticky-nav">
   <table>
     <tr>
