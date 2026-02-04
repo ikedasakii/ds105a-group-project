@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Main Findings
+title: Main findings
 ---
 
 <style>
@@ -39,38 +39,53 @@ title: Main Findings
   width: fit-content !important;
 }
 
-/* Make table scrollable with background */
-.table-wrapper {
+/* Scrollable table styling */
+.main-content table {
+  display: block;
   overflow-x: auto;
-  margin: 30px 0;
-  border-radius: 8px;
-  background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 100%);
+  white-space: nowrap;
+  background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 100%) !important;
+  border-radius: 8px !important;
   padding: 20px;
+  margin: 30px 0;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-.table-wrapper table {
-  width: 100%;
-  min-width: 900px;
-  background: transparent !important;
-}
-
-.table-wrapper table thead {
+.main-content table thead {
   background: rgba(0, 102, 204, 0.15) !important;
 }
 
-.table-wrapper table tr:nth-child(even) {
+.main-content table tbody {
+  display: table;
+  width: 100%;
+}
+
+.main-content table tr {
+  display: table-row;
+}
+
+.main-content table tr:nth-child(even) {
   background: rgba(255, 255, 255, 0.5) !important;
 }
 
-.table-wrapper table tr:hover {
+.main-content table tr:hover {
   background: rgba(0, 102, 204, 0.1) !important;
 }
 
-.table-wrapper table td,
-.table-wrapper table th {
+.main-content table td,
+.main-content table th {
+  display: table-cell;
   padding: 12px 15px !important;
-  white-space: nowrap;
+}
+
+/* Don't apply table styling to sticky nav */
+.sticky-nav table {
+  display: flex !important;
+  overflow-x: visible !important;
+  background: white !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
 }
 
 @keyframes pulse {
@@ -96,7 +111,6 @@ title: Main Findings
 
 **Model Fit**: R² = 0.429 | Adj. R² = 0.313 | F-statistic = 12.01 (p < 0.001) | Log-Likelihood = 198.98 | AIC = -372.0 | BIC = -342.4
 
-<div class="table-wrapper">
 
 | Variable | Coefficient (β) | Robust Std Error | z-statistic | p-value | [0.025 | 0.975] | Significance |
 |----------|----------------:|-----------------:|------------:|--------:|-------:|-------:|:------------:|
@@ -113,8 +127,6 @@ title: Main Findings
 | Healthcare Employment (%) | -5.26×10⁻⁶ | 0.000 | -0.05 | 0.963 | -0.000 | 0.000 | |
 | Accommodation/Food Services (%) | 5.30×10⁻⁵ | 0.000 | 0.48 | 0.629 | -0.000 | 0.000 | |
 | Avg Employees per Business | 0.0004 | 0.001 | 0.69 | 0.490 | -0.001 | 0.001 | |
-
-</div>
 
 *Significance levels: \* p < 0.05, \*\* p < 0.01, \*\*\* p < 0.001*
 
@@ -189,7 +201,7 @@ Essentially, nearly a third of county-level inequality (Gini coefficient) variat
 <div class="slider-container">
   <div class="slider-content">
     <div class="slide active">
-      <h3> 1: No Practically Significant Association between pop_density and Gini coefficient</h3>
+      <h2> 1: No Practically Significant Association between pop_density and Gini coefficient</h2>
       <p><strong>Population density emerges as a statistically significant predictor of income inequality at the 5% significance level (β = 8.87e-06, p = 0.002).</strong> Taking typical "rural" and "urban" counties as being the first and third quartiles:</p>
       <ul>
         <li><strong>Typical rural county</strong> (25th percentile density): 28.6 people per square mile</li>
@@ -200,7 +212,7 @@ Essentially, nearly a third of county-level inequality (Gini coefficient) variat
     </div>
     
     <div class="slide">
-      <h3>2: Professional Services Employment Strongly Associated with Inequality</h3>
+      <h2>2: Professional Services Employment Strongly Associated with Inequality</h2>
       <p><strong>Professional services employment is the strongest and most statistically significant predictor in our model at the 5% significance level (β = 0.0011, p < 0.001).</strong></p>
       <p>A 1 percentage point increase in professional services employment share is associated with a <strong>0.0011 increase in the Gini coefficient</strong>. Relative to Wisconsin's county-level Gini coefficient range of 0.09, the professional services coefficient of 0.0011 per percentage point is associated with a <strong>1.22%</strong> difference in total Gini range and a <strong>10 percentage point difference</strong> in professional services employment is associated with a 0.011 change in Gini, amounting to <strong>12.2%</strong> of the total Gini range. Clearly, the relationship has visually less noise as seen in scatter plot B in visualization 3, compared to the previous association discussed, plotted to its left.</p>
       <p><strong>For a Real-world comparison from the data</strong></p>
@@ -213,14 +225,14 @@ Essentially, nearly a third of county-level inequality (Gini coefficient) variat
     </div>
     
     <div class="slide">
-      <h3> 3: Retail Employment Shows Modest Positive Association with Inequality</h3>
+      <h2> 3: Retail Employment Shows Modest Positive Association with Inequality</h2>
       <p><strong>Retail trade employment is positively associated with inequality at the 5% significance level (β = 0.0003, p = 0.021), though this effect is weaker than professional services and not practically significant.</strong> A 1 percentage point increase in retail employment share is associated with a <strong>0.0003 increase in Gini coefficient</strong>, representing approximately <strong>0.33% of Wisconsin's total Gini range</strong>.</p>
       <p><strong>Comparison to professional services:</strong> This effect is roughly <strong>one-quarter the magnitude</strong> of the professional services coefficient (β = 0.0011), and the statistical evidence is weaker (p = 0.021 vs p < 0.001). While retail employment shows a detectable positive association with inequality it is not practically significant.</p>
       <p><strong>Interpretation:</strong> Counties with higher retail employment shares exhibit modestly higher inequality levels. Retail sectors are characterized by compressed wage structures with predominantly low-wage frontline positions and a thin management layer (Autor & Dorn, 2013). The positive association between retail concentration and inequality is thus fairly consistent with our expectations, though perhaps we expected a practically significant relationship, aside from a positive, statistically significant one (Autor & Dorn, 2013). In other words, the relatively minimal coefficient suggests retail employment is not a primary explanatore of county-level inequality patterns in Wisconsin, much less than the % of professional "white-collar" sector jobs.</p>
     </div>
     
     <div class="slide">
-      <h3> 4: Other Regressors Show No Robust Statistically Significant Effect</h3>
+      <h2> 4: Other Regressors Show No Robust Statistically Significant Effect</h2>
       <p><strong>Several variables initially appeared significant at the 5% significance level but lost significance when using robust standard errors:</strong></p>
       <ul>
         <li><strong>Median income</strong> (p = 0.037 standard, p = 0.083 HC1): No robust effect after heteroscedasticity correction</li>
