@@ -248,7 +248,7 @@ title: Methodology
 </style>
 
 <div class="methodology-header">
-  Methodology: Our Data Science Workflow
+  Our Data Science Workflow
 </div>
 
 <div class="flowchart-container">
@@ -383,6 +383,17 @@ function toggleBox(element) {
 
 <div class="accordion-section">
   
+  <div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+      Scope
+    </div>
+    <div class="accordion-content">
+      <p>We felt it was essential to be able to thoroughly explain any unique economic structures of the area analysed. Although we considered doing several US states, the whole of the USA is not only immense, but any two geographic/judicial/cultural/demographic areas can and often do have radically different economic structures.</p>
+      
+      <p>By focusing on Wisconsin exclusively, we hope to be able to provide greater insight with more confidence and ensure our group project has an appropriate scope (and given some of the group members have close family members or close friends who live in Wisconsin, it feels somewhat less unknown, for a place none of us have ever stepped foot in).</p>
+    </div>
+  </div>
+
   <div class="accordion-item">
     <div class="accordion-header" onclick="toggleAccordion(this)">
       Data Sources & Temporal Alignment
