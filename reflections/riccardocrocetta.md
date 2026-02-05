@@ -2,6 +2,7 @@
 
 **Most significant commits:** 
 
+
 -[5497ff7](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/5497ff7) - In this commit, I pushed the first "skeleton" of the regression analysis. I first loaded the data from NB02, explored it, and made the initial regression analysis to see what the first preliminary results were.
 
 -[63c8e3a](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/63c8e3a) - I decided to change our focus of variable of interest from average employee per business to population density and made the first few preliminary visualisations, as well as wrote up the economic theory behind what our expectations for our research question were.
@@ -37,7 +38,8 @@ My main responsibility was the making of NB03, from the regression and the sever
 NOTE: The above image contains all my actual commits. In attempting to clean up the repository, I  had to update the .env file and that led me to take Claude's advice to force push something, which ended up deleting most of my commits.
 
 
-Learning Integration
+
+**Learning Integration**
 
 How I applied my previous feedbacks and grew as a DS105 learner:
 
