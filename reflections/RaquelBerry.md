@@ -4,168 +4,60 @@
 ## My Major Contributions
 
 **Most significant commits:** 
-- [f4786df](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/f4786df) - Complete NB02: Data transformation and database creation
-- [8d6109e](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/8d6109e) - Updated processed database with corrected calculations
-- [21a6c43](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/21a6c43) - Helping modify NB03 and start to implement a new visualisation that supported our testings
--[345f8fc](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/345f8fc) - Complete README
+- [f4786df](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/f4786df) - Complete NB02: Data transformation and SQLite database creation
+- [8d6109e](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/8d6109e) - Updated processed database with corrected calculations and ensured correct data cleaning
+- [21a6c43](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/21a6c43) - Helping modify NB03 and start to implement a new visualisation that supported our testing using coefficient plotting
+-[345f8fc](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/345f8fc) - Structured and expanded README
 
 **What I implemented:**
-[Detailed description of what you built or created]
 
-My main contribution was creating NB02 - Data Transformation and Database Creation. I transformed raw Census Bureau data into a clean SQLite database. As shown in [f4786df](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/f4786df), I calculated __ education and unemployment rate, total population due to __. Additionally, I converted metric of land area because__ so then I was able to measure population density population / land_area_sqmi which acted as the variable of interest representing urbanisation levels in the regression model. Following on, I aggregated . 
+My main contribution was creating NB02 - Data Transformation and Database Creation. I transformed raw Census Bureau data that were in terms of JSON files into a clean SQLite database. This involved cleaning and standardising variables, as well as constructing measures that would be used for analysis later on in NB03. As shown in [f4786df](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/f4786df), I loaded the three raw JSON files produced by NB01 (ACS demographics, County Business Patterns, and geographic boundaries) and converted them into pandas DataFrames for easy manipulation. I then parsed and cleaned ACS demographic variables (Gini, median income, unemployment, education, population), converting Census variable codes into meaningful analytical fields so they could be directly interpreted and used in regression models. Following on, I cleaned and filtered County Business Patterns data, extracting sector-level employment and constructing county-level industry employment shares to capture differences in economics structure across counties. For the calculation, I computed variables like unemployment rate, percentage with a bachelor’s degree or higher, population density, average employment per business, and sector employment percentages in order to create controls and key variable of interest ready for analysis and modelling. In order to preserve all 72 Wisconsin counties, I merged demographic, aggregated county-level business measures, and geographic datasets at the county level but also kept a separate detailed businesses table for exploratory analysis. Finally, I designed, built, and populated a two-table SQLite database (wisconsin_data.db) and verified schema, primary/foreign keys, and record counts in order to verify the database structure matches the design I intended, and it is safe to analyse.
 
+In addition, I contributed to visualisation and modelling in NB03 - Data Analysis and Visualisation. I helped modify the preparation of model outputs to check assumptions and ensure consistency with the regression framework. After computing all the metrics, I proposed and graphed other potential visualisation concepts (inequality_paradox_comparison, mediation_pathway, urban_category_inequality) to explore potential mechanisms linking urbanisation and inequality. I also collaborated with Riccardo to evaluate these designs, identify calculation issues, and clarify the analytical story each figure should communicate.
 
+Moreover, I wrote and structured the README.md which covered an overall brief description of our project that included project overview, data sources, repository structure, installation instructions, team member contributions, and key findings summary. This ensured clear documentation for reproducibility and understanding of our project workflow with key context. I wanted to include group contributions as well to emphasis our project management and collaboration.
 
-## NB02 
-NB02 - Data Transformation and Database Creation
-I completed the data transformation notebook, which transformed raw Census Bureau data into a clean SQLite database. This included:
-- Cleaning ACS demographic data (gini, median income, education, unemployment)
-- Processing geographic data (land area conversion)
-- Aggregating business data (average employees per business, manufacturing percentage)
-- Designing database schema with proper PRIMARY KEY and FOREIGN KEY constraints
-- Implementing comprehensive verification queries
+My contributions primarily support the backbone of the overall project. Without this work, the modelling and website outputs wouldn't be feasible. My contributions therefore connect to how we answer the project's question and how the findings are ultimately communicated.
 
-
-Three-stage data transformation pipeline: JSON loading → pandas DataFrames → cleaned variables → SQLite database
-Variable calculations: education percentage (bachelor's/total 25+), unemployment rate (unemployed/labor force), population density (population/land area in sq miles)
-Sector employment aggregation: extracted 2-digit NAICS codes, grouped by county and sector, pivoted to wide format, calculated percentages
-Two-table database schema: counties table (72 rows, 18 variables) with PRIMARY KEY on county code, businesses table (30,083 rows) with FOREIGN KEY linking to counties
-Data quality enforcement: pd.to_numeric() with error handling, NaN filling strategy for sector employment, zero-value validation
-Comprehensive verification suite: table existence checks, row count validation, foreign key relationship testing, business logic recalculation (manufacturing percentages)
-Database optimization: created index on foreign key column, used 'append' mode to preserve constraints
-
-## NB03
-Data loading and integrity validation: defined 14 analysis variables upfront, implemented assert statements for data quality checks (missing values, county count, duplicate detection)
-Descriptive statistics analysis: calculated summary statistics for all regression variables, applied IQR outlier detection (1.5×IQR threshold), justified retention of outliers as genuine economic diversity
-Correlation analysis: computed correlation matrix for 14 variables, flagged multicollinearity concerns (|r| > 0.7 threshold), identified bivariate relationships with gini
-Log transformations: created log(population density) and log(professional services) using np.log1p() to handle zero values and normalize skewed distributions for visualization
-Code enhancement: improved variable naming consistency, refined inline comments for clarity, optimized pandas operations for readability
-Visualization collaboration: worked with Riccardo on dual-panel scatterplots (urbanization vs professional services), provided regression coefficients and data for plotting, contributed to semantic color scheme selection (teal/purple for urbanization, orange/red for professional ser
-
-## README
-I wrote the README.md which covered an overall brief description of our project covering project overview, data sources, repository structure, installation instructions, team member contributions, and key findings summary. This ensured clear documentation for reproducibility and understanding of our project workflow with key context. I wanted to include group contributions as well to emphasis our project management and collaboration.
 
 **Technical decisions:**
-[Explain choices you made and why. For example: "I chose to use a dictionary 
-to store the API responses because..." or "I designed the database schema 
-with separate tables for X and Y because..."]
 
-I decided to Two-table database schema: counties table (72 rows, 18 variables) with PRIMARY KEY on county code, businesses table (30,083 rows) with FOREIGN KEY linking to counties. I researched using Claude the best implentation strategy and tested a few options like using a single table but it would require 30,083 rows with repeated county data, duplicating variables like gini and median_income 417 times per county. Therefore, I came to the conclusion that two tables of counties and businesses would provide clean separation and usability for exploratory analysis.  I also consulted my group to ensure they were on board with this decision. Counties table uses 'county' as PRIMARY KEY since it uniquely identifies each row. The businesses table has a FOREIGN KEY linking each business record to its parent county, establishing a one-to-many relationship because ____. used 'append' mode to preserve constraints
+In NB02, I deliberately translated Census variable codes (e.g., B19083_001E, B19013_001E) to clearly named columns using pd.to_numeric for ACS demographic variables. It enabled the variables to be directly interpretable in regression output. With pd.to_numeric(), I also included errors='coerce' to safely handle non-numeric values by converting them to NaN rather than allowing the notebook to crash. Therefore, I made sure to prioritise robustness which protects the regression results. Additionally, I calculated education, unemployment and sector employment as ratios rather than raw counts e.g. bachelor’s degree holders /population aged 25+, unemployed / labour force, sector employment / total county employment. I then scaled them to percentages, which enabled direct comparison across counties with different populations as percentages are comparable and normalised measures, which is more appropriate for regression analysis. For urbanisation, I converted land area to square miles using the standard factor (2,589,988.11 sq m per sq mile) for intuitive US density interpretation to be used in website analysis later. Furthermore, groupby().sum() was an operation I used rather than loops because vectorised operations are faster for 30,083 records and produce cleaner, more maintainable code. I actively included method chaining to reduce clutter and so it becomes easier to read the data transformation as a single, readable processing pipeline. I decided to have two-table database schema: counties table (72 rows, 18 variables) with PRIMARY KEY on county code as it uniquely identifies each row, and businesses table (30,083 rows) with FOREIGN KEY linking each business record to its parent county. I researched using Claude the best structure for the database and tested a few options like using a single table but learnt that it would require 30,083 rows with repeated county data and it would duplicate variables like gini and median_income 417 times per county. Therefore, I came to the conclusion that two tables of counties and businesses would provide clean separation and usability for exploratory analysis, creating a one-to-many relationship. It would improve data integrity. I also consulted my group to ensure they were on board with this decision. I used if_exists='append' rather than 'replace' to preserve schema constraints that 'replace' would drop.
 
-CHATGPT
-- I loaded JSON files separately before processing to enable independent verification of each data source (ACS, geographic, business) and simplify debugging.
-I converted JSON to DataFrames immediately because vectorized operations are more efficient than nested dictionary manipulation for statistical analysis.
+For NB03, I defined 14 analysis variables upfront using analysis_vars as a list because it can then be passed directly for column selection and iteration so it becomes easier to modify the set of variables included in the model. I also implemented assert statements for data quality checks and to catch errors early that I learnt from Claude as a guide from professional practice. Following on, I refined inline comments for clarity and explain modelling steps like # Quick integrity check (assertions ensure clean data from NB02). With the modelling, Riccardo and I used statsmodel OLS because the project goal was inference instead of prediction and it provided regression summaries for our report. When attempting to create inequality_paradox_comparison, I used sns.scatterplot to visualise the relationship between urbanisation and inequality.
 
-Variable Transformations:
-
-I used pd.to_numeric() with errors='coerce' to safely handle non-numeric values by converting them to NaN rather than breaking the pipeline, allowing data quality investigation.
-I calculated education and unemployment as percentages rather than raw counts because percentages are comparable across counties with different populations, essential for regression analysis.
-I converted land area to square miles using the standard factor (2,589,988.11 sq m per sq mile) for intuitive US density interpretation.
-
-Sector Employment:
-
-I extracted first 2 NAICS digits to capture major industry categories while maintaining enough granularity to distinguish economic structures.
-I used groupby().sum() rather than loops because vectorized operations are faster for 30,083 records and produce cleaner code.
-I filled sector NaN with 0 rather than dropping rows because NaN represents genuine zero employment in that sector, not missing data.
-
-Database Design:
-
-I designed two tables (counties + businesses) rather than one denormalized table to avoid duplicating county variables 417 times per county.
-I used explicit CREATE TABLE with PRIMARY KEY and FOREIGN KEY constraints because pandas' to_sql() cannot create these - they ensure referential integrity.
-I added an index on businesses.county to speed up JOIN operations in NB03.
-I used if_exists='append' rather than 'replace' to preserve schema constraints that 'replace' would drop.
-
-Verification:
-
-I included verification queries (row counts, foreign key tests, business logic validation) to catch errors at transformation stage rather than debugging incorrect results later.
-I recalculated manufacturing percentages from raw data and compared to stored values to validate aggregation logic, not just data loading.
 
 
 **Challenges and solutions:**
-[Describe problems you encountered and how you solved them]
 
-### Challenge 1: Manufacturing Percentage Verification
-**Problem:** Initial verification query showed mismatched percentages between stored and calculated values.
+The first challenge that I had was dealing with the inconsistent variable naming and missing values across the ACS and business datasets in NB02. Hence, initially I struggled with cleaning and merging the tables with unexpected row drops and NaN values, indicating a misalignment somewhere. To resolve this, I manually inspected merge keys in each dataset to check for formatting differences and then standardised country identifies so the keys matched exactly. I then added checks after merging to confirm all 72 counties remained. 
 
-**Solution:** Corrected the SQL query to use NAICS total ('00') as denominator rather than summing all detailed industries, matching the original calculation method.
+Another problem that I encountered was the initial verification query showed mismatched percentages between stored and calculated values in NB02, and so by researching using Claude and testing the method using print statements, I corrected the SQL verification query to divide by Census-provided county totals (NAICS '' / '00'), rather than dividing by the summed detailed industry rows that double-counts employment, which ensured consistency with the original pandas calculation.
 
-### Challenge 2: Foreign Key Enforcement
-**Problem:** SQLite disables foreign key constraints by default.
+Moreover, some sector ratios exceed 100% which initially appeared to indicate an error in NB02. After researching further using articles* and Claude, as well as discussing it with Riccardo and Saki, counties that were exceeding 100%, specifically involving Adams County, which was a rural county had workers commute in from surrounding areas. I determined that Census Bureau's County Business Patterns** measures jobs by workplace location rather than worker residence. I handled this by documenting the interpretation (commuting/workplace measurement) in the markdown in Section 5 of NB02 and kept the measure as sector concentration instead of direct employment shares. I made sure to notify my group members the reasons why I would keep this measure and collectively agreed it was the best method for calculating.
 
-**Solution:** Added `PRAGMA foreign_keys = ON` immediately after database connection to enforce referential integrity.
+I also discovered that to_sql(if_exists="replace") would drop primary key and foreign key constraints that I defined in SQL and recreate a weaker schema in NB02. To solve this using Claude and verifying it works by having multiple prompts, I explicitly created tables using SQL CREATE TABLE statements, and used to_sql(if_exists="append"). I verified with PRAGMA to ensure my database structure remained intact. Similarly, with SQL in NB02, I faced another constraint as SQLite disables foreign key constraints by default that I wasn't originally aware of. To combat this problem, I added `PRAGMA foreign_keys = ON` immediately after database connection then checked that SQLite recognised the constraint and confirmed it worked by successfully joining businesses to counties. This was important to resolve because otherwise the database would have allowed silent data integrity errors and business rows with counties that don't exist.
 
-Challenge – nb03 for claude to use metrics and code that riccy put on nb03 and for me to modify, claude gave diff 
+A challenge I faced in NB03 was contributing to analysis and visualisations that were initially built by Riccardo using Claude-generated code. I was hesitant to pull and merge changes while we were both working in parallel, as I was concerned about causing merge conflicts, so I first worked on a local copy of the notebook.
 
-Modified visualisations 
+In my initial attempt to modify the code, some statistics and visualisations were misleading because I did not fully incorporate Riccardo’s underlying prompts, assumptions, and intended analytical framing. This resulted in early versions of Visualisation 1 and parts of the analysis that did not reflect the final research question. To resolve this, I worked directly with Riccardo, reviewed his full Claude prompt history, and discussed the logic behind the calculations. I then revised the formulas and plotting code so that the calculations matched the intended metrics and aligned with the regression results. This experience taught me the importance of fully understanding existing code and analytical intent before making modifications, particularly in collaborative projects.
 
-challenge didnt know hwy over 100 intially but ehn research and checked with riccy and claude and due to commuting? should i mention or not
+A challenge I faced in NB03 was contributing to analysis and visualisations originally developed by Riccardo. In my first attempt to modify the notebook, some statistics and visualisations were misleading because I had not fully incorporated his assumptions and intended analytical framing. I resolved this by working directly with Riccardo, discussing the logic behind the calculations, and revising the formulas and plotting code so they aligned with the intended metrics and regression results. This taught me the importance of fully understanding existing code and analytical intent before making changes in a collaborative project.
+
+Working through these problems taught me to adopt a more incremental workflow by making one change at a time. I then would rerun the affected cells and verify the outputs before moving on. This approach reduced debugging time and gave me more confidence that each stage of the pipeline was working as intended.
 
 
+*https://adamscountyedc.com/life-in-adams-county
+
+**https://www.census.gov/programs-surveys/cbp/data.html 
 
 
 ## Section 2: Learning Integration
-I learnt about merge, and originally thought when I merged it, it caused a conflict but it didnt 
 
-My learning throughout the course 
-This influenced my contributions in the project 
+My learning throughout the course from feedback for Summatives/Formatives, as well as comments in Lab lessons after Lectures, office hours, and Slack discussions all influenced my contributions in the project. Firstly, in W04 Practice, the marker informed me that I had "Long outputs in final submission: For your final submission, remove or comment out any print() statements that display very large objects". In response to this, I purposely made an effort to add in .head() on my print statements in NB02 of Mini Project 2 after and then also in the Group Project which prints the first 5 rows of a DataFrame. I got praise for my README documentation of full marks, hence I played to my strengths with the work contribution and completed the README for my group. From Mini Project 1, I attended office hours and help sessions for Mini Project 1, that taught me to not initially overcomplicate the method or task but rather add new techniques once the foundation is implemented. I originally wanted to load data for multiple locations in different countries to answer the question “Is London’s air getting better or worse?”, but this created a multitude of challenges dealing with different variable names and required extensive cleaning, and so by following Jon's advice, I adopted that approach working on the Group Project. I first tackled loading the JSON files and cleaning the data, and only once that is achieved to introduce more sophisticated techniques. 
 
-From W04 Practice, 
-Long outputs in final submission: For your final submission, remove or comment out any print() . Your reflections could have more depth and provide more insight into your technical decisions and learning process. 
-
-From Mini Project 1, I received feedback that I had a slightly chaotic structure in my NB02 with import functions within certain sections and so ensured when working on the Group Project, I implemented a clean structure, keeping all imports grouped at the top, to ensure clear logical flow and professional standards. Additionally, there were comments on my visualization 1 and that I didn't use seaborn and problems with the title as it only mentioned the beginning and end of the data. Consequently, I made sure when helping with NB03 visualisation that it used seaborn styling and the title showcased the overall trend to guide interpretation for analysis.
-
-For Mini Project 2, I obtained praise for my strong technical skills with clean, vectorised code and effective JSON handling.
- - hence i took lead with nb02 naturally fitted my strong suit 
-make more use of Method Chaining – what i tried to implement in this project 
+I received formal feedback in Mini Project 1 that I had a slightly chaotic structure in my NB02 with import functions "NB02 introduces from datetime import timedelta mid-way" and so ensured when working on the Group Project, I implemented a clean structure, keeping all imports grouped at the top, to ensure clear logical flow and professional standards. Additionally, there were comments on my first visualisation that it was "not a seaborn plot" and problems with the title as it only mentioned "the beginning and end of the data". Consequently, I made sure when helping with NB03 visualisations that it used seaborn styling and the title showcased the overall trend to guide interpretation for analysis.  For Mini Project 2, I obtained praise for my "strong technical skills with clean, vectorised code and effective JSON handling", which led me to take the lead with contributing to NB02 as I felt it naturally fitted my strengths within the team. We distributed all tasks based on strengths and I believe it enhanced our performance in the Project. As I had received guidance from my Class Teacher in the Labs on specific requirements for dealing with SQLite database, for example ensuring I verified schema and populated the tables as part of data transformation process, I decided to use SQLite database in Mini Project 2. This gave me further exposure and experience with handling London transport database. My main criticism in Mini Project 2 was to "make more use of Method Chaining", which is what I tried to implement more of in this project which improved my approach for data transformation readability. In Lecture 10, I learned how to git pull, as well as merging when working with a group, that taught me how to avoid conflict within the codes. Therefore, I changed my behaviour in the Group Project as I began to consider my actions before committing and ensuring clear communication with my team, which led to us having no conflicts. Overall, I see a clear progression toward a more organised and methodologically careful workflow, which is reflected in my contributions to NB02, NB03, and the README.
 
 
 
-W04 Practice 
 
-completed nearly all the objective requirements successfully 
-
-code and logic is very neat 
-
-Variable naming 
-
-Your reflections could have more depth and provide more insight into your technical decisions and learning process. One area for improvement is to remember not to leave lengthy print statements in your final submission. why that choice mattered in the context of the problem you were solving. Consider documenting more of the "aha!" moments or the moments when you realised a different approach might work better 
-
-Long outputs in final submission: For your final submission, remove or comment out any print() 
-
- 
-
-Mini project 1 
-
-reflections show authentic thinking linked back to specific weeks of the course 
-
-good technical pipeline 
-
-work use the patterns we taught 
-
-error bars effort 
-
-two insights with strong storytelling and put real effort into your visualisations. 
-
-Organised notebooks 
-
-Regular Git commits 
-
-small structure tidy-up, keeping all imports grouped at the top and having your first insight rely on the overall trend instead of the beginning and end of the data. 
-
-one advanced helper that wasn't described pd.json_normalize() 
-
-Didnt use seaborn for viz 1 
-
- 
-
-Mini project 2 
-
-strong technical skills with clean, vectorised code and effective JSON handling. - hence i took lead with nb02 naturally fitted my strong suit 
-
-visualisations are publication-quality with sophisticated seaborn styling, and your narrative titles effectively communicate your findings 
-
-methodology was thoughtful 
-
-make more use of Method Chaining – what i tried to implement in this project 
-
-some titles could (maybe) be simplified for even greater clarity. 
