@@ -1,6 +1,7 @@
 ## My Major Contributions
 
 **Most significant commits:** 
+
 -[5497ff7](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/5497ff7) - In this commit, I pushed the first "skeleton" of the regression analysis. I first loaded the data from NB02, explored it, and made the initial regression analysis to see what the first preliminary results were.
 
 -[63c8e3a](https://github.com/lse-ds105/group-project-ds105a-2025-codingcats/commit/63c8e3a) - I decided to change our focus of variable of interest from average employee per business to population density and made the first few preliminary visualisations, as well as wrote up the economic theory behind what our expectations for our research question were.
@@ -36,9 +37,8 @@ My main responsibility was the making of NB03, from the regression and the sever
 NOTE: The above image contains all my actual commits. In attempting to clean up the repository, I  had to update the .env file and that led me to take Claude's advice to force push something, which ended up deleting most of my commits.
 
 
-
-
 Learning Integration
+
 How I applied my previous feedbacks and grew as a DS105 learner:
 
 In my early course assessments, my mistake was that I had neglected data validation practices. In the W04 Practice, I excluded years with zero heatwave counts from my output, and accidentally submitted a broken WHO link in my code. This is why, afterwards, I emphasised data validation. For NB01, I created a collect_census_data() function with structured error handling for all three APIs (ACS, geographic, and business data), to catch missing data early. In NB02, Raquel re-validated each JSONs using describe(), summary() and df.head() checks throughout, maintaining notebook conciseness while rigorously verifying data quality. Addressing the broken link feedback, I triple-checked our website contained no external broken links and instead consolidated all academic citations on a dedicated references page. In Mini-project 2, I was suggested to implement SQL storage and expand data collection to score further higher. Hence I applied both suggestions by including SQL structure in NB02 and collecting comprehensive data across 72 counties from three separate Census APIs. I believe this demonstrates my commitment to pushing my DS learning beyond minimum requirements and actively applying feedback to improve my practice.
