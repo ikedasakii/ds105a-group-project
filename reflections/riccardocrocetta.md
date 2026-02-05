@@ -35,7 +35,7 @@ My main responsibility was the making of NB03, from the regression and the sever
 
 
 <img width="1756" height="930" alt="image" src="https://github.com/user-attachments/assets/e2a8de82-b807-4159-9b95-ddb8f9e800ce" />
-NOTE: The above image contains all my actual commits. In attempting to clean up the repository, I  had to update the .env file and that led me to take Claude's advice to force push something, which ended up deleting most of my commits.
+NOTE: The above image contains all my actual commits. In attempting to clean up the repository, I  had to update the .env file and that led me to take Claude's advice to force push something, which ended up deleting most of my commits.<br>
 
 
 **Learning Integration**
